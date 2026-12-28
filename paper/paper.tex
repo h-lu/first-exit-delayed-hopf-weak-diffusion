@@ -1,0 +1,88 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{mathtools,amssymb}
+\usepackage[protrusion=false]{microtype}
+\usepackage[a4paper,left=28mm,right=28mm,top=25mm,bottom=25mm]{geometry}
+\newcommand{\DoNotLoadEpstopdf}{}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{linkblue}{RGB}{16,76,130}
+\definecolor{edgeblue}{RGB}{12,101,162}
+\definecolor{poleorange}{RGB}{177,66,17}
+\usepackage[unicode,colorlinks,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={First exit in delayed Hopf bifurcation with weak complex diffusion},
+  pdfauthor={Haibo Lu},pdfsubject={Nonlinear first exit in a slowly swept complex Ginzburg--Landau equation},
+  pdfkeywords={delayed Hopf bifurcation, first exit, weak diffusion, complex Ginzburg-Landau equation}}
+% Keep builds independent of the creation date and the output directory.
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+% Give the Latin Modern extension glyphs ordinary Unicode equivalents
+% in the PDF text layer, including the variable-size delimiters.
+\newcommand{\mapMathSizes}[2]{%
+  \pdfglyphtounicode{#1big}{#2}\pdfglyphtounicode{#1Big}{#2}%
+  \pdfglyphtounicode{#1bigg}{#2}\pdfglyphtounicode{#1Bigg}{#2}}
+\mapMathSizes{parenleft}{0028}\mapMathSizes{parenright}{0029}
+\mapMathSizes{bracketleft}{005B}\mapMathSizes{bracketright}{005D}
+\mapMathSizes{braceleft}{007B}\mapMathSizes{braceright}{007D}
+\mapMathSizes{angbracketleft}{27E8}\mapMathSizes{angbracketright}{27E9}
+\mapMathSizes{radical}{221A}
+\pdfglyphtounicode{vextendsingle}{007C}\pdfglyphtounicode{vextenddouble}{2016}
+\pdfglyphtounicode{summationtext}{2211}\pdfglyphtounicode{summationdisplay}{2211}
+\pdfglyphtounicode{integraltext}{222B}\pdfglyphtounicode{integraldisplay}{222B}
+\pdfglyphtounicode{productdisplay}{220F}
+\pdfglyphtounicode{hatwide}{02C6}\pdfglyphtounicode{tildewide}{02DC}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\T}{\mathbb T}
+\newcommand{\E}{\mathbb E}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\od}{\mathrm{o}}
+\newcommand{\ev}{\mathrm{e}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Log}{\operatorname{Log}}
+\newcommand{\sref}[1]{Section~\ref{#1}}
+\newcommand{\thm}[1]{Theorem~\ref{#1}}
+\newcommand{\lem}[1]{Lemma~\ref{#1}}
+\newcommand{\prop}[1]{Proposition~\ref{#1}}
+\newcommand{\cor}[1]{Corollary~\ref{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{#1}}
+\newcommand{\smax}{s_\infty(\rho)}
+\newcommand{\srms}{s_2(\rho)}
+\begin{document}
+\title[First exit in delayed Hopf bifurcation]{First exit in delayed Hopf bifurcation\\
+with weak complex diffusion}
+\author{Haibo Lu}
+\address{Shanghai Institute of Technology}
+\date{}
+\input{sections/introduction}
+\input{sections/entrance}
+\input{sections/pair}
+\input{sections/passage}
+\input{sections/response}
+\input{sections/moving}
+\input{sections/growth}
+\input{sections/exit}
+\appendix
+\input{sections/contours}
+\input{sections/enclosure}
+\input{sections/references}
+\end{document}

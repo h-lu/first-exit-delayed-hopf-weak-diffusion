@@ -1,0 +1,223 @@
+\section{Complex singularities and the third harmonics}\label{sec:pair}
+
+The amplitudes in \eqref{eq:pair} are bounded for real time. In complex
+time they become large enough for the third harmonics of
+\eqref{eq:local} to affect the location of the transition. We
+first continue the solution of \eqref{eq:prod} beyond its disk
+of convergence, then compute the correction before estimating
+the other harmonics.
+
+\subsection{Continuation to a slit plane}
+We use the inverse function in \eqref{eq:inv}. The following
+choice of branch determines the continuation along the paths
+used for the low frequencies.
+\begin{lemma}\label{lem:slit}
+For real nonnegative initial products with positive sum,
+$P,Q$ and the factors $\ee^{-\lambda t}a_\pm$ and
+$\ee^{-\bar\lambda t}a_\pm^*$ continue holomorphically in $v$ to
+$\C\setminus[\mathcal T,\infty)$. The solutions on compact
+subsets away from the cut depend analytically on the data
+locally, including at equality of the two positive inputs.
+If both inputs vanish, the products are identically zero.
+\end{lemma}
+\begin{proof}
+If $J_0D_0=0$, \eqref{eq:inv} can be inverted directly with
+$F$ proportional to $w$ or $w^{3/2}$. Otherwise take the
+square roots from the positive axis. The derivative of $F$
+has positive real part in the upper half-plane since
+$z/(D_0^2z+J_0)$ has positive imaginary part there. Integration
+on line segments gives injectivity. The boundary values of $F$
+on the real line have nonpositive imaginary part. In fact
+on $-J_0/D_0^2<z<0$ the derivative on the upper side is
+positive imaginary and the integral runs to the left. On
+the remaining real intervals the derivative is real, and the
+singularity at $-J_0/D_0^2$ is integrable.
+Moreover $F(w)=w/(2|D_0|)+O(1+\log|w|)$ uniformly at infinity
+in the upper half-plane, by integrating the expansion of $F'$
+on a ray. Thus the part of the image in the open upper half-plane
+is both open and relatively closed there. It is nonempty by
+the positive derivative on the positive axis. The lower half-plane
+follows by reflection. The inverses agree across the positive
+axis by local uniqueness. This proves the assertion for the
+products, and the integrals for the individual factors are
+single valued on the slit plane. Local analytic dependence
+on data, including perturbations in complex space, follows by
+continuation of the polynomial differential equations along
+compact paths from zero.
+\end{proof}
+
+\subsection{Local form near the upper singularity}
+We give the constants for the two independent fields. For the
+fundamental frequencies use the ordering $(a_+,a_-,a_+^*,a_-^*)$,
+where $a_\pm^*$ is the reflected amplitude at the opposite
+frequency in the second field. At points with $g\le 3g_0$ write
+\begin{equation}\label{eq:polar}
+ d=t_X+\ii Y-t,\qquad
+ \Phi_j=\ee^{-\ii(p+\chi)Mt_X}\frac{C_j}{|C_j|}|C_j|^{-\ii\chi}
+ \quad(j=+,-).
+\end{equation}
+Here and below powers of $d$ use the branch real in the logarithm
+at $d>0$. The expansion on every closed subsector
+$|\arg d|\le\pi-\epsilon_0$, $\epsilon_0>0$, is
+\begin{equation}\label{eq:polarform}
+ \begin{aligned}
+ a_j&=\ii\ee^{p\pi/2}\Phi_j(6d)^{-\beta/2}
+                 (1+O(d^{1/3})),\\
+ a_j^*&=\ii\ee^{-p\pi/2}\bar\Phi_j(6d)^{-\bar\beta/2}
+                 (1+O(d^{1/3})).
+ \end{aligned}
+\end{equation}
+The lower singularity follows by reflection. The expansions
+hold on spatial disks of radius $c_1|d|$ about the real
+point, with the local value $t_{X'}$ used in $d$ on the disk
+and analytic continuations of all coefficients.
+
+Indeed, $\mathcal T-v=\mathcal T(1-\ee^{-2Md})$ and
+$F(w)=w^{3/2}(1+O(w))/(3\sqrt{J_0})$. Inversion gives
+convergent power series in $(\mathcal T-v)^{1/3}$ for
+$(\mathcal T-v)P(v)$ and $(\mathcal T-v)Q(v)$.
+On the line $t=t_X-r+\ii Y$
+with $r>0$ small, the individual factors reduce after division
+by $\ii\ee^{\pm p\pi/2}$ to the positive-sign pair with
+coefficient $\beta$ at $t_X-r$ and its reflection. For this
+pair the squared moduli are
+$\ee^{2M(t_X-r)}P(v),\ee^{2M(t_X-r)}Q(v)$, both
+$(6r)^{-1}(1+O(r^{1/3}))$ by \eqref{eq:inv}. The phase of
+component $j$ is
+\[
+ \frac{C_j}{|C_j|}\ee^{-\ii pM(t_X-r)}
+  \left(\frac{\text{modulus of component }j}
+  {\ee^{M(t_X-r)}|C_j|}\right)^{\ii\chi}.
+\]
+This gives \eqref{eq:polarform} with the indicated branches.
+Analytic continuation gives the expansions in the sector.
+The positive lower bounds of \lem{lem:lattice} give uniform
+coefficients, also on sufficiently small complex neighborhoods.
+The estimates for derivatives follow by Cauchy's inequality
+on slightly smaller sectors and disks.
+
+\subsection{A shift due to the third harmonics}
+The third harmonics shift the center of the approximation
+near the upper singularity. In the time variable for the final
+growth this shift is of order $L$, so it affects even the order
+of magnitude of the outgoing oscillation. We compute the shift
+before estimating the error in the full equation.
+
+For a four-vector $A=(A_+,A_-,A_+^*,A_-^*)$ write
+$P_j=A_j A_j^*$, and use $-j$ for the other sign. Define
+\begin{equation}\label{eq:vec}
+ \begin{aligned}
+ \mathcal F_j(A)&=\lambda A_j-\beta A_j(P_j+2P_{-j}),\\
+ c_3&=-\beta/(8\Lambda),\qquad
+ \mathcal G_j(A)=-\beta A_j(2c_3P_jP_{-j}+\bar c_3 P_{-j}^2).
+ \end{aligned}
+\end{equation}
+The starred components interchange the variables and conjugate
+the coefficients. In the scaling $U=\sqrt\eta A$ on the odd
+bands, the leading third harmonic at frequency $3j$ is
+$\eta c_3 A_j^2 A_{-j}^*$. Its multiplier has leading part
+$-8\Lambda/\eta$. In the fundamental equation the two terms
+from this harmonic and the one from the reflected third
+harmonic give $\eta\mathcal G$.
+
+With $\Gamma$ as in \eqref{eq:switchpars}, set
+\begin{equation}\label{eq:shift}
+ T_X=t_X-\eta\Gamma L,\qquad z_0=T_X+\ii Y-t,
+ \qquad t'=t+\eta\Gamma\Log(1/z_0).
+\end{equation}
+Thus $t_X+\ii Y-t'=z_0+\eta\Gamma\Log(z_0/\eta)$.
+Let $\mathcal H(z_0)$ be the diagonal matrix with the four
+leading terms in \eqref{eq:polarform} evaluated at $z_0$
+on the diagonal. The matrix
+\begin{equation}\label{eq:relJ}
+ (\mathcal J v)_j=\tfrac{\beta}{6}
+  [v_j+v_j^*+2(v_{-j}+v_{-j}^*)]
+\end{equation}
+with corresponding starred rows has eigenvalues
+$1,-1/3,0,0$. On half sums of each pair $v_j,v_j^*$
+it acts by the matrix with diagonal $1/3$ and off-diagonal
+$2/3$. On half differences divided by $\ii$ the output
+is $\chi$ times the same image. In particular it is
+diagonalizable. The eigenprojection for $1$ maps $v$ to
+the mean of its four entries times
+$\mathbf b=(\beta,\beta,\bar\beta,\bar\beta)$.
+
+Define $\mathbf q$ by $q_j=-\beta(2c_3+\bar c_3)/36$ for
+both unstarred entries and use conjugates for the other two. Direct expansion gives
+\[
+ 2\re q_j=\frac{3p-4\chi-p\chi^2}{144(1+p^2)}=\Gamma .
+\]
+Consequently there is a unique vector $v_0$ of mean zero
+such that
+\[
+ (I-\mathcal J)v_0=\mathbf q-\tfrac12\Gamma\mathbf b .
+\]
+Define the comparison vector
+\begin{equation}\label{eq:corrected}
+ A^0(t)=a(t')+\frac{\eta}{z_0}\mathcal H(z_0)v_0
+\end{equation}
+with the two reflected components of $a$ included.
+We estimate the residual and the linearization in the same
+coordinates. Write $m(r)=1+\log(r/\eta)$ for $r\ge\eta$.
+
+\begin{lemma}\label{lem:shift}
+Let $r=|z_0|$, $K\eta\le r\le r_0$ with $K$ sufficiently
+large and $r_0$ sufficiently small. In a fixed closed subsector
+of the slit plane, uniformly on spatial disks of radius $c_1 r$
+with a sufficiently small $c_1$, one has
+\begin{equation}\label{eq:rescomp}
+ \begin{aligned}
+ \mathcal H^{-1}A^0&=\mathbf e+
+ O(r^{1/3}+\eta m(r)/r),\\
+ |\partial_t A^0-\mathcal F(A^0)-\eta\mathcal G(A^0)|
+ &\le C\eta r^{-5/2}
+          \big(r^{1/3}+\eta m(r)/r\big).
+ \end{aligned}
+\end{equation}
+Here $\mathbf e$ has four entries equal to one and in spatial
+disks the formulas use the analytically continued parameters.
+For $\mathcal H$ at the central spatial point,
+\begin{equation}\label{eq:variation}
+ \mathcal H^{-1}\mathcal F'(A^0)\mathcal H
+       -\mathcal H^{-1}\partial_t\mathcal H
+ =\mathcal J/z_0+
+  O\left((r^{1/3}+\eta m(r)/r+|X'-X|/r)/r\right)
+\end{equation}
+at $X'$ in the disk.
+\end{lemma}
+
+\begin{proof}
+The relative change from $z_0$ to $t_X+\ii Y-t'$ has
+modulus $O(\eta m(r)/r)$, small for large $K$. This proves
+the first estimate by \eqref{eq:polarform}. For
+$A=\mathcal H\mathbf e$ both products equal $-1/(6z_0)$.
+The derivative on the factor $A_j$ in the cubic of
+\eqref{eq:vec} therefore has coefficient $\beta/(2z_0)$.
+This cancels the corresponding entry of
+$\mathcal H^{-1}\partial_t\mathcal H$, leaving precisely
+\eqref{eq:relJ} divided by $z_0$ from the product derivatives.
+The linear part is bounded. Variation of the leading terms
+on the spatial disk is relative $O(|X'-X|/r)$.
+This proves \eqref{eq:variation}.
+
+In the residual of $a(t')$ the derivative of the time shift
+contributes, after multiplication by $\mathcal H^{-1}$,
+$\eta\Gamma\mathbf b/(2z_0^2)$ to leading order. The quintic
+contributes $-\eta\mathbf q/z_0^2$. By \eqref{eq:variation}
+the additional term in \eqref{eq:corrected} contributes
+$\eta(I-\mathcal J)v_0/z_0^2$, so these terms sum to zero.
+Here the calculation on the spatial disk is pointwise,
+using the local $\mathcal H$ at each point. All substitutions
+in the leading terms have relative error at most
+$C(r^{1/3}+\eta m(r)/r)$ in this scale. The terms at least
+quadratic in the correction to $a(t')$ in the cubic and the
+change in the quintic are bounded by $C\eta^2/r^3$ after
+division by $\mathcal H$. Since $\|\mathcal H\|\le C r^{-1/2}$,
+this proves \eqref{eq:rescomp}.
+\end{proof}
+
+Outside a fixed small neighborhood of the singularity we use
+the original pair $a(t)$. On an overlap at a fixed positive
+distance, $A^0-a(t)=O(\eta)$ with the same estimate for
+spatial derivatives of each fixed order. At the lower
+singularity we use the reflected construction.

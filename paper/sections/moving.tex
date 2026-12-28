@@ -1,0 +1,515 @@
+\section{Spatial variation of the free oscillation}\label{sec:moving}
+
+At the vertex, \eqref{eq:q} subtracts only the leading forced
+response. Its next term in the physical field has order $\eta^3$.
+If $Q_\eta$ is small, this correction can exceed the oscillation
+we want to follow. We subtract a solution that stays small for
+a prescribed time by imposing terminal data on its zero
+harmonic. Analyticity in the center $X$ then allows us to
+estimate the remaining amplitude even near its zeros.
+
+\subsection{Moving the time interval with the center}
+For $g(X)\le g_0$ write the triangle \eqref{eq:triangle}
+in coordinates $\xi=x-t_X,y$ with $t=t_X+\xi+\ii y$. The triangle in $(\xi,y)$ is independent
+of $X$. Both $t_X$ and the data can be continued to a
+fixed complex neighborhood of this real set. In the
+continuation the reflected fields are separate unknowns.
+The constants in the following estimates are uniform on
+some such neighborhood, which may be decreased a fixed
+number of times.
+
+Use time $\tau=(t-x_f(X))/\eta$ after the vertex, and write
+\[
+ s_f(X)=s_0+\eta^3 x_f(X),\qquad \gamma(X)=\partial_X t_X .
+\]
+For a pair $P$ of sequences of polynomials let
+$\mathcal F_m(\tau,X,P)$ be the right hand side of the
+real evolution in this time, with projection to degree $m$.
+Its first field, with second field denoted by $P^*$, is
+\begin{equation}\label{eq:fastpoly}
+ \begin{split}
+ (\mathcal F_m)_n={}&
+ (s_f(X)+\eps\tau-\ii-D\Lambda\eta^4 n^2N^2)P_n\\
+ &+D\Lambda\eta^4(2\ii nN\partial_Z+\partial_Z^2)P_n
+   -\beta[P^2 P^*]_n+\eta^2 f_X\mathbf1_{\{n=0\}} .
+ \end{split}
+\end{equation}
+Here $f_X$ is projected to degree $m$. Use the reflected
+coefficients in the second field as in \eqref{eq:jets}. In particular $s_f(X)$ is continued in
+the same way for both. For a pair we use the sum of the
+two norms. Put
+\[
+ m=\lceil L^2\rceil,\qquad a=\eta^{5/4}.
+\]
+Let $P(X,Z)$ be the pair $(u,v)$ of \eqref{eq:jets} at the
+vertex, projected to degree $m$. We write $O(\eta^\infty)$
+for a bound $O_j(\eta^j)$ for each fixed $j>0$.
+
+\begin{lemma}\label{lem:translate}
+The coefficients of $P$ are holomorphic in $X$. For each
+fixed $A>0$, on radius $Aa$,
+\begin{equation}\label{eq:translate}
+ \begin{gathered}
+ \|P_{\ne0}\|_{Aa}\le C\sqrt\eta,\qquad
+  |P_0+\eta^2f_X/\Lambda|_{Aa}\le C\eta^{8/3},\\
+ \left\|(\partial_X-\partial_Z)P-
+        \frac{\gamma(X)}{\eta}\mathcal F_m(0,X,P)\right\|_{Aa}
+       =O(\eta^\infty).
+ \end{gathered}
+\end{equation}
+The second bound in the first line is for the first field,
+with the corresponding bound for the second.
+\end{lemma}
+
+\begin{proof}
+We verify the continuation and the derivative identity
+separately.
+
+\textbf{Step 1. A common domain.}
+We can use the moving triangle even for $g(X)\le3g_0/2$.
+Indeed $x_i=t_X-h_0-2g_0\le t_*-h_0-g_0/2$, and
+\lem{lem:lattice} holds up to $3g_0$. At $\xi=-\Delta_0$
+the data are bounded and holomorphic in $X$ by
+\prop{prop:entrance}, with spare width in space and time.
+The distances to the two shifted centers are
+$|-\eta\Gamma L\pm\ii Y-\xi-\ii y|$, independent of $X$.
+The expansions \eqref{eq:polarform} hold in the continued
+coordinates, with coefficients analytic in $X$. Indeed the
+positive real products are bounded away from zero, and their
+fractional powers use the local branches from real $X$.
+Both singularities of \eqref{eq:pair} translate by $t_X$. At fixed positive
+distances the continuations and their bounds follow by
+compactness from \lem{lem:slit}. Thus every comparison in
+\prop{prop:jets} has the same bound on a small fixed
+neighborhood. The path estimates use only the real increments
+of $\xi,y$ and the leading rates, since the change in $t$
+in the linear coefficients costs $O(\eta^2)$. In the lower
+region we use the reflected expansions continued from the
+real axis. The estimates for the two fields apply there
+with their roles reversed. The integral iterations are
+holomorphic in $X$ on the common domain. This gives the first
+line of \eqref{eq:translate} by \eqref{eq:localbounds}, since
+$Aa=o(\eta)$.
+
+\textbf{Step 2. Dependence on the center.}
+On the original polynomials of degree $m_*$ apply
+\[
+             \mathcal V=\partial_X-\partial_Z-\gamma(X)\partial_\xi
+\]
+to the two transport equations. It annihilates the explicit
+time argument and commutes with the transport derivatives.
+Ignoring for a moment projection, it also annihilates
+$f(X+Z)$. For every product, differentiating the Taylor
+projection instead of projecting the derivative costs only
+the coefficient of degree $m_*+1$ times $m_*+1$ at degree
+$m_*$. On half the radius in \eqref{eq:radius} this is
+$O(\eta^{-C}2^{-m_*})$, including the same error for $f$.
+The linear spatial derivatives commute with $\partial_Z$.
+Consequently $\mathcal V(u,v)$ satisfies the linearized system
+up to this error.
+
+At the initial section $\partial_X-\partial_Z$ differentiates
+the time argument by $\gamma(X)$ up to the same Taylor error.
+The initial $\partial_\xi$ agrees with the actual time
+derivative of the data up to exponentially small errors,
+by the Cauchy--Riemann defect estimate in \sref{sec:jets}.
+These differentiations are valid componentwise. For fixed
+$\eta$ we can also sum the derivatives in the norm. The
+initial data have two extra moments in $n$ as in the proof
+of \prop{prop:jets}. The equations and the $y$ derivative bounds thus give the
+needed $\xi$ derivatives. One may first differentiate in
+the interior and take limits on the edges.
+
+The linearized bound used for the defect in
+\sref{sec:jets} applies on half the radius, taking $R_*$
+sufficiently large for that radius. The loss is polynomial.
+At the vertex $\partial_\xi(u,v)$ equals the right side
+of the horizontal equation up to the exponentially small
+defect. Projecting to degree $m$ commutes with projected
+products. For $|n|\ge2$ the damping retained after
+\eqref{eq:derjet} gives $|n|\ee^{-c_2 n^2 l/\eta}\le C(\eta/l)^{1/2}$
+over a horizontal distance $l>0$. Since this bound is integrable
+at $l=0$, \eqref{eq:localbounds} and the initial moment estimate
+give a bound polynomial in $\eta^{-1}$ for the extra moment
+needed by $n\partial_Z$ in \eqref{eq:fastpoly}.
+Thus the commutators with
+$\partial_Z,\partial_Z^2$ on $Aa$ are $O(\eta^\infty)$ by
+the spare radius of order $\eta$ and $m\ge L^2$.
+This proves the second line of \eqref{eq:translate}.
+\end{proof}
+
+\subsection{Removing the bounded forced solution}
+We need the real evolution for times of order $L$ after
+the vertex. We impose a terminal condition on the zero
+harmonic at $L^2$ so that its influence at the vertex is
+smaller than any power of $\eta$. We use both fields for
+complex $X$.
+
+\begin{definition}\label{def:mismatch}
+For $g(X)\le g_0$ let $S$ be the solution of size $O(\sqrt\eta)$ of
+\begin{equation}\label{eq:stableaux}
+ S'=\mathcal F_m(\tau,X,S),\qquad
+ S_{\ne0}(0)=P_{\ne0},\qquad S_0(L^2)=0 .
+\end{equation}
+Define the pair of polynomials and the two scalar amplitudes
+\begin{equation}\label{eq:dmoving}
+ \begin{gathered}
+ \mathcal D_\eta(X,Z)=\eta^{-8/3}(P_0(X,Z)-S_0(0,X,Z)),\\
+ d_\eta(X)=\mathcal D_\eta(X,0)_{\rm first},\qquad
+                 q_\eta(X)=\ee^{K_*}|d_\eta(X)|\quad(X\ \text{real}).
+ \end{gathered}
+\end{equation}
+The subscript $\rm first$ refers to the first field. For real
+$X$ the coefficients of the second polynomial are the complex
+conjugates of those of the first.
+\end{definition}
+
+The next lemma specifies the small solution and compares
+$d_\eta$ with the amplitude of \eqref{eq:q}. We also estimate
+$(\partial_X-\partial_Z)\mathcal D_\eta$ to relate changes
+in the center to changes in the displacement.
+\begin{lemma}\label{lem:mismatch}
+On each fixed multiple of the radius $a$ the problem
+\eqref{eq:stableaux} has a unique solution of norm
+$O(\sqrt\eta)$ on $0\le\tau\le L^2$. It is holomorphic
+in the center $X$ and satisfies
+\begin{equation}\label{eq:stablesizes}
+ \|S_{\od}\|_{Aa}\le C_A\sqrt\eta,\qquad
+ \|S_{\ev\setminus\{0\}}\|_{Aa}\le C_A\eta^3,\qquad
+                         |S_0|_{Aa}\le C_A\eta^2 .
+\end{equation}
+In particular $\|\mathcal D_\eta\|_{Aa}\le C_A$,
+$d_\eta=Q_\eta+O(\eta^{1/3})$ and
+\begin{equation}\label{eq:relsp}
+ \|(\partial_X-\partial_Z)\mathcal D_\eta\|_{Aa}
+ \le C_A\frac{|\gamma|}{\eta}\|\mathcal D_\eta\|_{Aa}
+                                      +O(\eta^\infty).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We use the gap between the rate $p$ at zero and the rates
+at all other frequencies, both for the mixed problem and
+for its derivative.
+
+\textbf{Step 1. The integral equation.}
+On radius $Aa$ the norm of $\partial_Z$ is at most $m/(Aa)$.
+The two spatial terms in \eqref{eq:fastpoly} therefore cost
+at most
+\[
+             C_A(|n|\eta^{3/4}L^2+\eta^{3/2}L^4).
+\]
+The diagonal propagator including these terms on $|n|\ge2$
+has forward bound $\exp(-c n^2(\tau-\tau'))$ since
+$D\eta^4N^2=1+O(\eta)$ and $s_f=p+O(\eta)$.
+The bound on $|n|=1$ is $2$ on the full interval since
+$(\eta+\eta^{3/4}L^2)L^2=o(1)$. At zero the backward
+bound is $\exp(-p(\tau'-\tau)/2)$ for $\tau'\ge\tau$.
+We integrate the nonzero components forward from their
+initial data and the two zero components backwards from zero.
+On a ball of radius $C_1\sqrt\eta$ the cubic gives a Lipschitz
+bound $O(C_1^2\eta L^2)$ after integration. For $C_1$
+large enough for the initial and forced terms the map
+is a contraction into the ball. The same argument gives
+uniqueness in any larger fixed multiple of this ball,
+holomorphic dependence and consistency on different radii.
+Reflection gives the stated relation of the two fields.
+
+Every term at an even frequency contains an even input.
+Using the bounded time integrals on the even propagators
+gives first $\|S_{\ev}\|_{Aa}\le C\eta^2+C\eta\|S_{\ev}\|_{Aa}$
+in the time supremum norm, and then $C\eta^3$ on its nonzero
+components. This proves \eqref{eq:stablesizes}. On comparing
+the first zero equation with the constant $-\eta^2 f_X/\Lambda$,
+the residual is $O(\eta^3)$, including the detuning, spatial
+term and the cubic. The terminal mismatch costs
+$O(\eta^2\exp(-pL^2/2))$ at zero time. Thus
+\[
+                  |S_0(0)+\eta^2 f_X/\Lambda|_{Aa}\le C\eta^3
+\]
+in that field. The amplitude comparison follows from
+\eqref{eq:q} and \eqref{eq:translate}.
+
+\textbf{Step 2. The derivative of the mixed problem.}
+Put $R=(\partial_X-\partial_Z-(\gamma/\eta)\partial_\tau)S$.
+Since $s_f'=\eta^3\gamma=\eps\gamma/\eta$, this derivative
+annihilates the explicit slow time in \eqref{eq:fastpoly}.
+The equations for $R$ are the linearized ones up to
+$O(\eta^\infty)$ in the norm on $Aa$, by the projection
+estimate of \lem{lem:translate} on using $2Aa$ in Step 1.
+The two extra Fourier moments needed for time differentiation
+are finite for fixed $\eta$. For instance, for the nonzero
+modes the forward equations with the known zero components
+have finite initial moments. The product inequality in
+\sref{sec:jets} propagates them. At the terminal
+end $R_0(L^2)=-(\gamma/\eta)\partial_\tau S_0(L^2)$ is bounded.
+At the initial end \eqref{eq:translate} gives
+\[
+ R_{\ne0}(0)=\frac{\gamma}{\eta}\left(
+     \mathcal F_m(0,X,P)-\mathcal F_m(0,X,S(0))\right)_{\ne0}
+                                      +O(\eta^\infty).
+\]
+The linear terms cancel because $P_{\ne0}=S_{\ne0}(0)$.
+The norm of the difference
+on the right before multiplication by $\gamma/\eta$ is at
+most $C\eta\|P_0-S_0(0)\|_{Aa}$.
+
+In the integral equation for $R$ use the norm
+$\sup_\tau\exp(-p\tau/4)\|R(\tau)\|_{Aa}$. Both propagators
+then have bounded integrals, with Lipschitz bound $O(\eta)$
+for the linearized cubic. The weighted terminal contribution
+is $O(\eta^\infty)$, so
+\[
+ \|R(0)\|_{Aa}\le
+ C|\gamma|\|P_0-S_0(0)\|_{Aa}+O(\eta^\infty).
+\]
+By the definition of $R$ and \eqref{eq:stableaux},
+\[
+ (\partial_X-\partial_Z)S_0(0)
+ =R_0(0)+\frac{\gamma}{\eta}\big(\mathcal F_m(0,X,S(0))\big)_0 .
+\]
+For $P$ the analogous formula holds with $O(\eta^\infty)$
+in place of $R_0(0)$ by \eqref{eq:translate}.
+By the spatial bounds of Step 1, the difference of the two zero
+components of $\mathcal F_m$ has norm at most $C\|P_0-S_0(0)\|_{Aa}$.
+Subtracting and dividing by $\eta^{8/3}$ gives \eqref{eq:relsp}.
+\end{proof}
+
+\subsection{The incident phase and the order of cancellation}
+By \lem{lem:arc} the two coefficients in \eqref{eq:Lj}
+cannot vanish together. If one lattice limit of $d_\eta$
+vanished on an interval as $\chi\to0$, the two terms would have
+to cancel at every point of the interval. We first show why
+the phase required for this is impossible.
+
+\begin{lemma}\label{lem:phase}
+In every lattice limit of \lem{lem:lattice} the function
+\[
+ \Phi_+\Phi_-=(2M\mathcal T)^{-\ii p}
+                         C_+C_-/\sqrt{PQ}
+\]
+for $\chi=0$ is nonconstant on each real interval with
+positive inputs.
+\end{lemma}
+\begin{proof}
+Write $C=C_+C_-$ and $C^\#(X)=\overline{C(\bar X)}$ in
+the limit. Then $PQ=CC^\#$. Constancy of the square of
+the indicated phase would imply
+\begin{equation}\label{eq:phaseid}
+ \frac{(C/C^\#)'}{C/C^\#}=2\ii p\,\mathcal T'/\mathcal T .
+\end{equation}
+If $P=Q$ identically, $\mathcal T=1/(6P)$ and $P$ has a
+complex zero by \lem{lem:lattice}. The right side has
+nonreal residue there, whereas a logarithmic derivative
+of a meromorphic function has integer residues.
+
+If $P\ne Q$ as functions, the meromorphic quotient $P/Q$
+has a zero or a pole. Otherwise it has an entire logarithm.
+The mean bound on its real part in Step~2 of the proof of
+\lem{lem:lattice} gives a polynomial logarithm. Periodicity
+then implies it is linear with purely imaginary slope, and
+positivity on a real interval implies zero slope. Reflection
+would give $P/Q=1$. On any subinterval with distinct inputs
+integration in \eqref{eq:g} gives
+\[
+ \mathcal T=\frac{P+Q}{2(P-Q)^2}
+                      -\frac{PQ}{(P-Q)^3}\log(P/Q).
+\]
+Continue around a zero or pole of $P/Q$ along a loop avoiding
+the discrete zeros and poles of the factors. The change of
+$\mathcal T$ is a nonzero meromorphic germ $J$, an integer
+multiple of $2\pi\ii PQ/(P-Q)^3$. After two circuits it
+is $2J$. On the other hand \eqref{eq:phaseid} is a scalar
+linear differential equation for $\mathcal T$ with single
+valued meromorphic coefficient. We may avoid its poles on
+the same loop. The two returns thus give $c\mathcal T$
+and $c^2\mathcal T$ for some $c\ne0$. The identities
+$(c-1)\mathcal T=J$, $(c^2-1)\mathcal T=2J$ are inconsistent.
+\end{proof}
+
+We can test cancellation on the real axis, including at
+$p\in\mathcal P$. The test concerns the leading amplitude
+and does not imply the vanishing of higher corrections.
+
+\begin{corollary}\label{cor:phase}
+Take any sequence $\eta\downarrow0$, $\chi\to0$ and $X$
+with $g(X)\le g_0$. Let $\Phi_\pm$ be the actual phases
+in \eqref{eq:polar}, and $w=w(p)$. Then $d_\eta(X)\to0$
+if and only if
+\begin{equation}\label{eq:phasetest}
+ \mathcal L_1(w)+w\ee^{\pi p}\eta^{-\ii\chi}
+                 \Phi_+\Phi_-\,\mathcal L_2(w)\longrightarrow0 .
+\end{equation}
+\end{corollary}
+\begin{proof}
+Every subsequence has a further subsequence as in
+\lem{lem:limit}. By \eqref{eq:innerconstants} the limit
+of $w\ee^{\pi p}\eta^{-\ii\chi}\Phi_+\Phi_-$ is $k/h$
+there, with $h\ne0$. By \prop{prop:LS} the expression
+in \eqref{eq:phasetest} tends to zero precisely when the
+outgoing coefficient $S$ in \eqref{eq:outgoing} is zero.
+This is equivalent to $d_\eta(X)\to0$ on that subsequence
+by Lemmas~\ref{lem:reverse} and \ref{lem:mismatch}.
+Applying this argument to any subsequence on which one
+of the two moduli is bounded below proves both implications.
+\end{proof}
+
+We next use the analytic neighborhood of \lem{lem:translate}
+to bound the order of a cancellation. Statements about
+complex zeros refer to a finite number of disks covering
+the region of interest.
+\begin{proposition}\label{prop:order}
+Fix any $0<p<1$. There are $\chi_0,c_2>0$ and a positive
+integer $d$ such that for $|\chi|\le\chi_0$ and all small
+$\eta$,
+\begin{equation}\label{eq:finiteorder}
+ \max_{0\le j\le d}|\partial_X^j d_\eta(X)|\ge c_2
+                                \qquad(g(X)\le g_0).
+\end{equation}
+This real set can be covered by a bounded number of disks
+of radii bounded below, on twice each of which
+\begin{equation}\label{eq:factord}
+ d_\eta(z)=G(z)\prod_{j=1}^k(z-z_j),\qquad
+ k\le d,\qquad |G|+|G|^{-1}+|G'|\le C .
+\end{equation}
+The centers of the disks are real. The zeros in each product
+are counted with multiplicities.
+\end{proposition}
+\begin{proof}
+If \eqref{eq:finiteorder} failed, there would be a sequence
+with $\eta\to0$, $\chi\to0$ and centers tending to a real
+point, such that every fixed derivative including order zero
+tends to zero at the centers. By \lem{lem:mismatch}, local
+uniform compactness gives a holomorphic limit on a disk of
+fixed radius about that point. It vanishes there by its
+Taylor series. In particular $Q_\eta\to0$ throughout a
+smaller real interval, using the moving triangles. The
+estimates on these triangles hold on that interval even if
+an endpoint of $\{g\le g_0\}$ occurs inside it, by Step~1
+of \lem{lem:translate}. In particular the same proof of
+\cor{cor:phase} applies there, since the terms in
+\eqref{eq:phasetest} use only the moving triangle.
+
+Take a lattice limit on this interval and a limit
+$\zeta$ of $\eta^{-\ii\chi}$ along the same subsequence.
+By \cor{cor:phase}, throughout this interval
+\[
+      \mathcal L_1(w)+w\ee^{\pi p}\zeta
+                      \Phi_+\Phi_-\,\mathcal L_2(w)=0
+\]
+with the limiting phases at $\chi=0$. Since $\mathcal L_1(w)\ne0$
+by \lem{lem:arc}, this identity requires $\mathcal L_2(w)\ne0$.
+Then $\Phi_+\Phi_-$ would be constant, contrary to \lem{lem:phase}.
+This proves \eqref{eq:finiteorder}.
+
+For the factorization, center a fixed small disk at any
+point in question. Every locally uniform limit on such
+translated disks has order of vanishing at most $d$ at zero.
+For each limit choose a smaller circle containing only its
+possible zero at the center and with no zeros on it.
+By the argument principle, for functions sufficiently close
+on the closed disk all zeros inside are in the concentric
+disk of one quarter the radius, and the number is unchanged.
+After division by the corresponding product the function
+and its reciprocal are uniformly bounded on the circle and
+hence inside. Cauchy's inequality bounds the derivative on
+half the disk. Compactness gives uniform constants and a
+positive lower bound for the available radii, by using a
+finite subcover of the family of translated functions and
+its limits. Covering the real set by disks with a quarter
+of these radii gives \eqref{eq:factord}.
+\end{proof}
+
+\subsection{Two spatial scales for the first hit}
+For the maximum we control the amplitude near the minima of $g$
+on $\{g\le C_0\eta L\}$ with $C_0$ fixed and large. For the root
+mean square we compare the normalized length $F_\eta(h)$ at a
+trial height $h$ with $\rho^2/p$ to find the quantile in
+\eqref{eq:qexit}. Figure~\ref{fig:sublevels} shows the two scales.
+\begin{figure}[tbp]
+ \centering
+ \input{figures/sublevels}
+ \caption{Thick segments mark sublevel sets of $g$ at one sweep rate (schematic).}
+ \label{fig:sublevels}
+\end{figure}
+Put
+\begin{equation}\label{eq:qmax}
+ q_*=\max_{g(X)\le g_0}\ee^{-pg(X)/\eta}q_\eta(X),\qquad
+                 A_X=\ee^{-K_*+pg(X)/\eta}q_* .
+\end{equation}
+Let $\mathcal B_\eta$ be the union of the real intervals
+of radius $2\eta$ about the real parts of all zeros used in
+\eqref{eq:factord}. Coordinates are taken modulo $2\pi$.
+Its length is $O(\eta)$. When \eqref{eq:nonzeroq} holds,
+we may decrease the disk radii by a fixed factor to have
+no such zeros, by Cauchy's inequality and \lem{lem:mismatch}.
+
+\begin{lemma}\label{lem:twoscales}
+Under \prop{prop:order}, $c\eta^{d/2}\le q_*\le C$.
+With $a=\eta^{5/4}$ define
+\[
+ B_X=\|\mathcal D_\eta(X,Z)-\mathcal D_\eta(X,0)\|_a .
+\]
+For every fixed $C_0$ and $g(X)\le C_0\eta L$ we have
+\begin{equation}\label{eq:nearm}
+               |d_\eta(X)|\le A_X,\qquad
+               B_X\le C\eta^{3/4}L A_X .
+\end{equation}
+For $g(X)\le g_0$, $X\notin\mathcal B_\eta$ we have
+\begin{equation}\label{eq:awaym}
+ |d_\eta(X)|\ge c\eta^d,\qquad B_X\le C\eta^{1/4}|d_\eta(X)|.
+\end{equation}
+The last estimates also hold at real points within $\eta/2$
+of such an $X$ in the domain, and $|d_\eta|$ there is
+comparable to $|d_\eta(X)|$.
+\end{lemma}
+
+\begin{proof}
+Within $\sqrt\eta$ of a minimum, $g\le C\eta$ by the second
+derivative bound. In this interval one can stay at distance
+$c\sqrt\eta$ from each of the at most $d$ zeros in the
+local product. This proves the lower bound for $q_*$.
+The upper bound follows from \lem{lem:mismatch}.
+
+We next estimate the center values on a complex disk of
+radius $r$ about $X$. Near the minima, take
+$r=\sqrt\eta/L$. The bound $|\gamma(X)|\le C\sqrt{g(X)}$
+follows from nonnegativity of $g$ and the uniform second
+derivative bound, by Taylor expansion towards smaller values.
+In particular $|\gamma|\le C\sqrt{\eta L}$ throughout the
+disk. On its real diameter $g$ changes by $O(\eta)$, so
+$|d_\eta|\le C A_X$ there. This bound holds on the full
+disk with a changed constant. Indeed, on the diameter choose
+a point at distance at least $c r$ from all the local
+zeros. Its distance to each zero is then at least a fixed
+multiple of the largest distance to that zero anywhere
+in the disk. Now use \eqref{eq:factord}. Away from
+$\mathcal B_\eta$ use $r=\eta/2$. Each factor in
+\eqref{eq:factord} has modulus at least $\eta$ and varies
+by a bounded factor on this disk. This gives the lower
+bound in \eqref{eq:awaym} and the bound
+$C|d_\eta(X)|$ on the disk. The same argument works
+at the indicated neighboring points. Reflection gives
+the same disk bounds for the second field.
+
+To pass to the polynomial, denote these upper bounds for
+the center values by $M_0$, and let $M(v)$ be the supremum
+of $\|\mathcal D_\eta\|_a$ on the disk of radius $v$.
+For $0\le v<v'\le r$ we have
+\begin{equation}\label{eq:polyd}
+ \sup_{|z-X|\le v}B_z
+ \le Ca\left(\frac1{v'-v}+
+       \frac{\sup_{|z-X|\le r}|\gamma(z)|}{\eta}\right)M(v')
+                                             +O(\eta^\infty).
+\end{equation}
+Here for complex centers $B_z$ uses both fields as before.
+Indeed the nonconstant terms are bounded by $a$ times the
+norm of the $Z$ derivative. Apply \eqref{eq:relsp} and
+Cauchy's inequality in the center variable. Since $M(v)$
+is at most $2M_0$ plus the left side, we iterate \eqref{eq:polyd}
+on equally spaced radii from $0$ to $r$, in a fixed number
+of steps larger than $4d+8$. The multiplier is
+$O(\eta^{3/4}L)$ in the first case and $O(\eta^{1/4})$
+in the second. Since $M(r)=O(1)$ and $M_0$ may be taken
+at least $c\eta^d$, this proves both assertions.
+\end{proof}

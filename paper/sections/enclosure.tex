@@ -1,0 +1,341 @@
+\section{A rational enclosure on the diffusion arc}\label{sec:arc}
+We prove \lem{lem:arc} for the normalized inverse equations.
+Throughout the appendix $0\le p\le1$, $w=(p-\ii)/(p+\ii)$,
+$h=1$ and $k=0$. Only the final enclosure involves a finite
+subdivision. First we bound the infinite odd system and the
+tails in the even system. All terminating decimals in the
+bounds denote exact rationals.
+
+\subsection{Factoring out a logarithm}
+In the equations of \sref{sec:volterra} we take $\kappa=0$
+in \eqref{eq:volasym} and $l=(1+w)/96$. Place a hat over each of $a,c,D,B,F,U,V$
+to indicate multiplication by $\exp(-l\xi\log\xi)$.
+This factor is one at zero and at one. In a product with
+fractions $t_i$ of the argument we now have the extra factor
+\[
+              \exp\left(l\xi\sum_i t_i\log t_i\right)
+\]
+inside the expectation with the hatted inputs. It is analytic
+at zero. The absolute series for this factor is bounded
+coefficientwise by $\exp(\lambda_0\xi)$ for the triple product,
+and by $\exp(\mu_0\xi)$ for the double product, with
+\[
+ |l|\le0.01474,\qquad \lambda_0=0.0163,\qquad
+                         \mu_0=0.0103 .
+\]
+Indeed $|1+w|\le\sqrt2$, and by concavity the entropy is
+at most the logarithm of the number of arguments. The first
+nine terms of the exponential series give $\log3<1.1$ and
+$\log2<0.694$.
+
+Consider the hatted odd equations as power series at zero.
+The terms of degree at most one are given by
+\eqref{eq:volasym} without the logarithm. They satisfy the
+coefficient equations by that expansion. At order $j\ge2$
+the high coefficients use only lower orders, and on the
+fundamental terms the norm of the same-order part is at most
+$3/(2j+1)$ by the Dirichlet marginal. Thus the formal solution
+exists uniquely and is even in the Fourier index.
+
+For each degree take the larger of the absolute fundamental
+coefficients of $\hat a,\hat c$, and separately the larger
+of their sums of absolute values over positive high frequencies.
+We claim that the sums over $j\ge2$ of these two bounds,
+weighted by $j$, are at most
+\[
+                         R=0.030,\qquad Z=0.039
+\]
+respectively. We verify strict improvements on any partial
+sum with an additional factor $u^j$, $0\le u\le1$.
+Those sums vanish at $u=0$, so the improvements give the
+bounds by continuity for every partial sum. All coefficient
+comparisons use nonnegative series, truncating outputs to
+the chosen order.
+
+For the calculation a pair $(a,b)$ bounds the sum of the
+series and the sum for its Euler derivative. Pairs add
+componentwise and multiply by
+$(a,b)(c,d)=(ac,ad+bc)$. Scalars denote $(a,0)$ and $[\,]_{2}$
+denotes the second entry. Put
+\[
+ \begin{gathered}
+ d=0.00695\ge |b_1|,\quad t=1/24,\quad
+ f_1=(d,d),\quad g_1=(t,t),\\
+ f_2=(R/2,R),\quad g_2=(Z/2,Z),\qquad
+ f=f_1+f_2,\quad g=g_1+g_2,\\
+ E_x=(1,x)/(1-x),\qquad E=E_{\lambda_0}.
+ \end{gathered}
+\]
+Thus $f$ bounds the fundamental deviation from one, $g$
+the positive high part. The exponential pair $E_x$ follows
+from $\exp(x)\le(1-x)^{-1}$ for $0\le x<1$.
+Use
+\begin{align*}
+ P_1&=(3f_1+g_1)/3+(3f_2+g_2)/5,\\
+ P_2&=(3f^2+2fg+2g^2)/15+
+                       (f^3+gf^2+2g^2f+4g^3/3)/105,\\
+ P_3&=1+(3f_1+9g_1)/3+(3f_2+12g_2)/5\\
+    &\qquad +(3f^2+24gf+12g^2)/15+
+                 (f^3+12gf^2+12g^2f+4g^3)/105 .
+\end{align*}
+The single deviations use $\E t_i=1/3$,
+$\E t_i^2=1/5$ for their first and higher orders.
+Two and three deviations use $\E t_1t_2=1/15$,
+$\E t_1t_2t_3=1/105$. For the fundamental coefficient
+at frequency one there are three pure sign choices.
+With one high index only $3,-1,-1$ and its permutations
+are possible. For two high absolute indices there are at most
+two sign choices for each placement, and for three there
+are at most four. Including the multiplier $1/3$ gives
+$P_1,P_2$. For the positive high output there is one pure
+choice, and with a single high of index three and two
+fundamentals there are three sign choices for each placement.
+All other terms with high inputs use at most four choices.
+These counts give $P_3$ before the high multiplier.
+The latter has absolute series bounded by
+$\xi/(3(8-\xi))$ with pair $(1/21,8/147)$.
+
+Subtracting the degree-one contributions in the majorants
+gives the desired improvements
+\begin{align*}
+ [P_1]_{2}-(3d+t)/3+[E]_{2}-\lambda_0+
+            [(E-1)P_1+E P_2]_{2}&<0.0297,\\
+              [E P_3(1/21,8/147)]_{2}-t&<0.0378 .
+\end{align*}
+The subtractions remove the degree-one terms of the
+nonnegative bounds, evaluated at one to bound all partial
+sums at $u\le1$. In particular no cancellation in the
+actual coefficients is required. The resulting series
+converge with one derivative up to $\xi=1$.
+Undoing the normalization and using \lem{lem:oddvol}
+identifies the solutions.
+
+For any $K$ among $\hat D,2\hat B,2\hat F$ we have $K(0)=e^2/3$,
+where $e$ is supported on $\{\pm1\}$ with both entries one. The common estimates are
+\begin{equation}\label{eq:arcK}
+ \begin{aligned}
+ |K_0(\xi)-2/3|&\le0.020\xi,& |K'_0(\xi)|&\le0.028,\\
+ \|(K(\xi)-K(0))_{\ne0}\|_1&\le0.097\xi,&
+                 \|K'_{\ne0}(\xi)\|_1&\le0.127 .
+ \end{aligned}
+\end{equation}
+For verification, set $f_*=f_1+3f_2/4$, $g_*=g_1+3g_2/4$.
+Including the constant terms, the two pairs for the zero
+and nonzero components are bounded by
+\begin{align*}
+ \tfrac23 E_{\mu_0}\big(1+f_*+(f^2+g^2)/8\big),\\
+ \tfrac23 E_{\mu_0}\big(1+f_*+2g_*+(f^2+4fg+2g^2)/8\big).
+\end{align*}
+Here the moments for one argument in the double product
+are $1/2,3/8$, and $\E_2 t(1-t)=1/8$. There are two signs
+giving zero when the absolute indices agree. For nonzero
+output there are two choices with two fundamentals and at
+most four otherwise. Subtracting $2/3$ from the first
+entry of each pair gives \eqref{eq:arcK}.
+
+\subsection{Enclosing the even equations}
+We now use $h=1,k=0$ in \eqref{eq:evenvol}.
+The even solutions are symmetric in $n$ by uniqueness and
+the symmetry of the kernels. In this subsection and the next
+we use $A=2/3$, $B=1/3$ and the variables
+\begin{equation}\label{eq:arcstates}
+ \begin{gathered}
+ y=\hat U_0,\quad Y=(1-\xi)^{1/3}y,\quad
+ x=2\hat U_2,\quad z=\hat V_0,\quad t=2\hat V_2,\\
+ u_H=\|\hat U_{|n|\ge4}\|_1,\quad v_H=\|\hat V_{|n|\ge4}\|_1,\\
+ (F,X,Z,T)=(1,0,0,0)+\int_0^\xi (y,x,z,t)\dd v .
+ \end{gathered}
+\end{equation}
+The letter $F$ here denotes a primitive and the kernel
+in \eqref{eq:kervol} is used only with a hat.
+Let $(a,b,c,d,u,v)$ be upper bounds for the integrals from
+zero to the current argument of
+$(|y|,|x|,|z|,|t|,u_H,v_H)$, respectively.
+We give pointwise estimates on any interval
+$[l_0,h_0]\subset[0,1]$ where the integral bounds hold.
+All quantities used on right sides are bounds over that
+interval or over the indicated history.
+
+In a convolution the kernel at $\xi-\xi'$ acquires a factor
+\[
+ J=\exp\left(l\left((\xi-\xi')\log(\xi-\xi')
+                   +\xi'\log\xi'-\xi\log\xi\right)\right).
+\]
+Since $\re l\ge0$, we have $|J|\le1$,
+$|J-1|\le0.011 h_0$ and
+$\partial_\xi J=l J\log(1-\xi'/\xi)$.
+At either endpoint in the convolution $J=1$.
+Use
+\begin{equation}\label{eq:arcerrors}
+ \begin{aligned}
+ d_0&=0.020 h_0,\qquad d_2=0.097 h_0,\qquad
+                    e_i=d_i+0.011 h_0 A\quad(i=0,2),\\
+ E_U&=e_2 a+(e_0+e_2)(b+u),\quad
+ E_V=e_2 c+(e_0+e_2)(d+v),\\
+ E_x&=d_2+E_U+E_V/2,\quad E_t=d_2/2+E_V+E_U/2,\\
+ E_z&=(d_0+e_0 a+e_2(b+u)/2)/2+e_0 c+e_2(d+v)/2 .
+ \end{aligned}
+\end{equation}
+The letters $E_x,E_t$ in \eqref{eq:arcerrors} are error
+bounds. In particular $E_x$ bounds the sum over nonzero
+outputs in the first equation due to replacing all kernels
+by their constant terms. Indeed the zero and nonzero
+deviations in \eqref{eq:arcK} have bounds $d_0,d_2$ in
+the source and $e_0,e_2$ in a convolution. For a contribution
+from nonzero inputs to zero output, the maximum nonzero
+coefficient of a kernel is bounded by half its nonzero sum
+by symmetry. This gives $E_z$, including the factor $1/2$
+on terms with $\hat F$.
+
+Define linear forms on $P=(F,X,Z,T)$ by
+\[
+ \begin{aligned}
+ R_x(P)&=AF+AX+BZ+BT,\qquad
+ R_t(P)=BF+BX+AZ+AT,\\
+ R_z(P)&=BF+(B/2)X+AZ+BT .
+ \end{aligned}
+\]
+The first two nonnegative frequencies and their reflections
+in \eqref{eq:evenvol} give
+\begin{equation}\label{eq:arclinear}
+ \begin{aligned}
+ |(3+\xi)x-R_x(P)|&\le Bu+Bv/2+E_x,\\
+ |(\xi-w^{-1})z-R_z(P)|&\le E_z,\\
+ |(\xi+3w^{-1})t-R_t(P)|&\le Bu/2+Bv+E_t,\\
+ u_H&\le (Bb+4Bu+Bd/2+2Bv+E_x)/(15+l_0),\\
+ v_H&\le (Bd+4Bv+Bb/2+2Bu+E_t)/(15-h_0).
+ \end{aligned}
+\end{equation}
+For these bounds, the constant kernel $e^2/3$ has entries
+$A,B,B$ at $0,2,-2$. Its full sum is $4B$, and only the
+shift by two away from zero sends a frequency of modulus two
+to the tail. The last divisors use $n^2-1\ge15$ there.
+
+As in \eqref{eq:volpsi}, write
+$(\xi-1)y=A\int_0^\xi y+\psi(\xi)$, now with the hatted
+kernels and the factor $J$. Thus
+\[
+              Y'=-(1-\xi)^{-2/3}\psi',\qquad Y(0)=-A .
+\]
+We use provisional bounds on the whole history through
+the current point,
+\begin{equation}\label{eq:arcboot}
+ |Y|\le7/4,\qquad |x|,|z|,|t|,|\psi'|\le1/2,\qquad
+                                    u_H,v_H\le1/16 .
+\end{equation}
+Then
+\begin{equation}\label{eq:arcy}
+ \begin{split}
+ |\psi'-Bx-Bz-Bt/2|\le E_y
+   :={}&0.028(1+a+c/2)\\
+       &+0.127(b+u+(d+v)/2)/2+0.049 .
+ \end{split}
+\end{equation}
+In the derivative the three boundary terms are exactly
+$Bx+Bz+Bt/2$. The direct $y$ term was removed.
+Differentiating the hatted kernels costs the first two
+terms by \eqref{eq:arcK}. For the derivative on $J$ use
+\[
+ \int_0^\xi|\log(1-v/\xi)|(1-v)^{-1/3}\dd v\le9/4,
+           \qquad \int_0^\xi|\log(1-v/\xi)|\dd v=\xi
+\]
+by scaling. The contribution is at most
+\[
+ 0.01474\left((A+0.020)\tfrac74\,\tfrac94+
+      (A+0.097)\tfrac34\,\tfrac9{16}+(A+0.020)/4\right)<0.049 .
+\]
+Differentiation on $\xi<1$ is justified by the integrable
+logarithm, first off the endpoint and then by a limit.
+These formulas also give continuity of $\psi'$ at zero.
+
+\subsection{Finite arithmetic}
+We specify the disk calculation for \eqref{eq:arcbound}. Divide
+$[0,1]$ into sixteen closed intervals of equal length with
+disjoint interiors. At the midpoint $p_m$ of each use
+\[
+       W=\frac{p_m^2-1+2\ii p_m}{1+p_m^2},\qquad
+       |w^{-1}-W|\le d_w=1/16 ,
+\]
+since $|(w^{-1})'|\le2$ on the real axis. For this whole
+parameter interval use the cells
+$[l_0,h_0]=[\xi_i,\xi_{i+1}]$,
+$\xi_i=1-(1-i/96)^3$, $0\le i<96$. Put
+$m=(l_0+h_0)/2$, $\Delta=h_0-l_0$, $\delta=\Delta/2$ and
+\[
+ \Delta_F=\tfrac32\big((1-l_0)^{2/3}-(1-h_0)^{2/3}\big),
+                  \qquad \Delta_Y=3/96 .
+\]
+These are the integrals of $(1-\xi)^{-1/3}$ and
+$(1-\xi)^{-2/3}$ on the cell.
+
+At the left end we have disks for $P,Y$ with centers $P_c,Y_c$
+and radii $r_P,r_Y$. Initially the disks are points as specified
+in \eqref{eq:arcstates} and $Y_c=-A$. The six integral bounds
+start at zero. To bound the entire cell, leave the centers fixed
+and use
+\[
+ \begin{gathered}
+ r_Y^*=r_Y+\Delta_Y/2,\qquad M_Y=|Y_c|+r_Y^*,\\
+ r_P^*=r_P+(\Delta_F M_Y,\Delta/2,\Delta/2,\Delta/2).
+ \end{gathered}
+\]
+Increase the first four integral bounds by the same increments
+as $r_P$ and the last two by $\Delta/16$ each. In the estimates
+on the cell, including \eqref{eq:arcerrors}, use these increased
+bounds. All these estimates follow from \eqref{eq:arcboot}
+on any initial part of the cell where it holds.
+
+From \eqref{eq:arclinear} use the disks with centers
+\[
+ x_c=R_x(P_c)/(3+m),\quad z_c=R_z(P_c)/(m-W),\quad
+                   t_c=R_t(P_c)/(m+3W)
+\]
+and radii
+\[
+ \begin{aligned}
+ r_x&=\big(R_x(r_P^*)+Bu+Bv/2+E_x+\delta|x_c|\big)/(3+l_0),\\
+ r_z&=R_z(r_P^*)+E_z+(d_w+\delta)|z_c|,\\
+ r_t&=\big(R_t(r_P^*)+Bu/2+Bv+E_t+(3d_w+\delta)|t_c|\big)/(3-h_0).
+ \end{aligned}
+\]
+Here $|\xi-w^{-1}|\ge1$ since $\re w\le0$. For $\psi'$ use \eqref{eq:arcy} with
+$g_c=Bx_c+Bz_c+Bt_c/2$ and $r_g=E_y+Br_x+Br_z+Br_t/2$.
+Bound $|x|,|z|,|t|,|\psi'|$ by the moduli of the centers plus
+the radii, and use \eqref{eq:arclinear} for the tails.
+
+The initial bounds in \eqref{eq:arcboot} hold strictly.
+Indeed at zero $|x|=2/9$, $|z|=1/3$, $|t|=1/9$ and both
+tails vanish. The boundary terms in $\psi'$ and the direct
+kernel derivative give $|\psi'(0)|\le11/54+0.028$.
+The cell estimates strictly improve \eqref{eq:arcboot} as
+reported below. Continuity therefore gives the bounds on each
+cell and at the last endpoint in the sense of limits. For the next cell use the old left disks plus the disks
+\[
+ \begin{gathered}
+ (\Delta_F Y_c,\Delta_F r_Y^*),\quad
+ (\Delta x_c,\Delta r_x),\quad
+ (\Delta z_c,\Delta r_z),\quad
+ (\Delta t_c,\Delta r_t),\quad
+ (-\Delta_Y g_c,\Delta_Y r_g)
+ \end{gathered}
+\]
+in the order $F,X,Z,T,Y$. Increase the old six integral bounds
+by $\Delta_F M_Y$ for the first and by $\Delta$ times the
+respective cell bounds for the other five.
+
+For reproducibility, take $N_0=10^{15}$. Replace each modulus
+of a center with squared modulus $q$ by
+$(1+\lfloor\sqrt{\lfloor N_0^2q\rfloor}\rfloor)/N_0$.
+After each cell round the two coordinates of each updated
+center down to multiples of $1/N_0$, add $2/N_0$ to its
+updated radius and round that radius up on the same grid.
+Round the six updated integral bounds up as well. All other
+operations are rational and exact. Over the $16\cdot96$
+cells the upper bounds, in the order
+$|Y|,|x|,|z|,|t|,u_H,v_H,|\psi'|$, are at most
+\[
+      (1.51,\ 0.236,\ 0.386,\ 0.243,\ 0.026,\ 0.022,\ 0.318).
+\]
+At the sixteen final endpoints $\re Y_c+r_Y<-0.0956$.
+Since the hat factor is one at $\xi=1$, $Y(1)=\mathcal L_1(w)$.
+This proves \eqref{eq:arcbound}.

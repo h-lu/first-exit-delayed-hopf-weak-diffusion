@@ -1,0 +1,556 @@
+\section{Passage near a pair of complex singularities}\label{sec:jets}
+
+A complex contour that passes the first singularity at one
+spatial point may already cross a cut at a neighboring point.
+We therefore work near a chosen center $X$. In each slowly
+varying factor we retain a Taylor polynomial about $X$, keeping
+every harmonic of the fast angle. On a spatial interval of length $O(\eta)$ the
+Taylor remainder must stay small even after amplification by
+$\exp(C/\eta)$. This explains the choice of degree of order
+$1/\eta$ and the need to estimate the residual in the PDE.
+
+\subsection{A local system with all fast harmonics}
+Decrease $h_0,g_0>0$ in \prop{prop:entrance} and
+\lem{lem:lattice} if necessary. We first take $g(X)\le g_0$,
+$T_X$ as in \eqref{eq:shift}, and a large fixed $K_*>1$.
+We choose $x_i=t_X-\Delta_0$ with $\Delta_0=h_0+2g_0$,
+so the initial section is strictly before $t_*-h_0$.
+The length of the time interval will then be independent of
+the central spatial point.
+Since
+$\re(\Lambda(1-\ii p))=0$, the zero harmonic of $u$ has no
+leading exponential growth on a line of slope $-p$.
+A line with this slope through the shifted center
+$T_X+\ii Y$ meets the real axis at $T_X+Y/p$. For the
+reflected field we use slope $p$. We stop short of both
+centers by working on the triangle
+\begin{equation}\label{eq:triangle}
+ x_i\le x\le x_f=T_X+(Y-K_*\eta)/p,\qquad
+ |y|\le p(x_f-x),\qquad t=x+\ii y .
+\end{equation}
+Figure~\ref{fig:triangle} shows the paths for the zero harmonics
+$u_0,v_0$ of the two local fields and the horizontal paths for
+$n\ne0$. The dots at the ends of the cuts mark singularities
+of \eqref{eq:pair}. The dot at $x_f$ marks the real vertex.
+The open circles are the shifted centers for \eqref{eq:corrected}.
+We draw the case $\Gamma>0$, which holds for sufficiently small
+$|\chi|$.
+\begin{figure}[tbp]
+ \centering
+ \input{figures/passage}
+ \caption{Paths in complex time, with the shift and the margin
+ $K_*\eta/p$ at the real vertex exaggerated.}
+ \label{fig:triangle}
+\end{figure}
+
+For small $h_0,g_0$ the left edge of \eqref{eq:triangle}
+lies in $|y|<3Y/2$. Put
+\begin{equation}\label{eq:dr}
+ r(t)=\min(1,|T_X+\ii Y-t|,|T_X-\ii Y-t|).
+\end{equation}
+It is comparable to
+$\min(1,K_*\eta+|x-T_X|+||y|-Y|)$ throughout the triangle.
+Near the upper singularity the number $z_0$ of \eqref{eq:shift}
+satisfies
+\[
+ \re(\Lambda z_0)=p(T_X-x)+Y-y\ge K_*\eta .
+\]
+Thus its argument stays in a fixed closed subsector of
+$(-\pi,\pi)$, and likewise after reflection near the other
+singularity. For $g(X)>g_0$ we shall need just the triangle
+with $x_i=t_*-h_0$, $T_X$ replaced by $t_*+g_0/2$ and $r(t)=1$.
+In this case the unshifted pair is uniformly regular on a
+neighborhood of the triangle by \lem{lem:slit}. Indeed, each
+ray of the cut in the $t$ plane starts at $t_X+(2j+1)\ii Y$
+and goes horizontally to the right. Compactness also covers
+data tending to a common zero. The same argument gives uniform
+bounds in the first triangle outside fixed neighborhoods of
+$T_X\pm\ii Y$.
+
+For the local fields $u_n,v_n$ let $Z$ denote slow spatial
+displacement from $X$. For $C_*,R_*>1$ and $\kappa>0$ use
+\begin{equation}\label{eq:radius}
+ m_*=\lceil C_*/\eta\rceil,\qquad
+ a(x)=R_*\eta(1+x_f-x)+\kappa(T_X-x)_+^{5/4}.
+\end{equation}
+Here $a(x)$ denotes a radius only when used in a norm
+or with the real argument $x$ in this section. For the
+regular triangle omit the last term. Let $[\,\cdot\,]$ be
+Taylor projection to powers $0,\ldots,m_*$ of $Z$.
+We use the norms
+\[
+ |P|_a=\sum_{j=0}^{m_*}|P_j|a^j\quad
+ (P=\textstyle\sum_j P_j Z^j),\qquad
+ \|u\|_a=\sum_n(1+|n|)|u_n|_a .
+\]
+All products in the local system use ordinary convolution in
+$n$ and Taylor projection in $Z$. Their norm is bounded by the
+product of the norms. In particular there is no reduction of
+a large slow frequency modulo $N$.
+
+Start at $x=x_i$ with $u_n=[U_n(t,X+Z)]$,
+$v_n=[V_n(t,X+Z)]$ from \prop{prop:entrance}. For $u_n$
+take slope $d_n=0$ if $n\ne0$, $d_0=-p$. For $v_n$ reverse
+the slopes. With $f_X=[f(X+Z)]$ solve
+\begin{equation}\label{eq:jets}
+ \begin{aligned}
+ (\partial_x+d_n\partial_y)u_n&=(1+\ii d_n)\mathcal A_n(u,v),\\
+ \mathcal A_n(u,v)&=L_{n,0}(t)u_n+\mathcal D_n u_n
+       -\eta^{-1}\beta [u^2v]_n+\eta f_X\mathbf1_{\{n=0\}},\\
+ \mathcal D_n&=2\ii D\Lambda nN\eta^3\partial_Z
+                     +D\Lambda\eta^3\partial_Z^2 .
+ \end{aligned}
+\end{equation}
+In the second field interchange $u,v$ and use
+$\overline{L_{n,0}(\bar t)}$, $\bar\beta$, and
+$2\ii D\bar\Lambda nN\eta^3\partial_Z+D\bar\Lambda\eta^3\partial_Z^2$.
+In particular $v_n(x,0,Z)=\overline{u_{-n}(x,0,\bar Z)}$
+by uniqueness. In formulas such as $u_n(x,0,Z)$ the first
+two arguments are the real and imaginary parts of time.
+
+Use the scaled fields
+\begin{equation}\label{eq:scaledfields}
+ A=(u_1,u_{-1},v_{-1},v_1)/\sqrt\eta,\quad
+ O_n=u_n/\sqrt\eta\ \ (n\text{ odd}),\quad
+ E_n=u_n/\eta^2\ \ (n\text{ even})
+\end{equation}
+and write $O^*,E^*$ for the corresponding sequences of the
+second field, in their ordinary order of frequencies. In
+particular $O^*_{-j}=A_j^*$. Put
+$h=-f_X/\Lambda$, $k=-f_X/\bar\Lambda$.
+
+To compare the local and physical solutions we need estimates
+both near the singularities and on the real axis. In small disks
+about $T_X\pm\ii Y$ we use $[A^0]$ from \eqref{eq:corrected}
+and its reflection, with the slow argument $X+Z$. Outside
+the disks we use $[a(t,X+Z)]$ for $[A^0]$. The disks can
+be chosen with the same fixed small radius, less than $h_0/4$.
+The estimates agree on their boundaries up to a change of
+constants.
+
+\begin{proposition}\label{prop:jets}
+Given any $B_*>0$ one can take $C_*$ sufficiently large and
+then $R_*$ arbitrarily large, $\kappa$ sufficiently small
+and $K_*$ sufficiently large, all fixed before taking $\eta$
+small. The local solution exists throughout \eqref{eq:triangle}
+and its regular variant. With $a=a(x)$, $r=r(t)$ it satisfies
+\begin{equation}\label{eq:localbounds}
+ \begin{aligned}
+ \|A-[A^0]\|_a+\|O_{|n|\ge3}\|_a&\le C\eta r^{-3/2},\\
+ \|E_{\ne0}\|_a&\le C\eta/r,\\
+ |E_0-h|_a+|E_0^*-k|_a&\le C(\eta/r)^{2/3}.
+ \end{aligned}
+\end{equation}
+Bounds on a sequence include the corresponding reflected bound.
+In a fixed neighborhood of the upper singularity,
+with $z=\Lambda(T_X+\ii Y-t)/\eta$, one also has
+\begin{equation}\label{eq:incoming}
+ \begin{aligned}
+ |E_0^*-k|_a&\le C\eta/r,\\
+ |E_0-h|_a&\le C\eta m(r)/r\qquad(\im z\le0).
+ \end{aligned}
+\end{equation}
+The defect $(\partial_y-\ii\partial_x)(u,v)$ has norm
+$\le\exp(-B_*/\eta)$. On $|Z|\le R_*\eta/2$, the function
+\begin{equation}\label{eq:reconstruct}
+ \widetilde u(s,X+Z)=
+        \sum_{n\in\Z}\ee^{\ii nN(X+Z)}u_n(x,0,Z),
+ \qquad s=s_0+\eta^3 x,\quad Z\in\R ,
+\end{equation}
+has initial error and residual in \eqref{eq:local} bounded by
+$\exp(-B_*/\eta)$, with $B_*$ prescribed in advance.
+On this real interval $|\widetilde u|\le C\sqrt\eta$.
+\end{proposition}
+
+The proof of \prop{prop:jets} occupies the rest of this section. First we control spatial
+derivatives and the error in analytic continuation.
+We next estimate the odd components along horizontal paths,
+including the variation of the carrier amplitudes caused by
+the third harmonics. Finally we use the two different slopes
+for the low frequencies. The real part of the coefficient of
+a simple pole in their equations gives the exponent $2/3$.
+
+\subsection{Derivative losses and the two time directions}
+We first justify differentiation and changes of path for the
+Taylor polynomials. For each fixed $\eta$ local existence follows by variation of constants
+along the lines of \eqref{eq:jets}, whose backward portions
+remain in the triangle. The translations in $y$ preserve suprema, and the
+diagonal evolution on $|n|\ge2$ is bounded by
+$\exp(-c_1 n^2(x-x')/\eta)$. In the finite space of
+polynomials the operator $\partial_Z$ is bounded.
+Consequently the term with $n\partial_Z$ in the integral has
+at most an integrable $(x-x')^{-1/2}$ singularity. Contraction
+on short intervals in the sum norm, with continuous dependence
+on the initial values, gives continuation while the norm is
+bounded. The same iteration for the $y$ derivative is linear
+once the solution is known. Equivalently, one may first
+differentiate the iterates and use convergence on shorter
+intervals. The equations hold componentwise, also at the edges
+by one-sided limits.
+
+For fixed $\eta$ the sum norm also stays finite with the weight
+$(1+|n|)^3$.
+To see this at entry, Cauchy's inequality bounds the time
+derivative of the actual solution on a narrower strip near
+the initial segment. Since $|L_{n,m}|\ge c_1 n^2/\eta$ when
+$|n|\ge2$, solving \eqref{eq:band} for $\widehat U_n(m)$
+gives two additional powers of $|n|$ in the sum. For a product
+we can put the weight on one factor at a time, since
+$(1+|n_1+n_2+n_3|)^3\le9\sum_j(1+|n_j|)^3$.
+The integral bound for $n\partial_Z$ then gives a linear
+inequality for the higher norm with locally integrable
+kernel, while the original norm stays bounded. Subdivision
+into short intervals bounds the higher norm. This justifies
+the differentiations in \eqref{eq:reconstruct}. For uniform
+bounds below one may use finite partial sums before
+summing nonnegative upper bounds.
+
+For a polynomial $P$ put
+$N_a(P)=\sum j|P_j|a^j$. Along a path parametrized by $x$
+the upper derivative of $|P|_{a(x)}$ includes the contribution
+$(a'/a)N_a(P)$. The spatial costs satisfy
+\begin{equation}\label{eq:derjet}
+ |\partial_ZP|_a\le N_a(P)/a,\qquad
+ |\partial_Z^2P|_a\le m_* N_a(P)/a^2 .
+\end{equation}
+For bounded slopes their contribution is at most
+\[
+ C\big(|n|\eta+\eta^3 m_*/a\big)N_a(P)/a .
+\]
+For $|n|\le1$ this costs at most half the available decrease
+since $-a'\ge R_*\eta$ and $a\ge R_*\eta$.
+For $|n|\ge2$ we also use
+$\eta|n|m_*/a\le C C_* |n|/(R_*\eta)$ and absorb it
+in the negative real part. Thus on the horizontal paths the
+high frequencies retain damping $c_2 n^2/\eta$. These estimates
+also hold in any fixed equivalent norm on the four fundamental
+components, on increasing $R_*$. We shall use a change of
+coordinates with bounded condition number, depending on $t$
+but independent of $Z$.
+
+Assume for now that $\|O\|_a\le C_1r^{-1/2}$ and
+$\|E\|_a\le C_2$ and use the reflected assumptions. We justify
+changes of path despite Taylor projection. Put
+$\mathcal R=(\partial_y-\ii\partial_x)(u,v)$. On the initial
+section its norm is at most $\exp(-3B_*/\eta)$, with any
+prescribed increase of $B_*$ if needed. To see this, for
+each slope $d$ use
+\[
+ \partial_y u_n-\ii\partial_xu_n
+       =(1+\ii d)(\partial_y u_n-\ii\mathcal A_n).
+\]
+The actual data are holomorphic and satisfy \eqref{eq:band}.
+On the narrower initial strip a reduction of indices in a
+product costs $C\ee^{-c_3 N}$ since the old offset exceeds
+$J$ and the new modulus does not exceed the old modulus.
+The same bound applies to the difference between the original
+source and $f_X$ in the zero band with no source elsewhere.
+The factors $1+|n|$ are harmless. For the derivatives in
+$\mathcal D_n$ the only additional discrepancy comes from
+powers $m_*+1,m_*+2$ of the original series in $Z$.
+The initial moment bound on a fixed larger spatial disk costs
+at most a power of $\eta^{-1}$ by \eqref{eq:band}.
+Taking $a(x_i)$ less than a quarter of the
+available radius gives an error bounded by $C\eta^{-C}4^{-m_*}$.
+These bounds give the assertion at entry by the choices of
+$C_*$ and $\kappa$.
+
+Applying $\partial_y-\ii\partial_x$ to \eqref{eq:jets}
+gives the system linearized at the local solution, since all
+explicit time coefficients are holomorphic. For $n=0$ the
+leading coefficient $(1-\ii p)\Lambda/\eta$ has zero real part,
+and for the reflected field the same holds on its own slope.
+Using \eqref{eq:derjet} we obtain a Gronwall bound for the
+supremum in $y$ of the norm of $\mathcal R$, with coefficient
+\[
+ C\left(1+\sup_y r(x+\ii y)^{-1}\right)
+ \le C'\left(1+\frac1{K_*\eta+|x-T_X|}\right).
+\]
+Here the product derivative costs
+$C\eta^{-1}(\sqrt\eta\,r^{-1/2}+\eta^2)^2$.
+For the sum over $n$ integrate the horizontal components
+together at fixed $y$, and take the two zero components
+separately on their slopes before taking suprema. The total
+loss is at most a power of $\eta^{-1}$. In particular the
+defect stays below $\exp(-2B_*/\eta)$.
+On another path of bounded slope $d'$ the equation for $u_n$
+now has right hand side $(1+\ii d')\mathcal A_n$ up to
+$(d'-d_n)\mathcal R_n/(1+\ii d_n)$.
+This also proves the defect estimate needed after scaling.
+
+\subsection{Odd harmonics and the carrier error}
+On a horizontal segment the leading pair can be large only near
+one of the two singularities. We use the following elementary
+geometric bounds. Along the segment before an endpoint with
+distance $r_e$, $r\ge c_4 r_e$. When the segment passes $T_X$,
+the part to its right has length at most $||y|-Y|/p$ up
+to the cap in \eqref{eq:dr}, and $r$ there is comparable
+to the distance at $T_X$. On the left the distance is comparable
+to $|x-T_X|+||y|-Y|$ in the disks. In particular
+\begin{equation}\label{eq:horizontal}
+ \int \frac{r^{1/3}+\eta m(r)/r+a(x)/r}{r}\dd x\le C,\qquad
+ \int \frac{\eta\,\dd x}{r^2}\le C/K_* .
+\end{equation}
+The integrals are over any such segment. For the radius term
+use $a(x)\le C R_*\eta+\kappa r^{5/4}$ near either singularity
+and take $K_*$ large compared with $R_*$. The same choices
+give $a(x)$ smaller than a fixed small fraction of the disk of
+analyticity in \lem{lem:shift}. Thus the norm of the Taylor
+projection of an analytic comparison is bounded by twice its
+supremum there. Its derivatives of orders one and two cost
+$C/r$ and $C/r^2$. Commuting projection with these derivatives
+costs at most $C\,2^{-m_*}$ times the corresponding bounds
+by the spare radius.
+
+We derive the first estimate of \eqref{eq:localbounds} under
+the additional provisional bound
+\begin{equation}\label{eq:provisional}
+ \|A-[A^0]\|_a\le L_1\eta r^{-3/2}
+\end{equation}
+for a large fixed $L_1$ and $K_*\gg L_1$. At the boundaries
+of the disks, the right side may be increased by a fixed
+multiple of $\eta$ when changing comparisons. In the odd
+equations the terms with two even factors cost
+$C\eta^3\|O\|_a\|E\|_a^2$. The remaining nonlinearities are
+ordinary cubics in the odd fields.
+The high odd components have size at most $C\eta r^{-3/2}$
+by \eqref{eq:derjet}, since the integrated exponential on the
+horizontal path costs $C\eta$ on sources of size $Cr^{-3/2}$.
+The initial terms obey the same estimate by
+\eqref{eq:initialsection}.
+
+More precisely, let $S$ consist of the two terms
+$\eta c_3[(A^0_j)^2(A^0_{-j})^*]$ at $3j$ and zeros at the
+other high odd frequencies, with the reflected formula for
+the other field. Between changes of comparison, starting at
+$x_b$, we have
+\begin{equation}\label{eq:slave}
+ \|O_{|n|\ge3}-S\|_a
+ \le C(1+L_1)\eta^2 r^{-5/2}
+          +C\eta\exp(-c_5(x-x_b)/\eta).
+\end{equation}
+Indeed $-8\Lambda S/\eta$ cancels the cubic of the comparison
+carriers in the high equations. The true carrier difference
+and products containing a high harmonic each cost at most
+$C(1+L_1)\eta r^{-5/2}$ before integration. The time derivative
+of $S$ is bounded by $C\eta r^{-5/2}$ by
+\eqref{eq:corrected}. The difference $L_{3j,0}+8\Lambda/\eta$
+is bounded, and the spatial terms on $S$ have bound
+$C\eta(\eta/r+\eta^3/r^2)r^{-3/2}$.
+Integration gives \eqref{eq:slave}, since at the starting
+sections the distance has a fixed positive lower bound.
+We apply this estimate with a fresh initial bound at a
+change of comparison.
+
+Put $B_1=A-[A^0]$. Its equation has the linear term
+$\mathcal F'(A^0)B_1$ with Taylor projection and the spatial
+operators on $B_1$. The remaining inhomogeneity satisfies
+\begin{equation}\label{eq:carrierres}
+ \begin{split}
+ \|{\rm inhomogeneity}\|_a\le{}&
+ C\eta r^{-5/2}
+ \left(r^{1/3}+(m(r)+L_1+L_1^2)\eta/r\right)\\
+ &+C\eta r^{-1}\exp(-c_5(x-x_b)/\eta).
+ \end{split}
+\end{equation}
+To verify this, the terms linear in $S$ with two comparison
+carriers are exactly $\eta\mathcal G(A^0)$ of \eqref{eq:vec}.
+All terms with two errors or two high harmonics are bounded
+by $C(1+L_1)^2\eta^2 r^{-7/2}$. The error
+\eqref{eq:slave} has multiplier $O(1/r)$.
+The detuning $L_{\pm1,0}-\lambda$ is $O(\eta)$ and the
+spatial terms on the comparison cost
+$C(\eta/r+\eta^3/r^2)r^{-1/2}$. The remaining comparison
+error is \eqref{eq:rescomp} in the disks, and $O(\eta)$
+outside. These estimates give \eqref{eq:carrierres}.
+
+Inside a disk, divide by the central $\mathcal H$ and
+diagonalize $\mathcal J$. The Taylor norm of the error matrix
+in \eqref{eq:variation} is bounded by
+$C(r^{1/3}+\eta m(r)/r+a(x)/r)/r$, using the Taylor series
+for the spatial difference on the larger disk. Its integral
+is bounded by \eqref{eq:horizontal}. The two spatial derivative
+terms on the unknown are absorbed by \eqref{eq:derjet} in
+these coordinates. In the diagonal norm the real upper rate is
+\[
+ \max\{\re(1/z_0),-\tfrac13\re(1/z_0),0\}.
+\]
+While $x\le T_X$ its integral is the logarithm of the ratio
+of initial to final distance, since
+$\partial_x\log|z_0|=-\re(1/z_0)$. For $x>T_X$ the ratio
+of distances stays bounded by the horizontal geometry.
+Undoing $\mathcal H$ adds the power $1/2$ of this ratio.
+The linear bound from $x'$ to $x$ is therefore
+$C(r(x'+\ii y)/r(x+\ii y))^{3/2}$.
+It also holds through regular portions by bounded evolution,
+since there are only a bounded number of changes.
+
+Using this bound in \eqref{eq:carrierres}, adding the initial
+error in \eqref{eq:initialsection} and the changes of
+comparison, gives
+\begin{equation}\label{eq:improved}
+ \|B_1\|_a\le C\eta r^{-3/2}
+          \big(1+(L_1+L_1^2)/K_*\big).
+\end{equation}
+Indeed the leading two integrals are bounded by
+\eqref{eq:horizontal}, and the last exponential has integral
+$O(\eta)$. Thus we can choose $L_1$ and then $K_*$
+to improve \eqref{eq:provisional} by a fixed factor.
+This also bounds the total odd norm by a fixed multiple of
+$r^{-1/2}$ independent of $K_*$.
+
+\subsection{The even response}
+In the even equations for $E,E^*$ from \eqref{eq:scaledfields}
+the terms with two odd inputs have
+bounded coefficients away from the singularities. Near a
+singularity one zero component can be estimated on a path
+with exponential damping. For the other zero component
+we retain the leading diagonal term. We give the estimates
+first near the upper singularity, then between the two
+singularities.
+
+\textbf{Step 1. Damping.}
+Under $\|E\|_a\le C_2$ the high even bound is
+$C(1+C_2)\eta/r$. Indeed their sources have norm at most
+$C C_2/r+C\eta^3 C_2^3$, and the paths are horizontal.
+Take $\eta$ small after $C_2$. In the upper region
+$y\ge Y-\delta_0$ with fixed small $\delta_0>0$, we have
+$x\le T_X+\delta_0/p$. Choose $h_0,g_0,\delta_0$ small
+enough that the backward line of slope $q>p$ from every
+such point stays in the triangle, with positive imaginary
+part up to $x_i$. Indeed the total drop on the line is
+at most $q(h_0+2g_0+\delta_0/p+o(1))$. Along this line
+the rate on $E_0^*$ has real part
+$(p-q)/\eta+O(1)$. After subtraction of $k$, the source
+has norm at most $C(1+C_2)/r$, including the exponentially
+small defect. For any point a real length $l$ back on this
+line, the reciprocal distance there is at most
+$C(1+l/\eta)/r_e$ by the Lipschitz bound on $r$ and
+$r\ge c K_*\eta$. Hence
+\begin{equation}\label{eq:opposite}
+ |E_0^*-k|_a\le C(1+C_2)\eta/r .
+\end{equation}
+
+\textbf{Step 2. The undamped direction.}
+Write $a^0$ for the sequence consisting of the two unstarred
+comparison carriers and $a^{0*}$ for the other two, with their
+actual signs of frequency. Define the scalar polynomials
+\[
+ D_1=-2\beta [a^0 a^{0*}]_0,\qquad
+ D_2=-\beta [(a^0)^2]_0,\qquad
+ D_3(t)=(s_0-p)/\eta+\eta^2 t .
+\]
+Here and below subscript zero on a product denotes its constant
+coefficient in the fast angle. On each piece of the comparison
+$|D_j|_a\le C/r$, $|\partial_t D_j|_a\le C/r^2$.
+The zero equation, expressed as a complex derivative along
+its own line, reads
+\begin{equation}\label{eq:zero}
+ \begin{split}
+ \frac{(\partial_x-p\partial_y)E_0}{1-\ii p}
+ ={}&\Lambda(E_0-h)/\eta+\mathcal D_0 E_0
+        +(D_3+D_1)E_0+D_2 E_0^*+R_0,\\
+ |R_0|_a\le{}& C(1+C_2)^2\eta/r^2 .
+ \end{split}
+\end{equation}
+The estimates for the odd terms and the high even components
+give the last bound, since replacing one odd input costs
+$C\eta r^{-3/2}$ and the even cubic costs $C\eta^3 C_2^3$.
+
+Subtract the first algebraic correction as well as the constant,
+by setting
+\begin{equation}\label{eq:alg}
+ P_0=-\frac{\eta}{\Lambda}\big[(D_3+D_1)h+D_2 k\big],
+ \qquad Z_0=E_0-h-P_0 .
+\end{equation}
+We have $|P_0|_a\le C\eta/r$,
+$|\partial_tP_0|_a\le C\eta/r^2$.
+The term $\mathcal D_0(h+P_0)$ satisfies the second bound
+as well, since the analytic comparison has a spare radius
+of order $r$ and $r\ge c K_*\eta$. Any change of $P_0$ at
+a boundary costs $O(\eta)$.
+On the upper region use \eqref{eq:opposite} in
+\eqref{eq:zero}. The equation for $Z_0$ has the same diagonal
+and spatial operators and a source of size
+$C(1+C_2)^2\eta/r^2$. In the disk,
+\begin{equation}\label{eq:diagalpha}
+ \left|D_1-\frac{\alpha}{z_0}\right|_a
+ \le\frac C r\left(r^{1/3}+\frac{\eta m(r)+a(x)}r\right),
+ \qquad \alpha=2\beta/3 .
+\end{equation}
+In fact each of the two unstarred carriers times its partner
+has leading product $-1/(6z_0)$. Estimate \eqref{eq:rescomp}
+and the spare radius give the error.
+
+On a path of slope $-p$, $\Lambda z_0=u+\ii v$ has constant
+$u\ge K_*\eta$ and $\dd v/\dd x=1+p^2$. Thus the integral of
+the error in \eqref{eq:diagalpha} is bounded, exactly as in
+\eqref{eq:horizontal} with distance comparable to $u+|v|$
+in the disk. The leading scalar evolution of $Z_0$ from $t'$ to $t$
+is
+\[
+ \exp(\Lambda(t-t')/\eta)
+   \left(\frac{z_0(t')}{z_0(t)}\right)^\alpha .
+\]
+Its modulus is at most $C(r(t')/r(t))^{2/3}$ since the
+arguments stay bounded. The integrated diagonal error and
+\eqref{eq:derjet} therefore give this same bound with a larger
+constant on the full upper path.
+
+The initial error is $O(\eta)$ by \prop{prop:entrance}.
+The integral of the source is bounded by
+\[
+ C(1+C_2)^2\eta r_e^{-2/3}
+ \left(1+\int_{-\infty}^{v_e}(u+|v|)^{-4/3}\dd v\right).
+\]
+This is at most $C(1+C_2)^2(\eta/r_e)^{2/3}$, and at most
+$C(1+C_2)^2\eta/r_e$ when $v_e\le0$. This proves the upper
+estimates including \eqref{eq:incoming}. Reflection treats
+$y\le-Y+\delta_0$.
+
+\textbf{Step 3. The middle region.}
+Use the algebraic corrections \eqref{eq:alg} for both zero
+components. Here $r$ has a fixed positive lower bound, and
+one may use the unshifted pair, choosing the disks small enough.
+After subtraction, the off-diagonal coefficients are bounded,
+and the two sources are $O((1+C_2)^2\eta)$. On tracing a path
+backwards, stop at the first contact with one of the two
+regions of Step 2 or at $x_i$. The initial errors there are
+$O((1+C_2)^2\eta^{2/3})$. Gronwall in $x$ for the suprema
+over the middle region gives the same bound throughout.
+The regular triangle needs only this last argument, with
+initial errors $O(\eta)$ and no contact with a singular region.
+
+\begin{proof}[Completion of the proof of \prop{prop:jets}]
+The choices can be made in the following order. Choose $C_*$
+for the requested exponential accuracy and then $R_*$ for
+\eqref{eq:derjet}, allowing an increase of $R_*$ for the
+real comparison. Choose $\kappa$ small for the initial and
+comparison disks. Take $C_1$ larger than twice the leading
+odd bound and $C_2$ larger than twice the bounds of $h,k$
+plus one. For fixed $C_2$ the terms $\eta^3 C_2^j$ in the
+odd and even estimates are negligible. Take $L_1$ large
+in \eqref{eq:improved}, and $K_*$ large compared with these
+constants. At $r\ge cK_*\eta$ all the provisional estimates
+then improve strictly, including those on the even components.
+Choosing $\eta$ small completes the continuation argument.
+At a change of comparison the jump $O(\eta)$ is included
+in the bound used to choose $L_1$. The same estimates apply
+uniformly for $\chi$ in a fixed bounded interval.
+
+For \eqref{eq:reconstruct}, differentiating twice in $Z$
+and the fast angle gives exactly the linear operators in
+\eqref{eq:jets}. The time derivative has the exponentially
+small defect already estimated. At $|Z|\le R_*\eta/2$
+the omitted powers of the cubic cost at most $2^{-m_*}$
+times the product of the polynomial norms at radius $a(x)$.
+The initial data and $f$ have the same Taylor tail bound by
+their fixed larger radius. This proves the requested estimates
+after choosing $C_*$ with a strict margin. For real time the
+distance to the singularities has a fixed positive lower
+bound, giving the asserted physical bound.
+\end{proof}
+
+At fixed $\eta$ the transport equations give only approximate
+holomorphy. The defect estimate allows changes of path and gives
+exact holomorphy after passage to the limit.

@@ -1,0 +1,304 @@
+\begin{abstract}
+A dissipative cubic can advance the first exit from a fixed
+neighborhood of zero during slow passage through a Hopf bifurcation.
+We prove this for a complex Ginzburg--Landau equation on the circle
+with weak complex diffusion and a prescribed analytic source.
+Two waves with wave numbers of order $\varepsilon^{-1/2}$ grow
+first, where $\varepsilon$ is the sweep rate. They saturate at
+vanishing amplitude. Their interaction with the forced response
+excites a low-frequency oscillation that reaches a fixed level
+earlier than the linear solution by a slow time of order
+$\varepsilon^{3/4}\log(1/\varepsilon)$. We express the first supremum
+exit in terms of complex singularities of the two wave amplitudes.
+At this exit the root mean square still tends to zero.
+For small fixed levels the additional delay in slow time is of
+order $\varepsilon^{3/4}$, with coefficient given by a spatial quantile.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+In slow passage through a Hopf bifurcation an oscillation can
+remain small long after the equilibrium loses stability
+\cite{ber,neish09,shishkova}. If the parameter $s$ increases
+at rate $\eps$ in physical time, a delay is long when the
+solution stays small over a positive interval of $s$ independent
+of $\eps$. In a spatially extended system there are two questions
+even after one has located the first growing Fourier modes.
+Do these modes carry the solution out of a fixed neighborhood?
+How much longer must we wait for the root mean square
+to reach the same level as the maximum?
+
+On the circle $\T=\R/(2\pi\Z)$ we consider the complex field $u(s,X)$ given by
+\begin{equation}\label{eq:local}
+ \begin{gathered}
+ \eps u_s=(s-\ii)u+\eps(R-\ii D)u_{XX}
+                    +b|u|^2u+\sqrt\eps f(X),\qquad u(-T,X)=0,\\
+ f(X)=\sum_{j\in\Z}\widehat f_j\ee^{\ii jX},\qquad
+ \widehat f_j=\frac{\mu\ee^{-\sigma|j|}}{(1+|j|)^4},\qquad
+ 0<R<D,\quad \mu,\sigma>0 .
+ \end{gathered}
+\end{equation}
+The source is analytic for $|\im X|<\sigma$. Our main result
+concerns the dissipative sign
+\begin{equation}\label{eq:negative}
+ b=-\beta,\qquad \beta=1+\ii\chi,\quad \chi\in\R,\qquad
+ p=R/D,\quad \Lambda=p-\ii .
+\end{equation}
+For $\re b<0$ this normalization amounts to multiplying $u,\mu$
+and the observed level by $\sqrt{-\re b}$ and taking
+$\chi=\im b/\re b$. We require $|\chi|$ to be sufficiently small.
+Choose $p<q<1$ and a fixed entry time $-T$ with $T>1$ such that
+\begin{equation}\label{eq:entryT}
+ \frac{q(p+1)}{T-1}
+ <\min\left\{\frac p2,\frac1{2(1+q(p+1))}\right\}.
+\end{equation}
+For $j=\infty,2$ let
+\[
+ s_j(\rho)=\inf\{s\ge0:\|u(s,\cdot)\|_j=\rho\},\qquad
+ \|u\|_\infty=\max_{X\in\T}|u(X)|,\qquad
+ \|u\|_2^2=\frac1{2\pi}\int_\T |u(X)|^2\dd X .
+\]
+We use $+\infty$ for a missing hit.
+
+For fixed $\eps>0$ the unforced frozen equation first loses
+stability at $s=0$ on the constant mode. Its spatially uniform
+periodic solutions for small $s>0$ have modulus $\sqrt s$.
+The spectral gap in real parts to the next modes is only $\eps R$.
+In fact the linear multiplier on mode $j$ is $s-\zeta_j$, where
+\begin{equation}\label{eq:freq}
+  \omega_j=1-D\eps j^2,\qquad
+  \zeta_j=p(1-\omega_j)+\ii\omega_j .
+\end{equation}
+The rotation almost stops near $|j|=(D\eps)^{-1/2}$.
+Although the source has exponentially small coefficients there,
+two bands near these wave numbers grow first. We prove that they
+remain small while a new oscillation, slowly varying in space
+on the scale of their wavelength, grows to order one.
+
+\subsection{Two exit times}
+At each sweep rate we can calculate the leading terms of
+both exit times from the Fourier data. Write $\eta=\eps^{1/4}$, $\delta=\eta^2$ and $L=\log(1/\eta)$. Set
+\begin{equation}\label{eq:clock}
+ \begin{gathered}
+ c=1-p^2,\qquad H=\sqrt{2\sigma/\sqrt D},\qquad
+ M=H/\sqrt c,\qquad B=cM,\qquad Y=\pi/(2M),\\
+ s_0=p+B\eta-\tfrac14 pH^2\eta^2+\tfrac{15}{2M}\eta^3L,
+ \qquad t=(s-s_0)/\eta^3.
+ \end{gathered}
+\end{equation}
+For small $\eta$ take $N$ to be a nearest odd integer to
+$k_0=\sqrt{1-pM\eta}/(\sqrt D\,\delta)$, breaking ties by the
+smaller integer, and put $J=(N-1)/2$. Define the incident waves by
+\begin{equation}\label{eq:incident}
+ d_j=\sqrt{2\pi/\eta}\,\widehat f_j
+      \exp\left(\frac{(s_0-\zeta_j)^2}{2\eps}\right),\qquad
+ C_\pm(X)=\sum_{|m|\le J}d_{\pm N+m}\ee^{\ii mX}.
+\end{equation}
+The phases in this sum matter. With $P=|C_+(X)|^2$ and
+$Q=|C_-(X)|^2$, set
+\begin{equation}\label{eq:g}
+ \begin{gathered}
+ \mathcal T(P,Q)=\frac12\int_0^1
+     \frac{\sqrt v\dd v}{\sqrt{(P-Q)^2v+4PQ}},\qquad
+ t_X=\frac{\log(2M\mathcal T(P,Q))}{2M},\\
+ t_*=\min_X t_X,\qquad g(X)=t_X-t_*,\qquad
+ F_\eta(h)=\frac{|\{X:g(X)\le h\}|}{2\pi}.
+ \end{gathered}
+\end{equation}
+At a common zero take $t_X=+\infty$. For $0<r<1$ write
+$h_\eta(r)=\inf\{h:F_\eta(h)\ge r\}$.
+When finite, $t_X$ is the real part of a singularity of the
+wave amplitudes at imaginary height $Y$. The minimum determines
+the first supremum hit to leading order through the time
+\begin{equation}\label{eq:sa}
+ s_a=s_0+\eta^3(t_*+Y/p).
+\end{equation}
+The root mean square depends on the length of the region in
+which the low frequencies have already grown.
+
+\begin{theorem}\label{thm:switch}
+Fix $D,R,\sigma,\mu,q,T$ as in \eqref{eq:local}--\eqref{eq:entryT}.
+Then $t_*=O(1)$. There exist $\chi_0,h_1>0$ and
+$0<\rho_0<\sqrt p$ such that for \eqref{eq:negative} with
+$|\chi|\le\chi_0$ the following hold as $\eps\downarrow0$.
+\begin{enumerate}
+\item[(1)] For each fixed $0<\rho\le\sqrt p$ the first supremum hit
+exists and
+\begin{equation}\label{eq:firstmax}
+ \smax=s_a+O_\rho(\eps L),\qquad
+ \sup_{-T\le s\le\smax}\|u(s,\cdot)\|_2=o(1).
+\end{equation}
+\item[(2)] Uniformly for $0\le h\le h_1$,
+\begin{equation}\label{eq:distribution}
+ \|u(s_a+\eta^3h,\cdot)\|_2^2=p F_\eta(h)+o(1).
+\end{equation}
+For each fixed $0<\rho\le\rho_0$ the first root-mean-square
+hit exists and
+\begin{equation}\label{eq:qexit}
+ \begin{gathered}
+ \srms=s_a+\eta^3 h_\eta(\rho^2/p)+O_\rho(\eps L),\\
+ 0<\liminf_{\eta\downarrow0} h_\eta(\rho^2/p)
+ \le\limsup_{\eta\downarrow0} h_\eta(\rho^2/p)<h_1 .
+ \end{gathered}
+\end{equation}
+\end{enumerate}
+The estimates are uniform in $\chi$ on the stated interval
+for each fixed $p\in(0,1)$.
+\end{theorem}
+
+In particular, both hits tend to $p$ for small fixed $\rho$, but
+$\srms-\smax\asymp_\rho\eps^{3/4}$. In the original units the
+upper level $\sqrt p$ in \eqref{eq:firstmax} is
+$\sqrt{p/(-\re b)}$. The quantile uses the phases in \eqref{eq:incident}
+at each sweep rate. For $b=0$ we obtain the later exit
+times of \prop{prop:lin},
+\begin{equation}\label{eq:linpreview}
+ s_j^{\rm lin}(\rho)=s_0+\eta^3\left(\frac{L}{2M}+O_\rho(1)\right),
+ \qquad j=\infty,2 .
+\end{equation}
+Thus the dissipative reaction advances each hit by
+$\eta^3L/(2M)+O_\rho(\eta^3)$ in the common range of levels.
+
+At the next order one can distinguish the effects of
+different harmonics. Write
+\begin{equation}\label{eq:switchpars}
+ \Gamma=\frac{3p-4\chi-p\chi^2}{144(1+p^2)},\qquad
+ s_c=s_a+\eps\left(\frac8{3p}-\Gamma\right)L .
+\end{equation}
+Outside a finite set $\mathcal P\subset(0,1)$ of diffusion ratios
+defined in \eqref{eq:exception}, we obtain
+\begin{equation}\label{eq:ordinary}
+ \smax=s_c+O_\rho(\eps)\quad(0<\rho<\sqrt p),\qquad
+ s_\infty(\sqrt p)=s_c+\frac{\eps}{2p}L+O(\eps).
+\end{equation}
+For every $p$ we give a formula with error $o_\rho(\eps)$
+for the supremum hit, including the endpoint $\sqrt p$.
+It involves a low-frequency amplitude computed before the rapid
+growth. The corresponding error for small fixed root-mean-square
+levels is $O_\rho(\eps)$, improving to $o_\rho(\eps)$ off
+$\mathcal P$ (\thm{thm:resolved}). The restriction on $p$ in
+\eqref{eq:ordinary} concerns possible destructive interference
+in this amplitude.
+
+\subsection{Long delay in evolution equations}
+For infinite-dimensional fast systems, Avitabile, Desroches,
+Veltz and Wechselberger \cite[Section~5.2, in particular
+Lemma~5.6 and the discussion after Remark~5.7]{advw}
+reduce a problem with a simple imaginary pair to a finitely
+smooth normal form. They explain on p.~5740 why loss of
+analyticity in the reduction leaves the question of long delay
+open. For an isolated pair with a uniformly stable complement,
+a long delay for analytic semilinear parabolic equations under
+local entry hypotheses is obtained in \cite[Theorem~2.6]{lu}.
+In \eqref{eq:local} the number of weakly damped modes near the
+crossing grows without bound. The proof of \thm{thm:switch}
+uses the diffusion symbol, the specified source and the zero
+initial data at $-T$.
+
+Kaper and Vo \cite[(5)--(9) and Fig.~4]{kv} relate their buffer
+curve for a Gaussian source to the concentration of energy in
+low modes. At fixed diffusivity they neglect terms of order
+$\eps^2 j^4$ at wave number $j$ in deriving their equation~(7).
+Here $\eps^2 j^4\asymp1$ in the bands near $|j|=(D\eps)^{-1/2}$.
+
+Goh, Kaper and Vo \cite{gkv22,gkv25} study spatial variation
+of the delay by means of buffer curves and surfaces.
+After conjugation, the differential
+expression in \eqref{eq:local} agrees with the base scaling in the real-line problem
+\cite[(1.1)]{gkv22} at frequency one, diffusivity $R+\ii D$
+and cubic phase coefficient $-\chi$. The complex heat evolution
+of the source in \cite[(2.6) and the discussion following
+it]{gkv22} requires analytic continuation in time. In the periodic problem its Fourier
+multipliers at complex time $z$ are $\exp(-(R+\ii D)zj^2)$.
+When $\re((R+\ii D)z)<0$, the decay $\exp(-\sigma|j|)$ in
+\eqref{eq:local} cannot compensate for their growth. We use
+different integration paths for different $j$ and control their
+products on one common domain. The nonlinear iteration in
+\cite[Section~6]{gkv22} is described as formal in
+\cite[Section~11.3]{gkv22}. See also the end of
+\cite[Section~2]{gkv25} and the linear memory and buffer
+surfaces in \cite[Section~3]{gkv25}.
+
+For analytic ordinary differential equations, Christensen and
+Kristiansen \cite[Theorem~1.2 and Corollary~1.5]{ck}
+relate maximal delay to splitting near a complex zero of
+a fast eigenvalue. In \cite[Theorem~1]{n26}, Neishtadt uses
+a complex singularity of the continued equilibrium to locate
+a buffer point. In \eqref{eq:local} the singularities relevant
+to the nonlinear exit arise in the amplitudes of the waves
+generated during the sweep.
+
+The analysis of the incident waves in \cite[Sections~2--4]{modes}
+covers both signs of $\re b$. When $\re b>0$ the waves themselves
+produce a fixed small supremum hit \cite[Theorems~2.1 and 7.6]{modes}.
+For the dissipative sign \eqref{eq:negative} their coupled
+amplitudes are bounded on the real axis. With $T$ sufficiently
+large, the PDE solution then satisfies $\|u(s)\|_\infty=O(\sqrt\eta)$
+on $0\le s\le s_0+\eta^3(t_*+\ell_1)$ for some fixed $\ell_1>0$
+\cite[Proposition~4.2]{modes}.
+We include the entrance estimates from \cite{modes} and follow
+the subsequent transfer to low frequencies through the first
+hit in each norm.
+
+\subsection{How the low frequencies grow}
+The waves on the time scale $t$ have the form
+$\sqrt\eta\,\ee^{\pm\ii NX}a_\pm(t,X)$. Their leading
+amplitudes satisfy
+\begin{equation}\label{eq:pair}
+ \begin{gathered}
+ \dot a_\pm=\lambda a_\pm-\beta a_\pm(|a_\pm|^2+2|a_\mp|^2),
+ \qquad \lambda=M(1-\ii p),\\
+ \lim_{t\to-\infty}\ee^{-\lambda t}a_\pm(t,X)=C_\pm(X).
+ \end{gathered}
+\end{equation}
+The two placements of a wave in the unbarred factors of
+$u^2\bar u$ account for the coefficient two.
+Odd harmonics alone cannot produce the constant harmonic of
+the fast angle $NX$. The source supplies an even component.
+The cubic terms coupling it to the waves include
+$2a_+a_-$ times its reflection.
+
+Near the earliest singularities $t_X+\ii Y$ of \eqref{eq:pair},
+the low frequencies have leading exponential
+$\exp(\Lambda(t-t_X-\ii Y)/\eta)$. Its modulus is one
+on the line of slope $-p$ through the singularity. This line
+meets the real axis at $t_X+Y/p$. The third harmonics shift
+the relevant time by $-\eta\Gamma L$ on the $t$ scale.
+Just before this shifted point we separate a free oscillation
+from a larger forced term of order $\eta^2$. We divide the
+free amplitude by $\eta^{8/3}$. Growth at rate $p$ in physical
+time from this scale accounts for $8\eps L/(3p)$ in
+\eqref{eq:switchpars}.
+
+The scale alone would give no upper bound on the first exit
+time if the free oscillation could vanish throughout a spatial
+interval. We relate its coefficient to a singularity of an
+inverse Laplace transform. A rational enclosure for one
+coefficient, together with variation of the incident phase,
+bounds the order of any spatial cancellation. After amplification,
+the squared modulus approaches $p$ where the transition has
+occurred. This gives the factor $p$ in \eqref{eq:distribution}.
+
+\noindent\textbf{Organization.}
+\sref{sec:entrance} derives the incident data and proves
+\eqref{eq:linpreview}, with the contour estimates in
+Appendix~\ref{sec:cut}. Sections~\ref{sec:pair} and
+\ref{sec:jets} follow the complex amplitudes and control all
+spatial harmonics up to the real section. In \sref{sec:radiation}
+we use an inverse Laplace transform and the coefficient bound
+\eqref{eq:arcbound} on the full diffusion arc (Appendix~\ref{sec:arc})
+to prove the uniform amplitude bound \eqref{eq:nonzeroq} for
+$p\notin\mathcal P$. In \sref{sec:moving} we bound the order of
+spatial cancellation for every fixed $0<p<1$.
+Sections~\ref{sec:growth} and \ref{sec:switch}
+compare the growth to the real PDE and determine the first hits.
+
+\noindent\textbf{Conventions and notation.}
+We use mild solutions. Write $\av u=(2\pi)^{-1}\int_\T u\dd X$
+and $\widehat u_j=\av{u\ee^{-\ii jX}}$. In complex time and space
+an overbar on real data continues by analytic reflection.
+In evolution equations we treat the reflected field as an
+independent unknown. We write $\asymp$ for upper and lower
+bounds by positive constant multiples. All limits in $\eps$
+are through positive values. Constants may change from line to line.

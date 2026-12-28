@@ -1,0 +1,39 @@
+% Schematic in t, with Re t measured from T_X. The two oblique
+% upper lines have slope -0.4. The 0.16 gap and shift are enlarged.
+\begin{tikzpicture}[x=2.5cm,y=2.5cm,>=Stealth,font=\small,
+                     line join=round,line cap=round]
+  \coordinate (L) at (-1,1.24);
+  \coordinate (B) at (-1,-1.24);
+  \coordinate (V) at (2.1,0);
+  \coordinate (S) at (0,1);
+  \coordinate (P) at (.42,1);
+  \fill[edgeblue!6] (L)--(V)--(B)--cycle;
+  \draw[->,thin] (-1.42,0)--(3.04,0) node[right] {$\re t$};
+  \draw[thin,densely dotted] (0,-1)--(0,1);
+  \draw[thick] (B)--(L);
+  \node[below left] at (-1,0) {$x_i$};
+  \node[below left] at (0,0) {$T_X$};
+  \draw[edgeblue,very thick] (L)--(V)--(B);
+  \draw[edgeblue,very thick,->] (L)--(.58,.608);
+  \draw[edgeblue,very thick,->] (B)--(.58,-.608);
+  \draw[->,thin] (-1,.34)--(.42,.34);
+  \node[above] at (-.47,.34) {$n\ne0$};
+  \node[edgeblue,below left] at (1.00,.44) {$u_0$};
+  \node[edgeblue,above left] at (1.00,-.44) {$v_0$};
+  \draw[dashed,thick] (-1,1.4)--(2.5,0);
+  \draw[thin] (2.5,.04)--(2.5,-.04);
+  \draw[thin] (2.5,-.04)--(2.88,-.25) node[below] {$T_X+Y/p$};
+  \fill[edgeblue] (V) circle (1.45pt);
+  \draw[thin,edgeblue] (V)--(2.1,-.15) node[below] {$x_f$};
+  \draw[thick,poleorange] (P)--(2.4,1) (.42,-1)--(2.4,-1);
+  \foreach \a in {1,-1} {
+    \draw[fill=white,thick] (0,\a) circle (1.7pt);
+    \fill[poleorange] (.42,\a) circle (1.8pt);
+  }
+  \draw[thin] (0,1.04)--(0,1.33) node[above] {$T_X+\ii Y$};
+  \node[above right,poleorange] at (.42,1) {$t_X+\ii Y$};
+  \node[below right,poleorange] at (.42,-1) {$t_X-\ii Y$};
+  \node[below] at (0,-1.04) {$T_X-\ii Y$};
+  \node[right,edgeblue] at (1.33,-.45) {slope $p$};
+  \node[right] at (1.46,.54) {slope $-p$};
+\end{tikzpicture}

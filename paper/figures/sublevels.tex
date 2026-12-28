@@ -1,0 +1,25 @@
+% Schematic only. Two wells on a period. On the central part of each
+% well use a parabola, so both pairs of chord endpoints lie on the curve.
+\begin{tikzpicture}[x=1.13cm,y=1cm,>=Stealth,font=\small,line join=round]
+  \draw[->,thin] (0,0)--(8.42,0) node[right] {$X$};
+  \draw[->,thin] (0,0)--(0,2.02) node[above] {$g(X)$};
+  \draw[thin] (8,.06)--(8,-.06);
+  \node[below] at (0,0) {$0$};
+  \node[below] at (8,0) {$2\pi$};
+  \draw[dashed,edgeblue] (0,1.12) node[left] {$h$} --(8,1.12);
+  \draw[densely dotted,poleorange,thick]
+    (0,.28) node[left] {$C_0\eta L$} --(8,.28);
+  \foreach \m/\j/\leftpeak/\rightpeak in {2/1/1.78/1.61,6/2/1.61/1.78} {
+    \begin{scope}[shift={(\m,0)}]
+      \draw[thick] (-2,\leftpeak) .. controls (-1.5,\leftpeak) and (-1.2,1.568) .. (-1,1.12)
+         parabola bend (0,0) (1,1.12)
+         .. controls (1.2,1.568) and (1.5,\rightpeak) .. (2,\rightpeak);
+      \draw[edgeblue,line width=1.65pt] (-1,1.12)--(1,1.12)
+            node[midway,above] {$\ell_{\j}$};
+      \draw[poleorange,line width=1.65pt] (-.5,.28)--(.5,.28);
+      \fill (0,0) circle (1.35pt);
+    \end{scope}
+  }
+  \node[right] at (8.35,1.12)
+    {$F_\eta(h)=\dfrac{\ell_1+\ell_2}{2\pi}$};
+\end{tikzpicture}

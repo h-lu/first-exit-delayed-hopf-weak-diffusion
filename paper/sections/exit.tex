@@ -1,0 +1,418 @@
+\section{First passage in the two norms}\label{sec:switch}
+
+At points satisfying \eqref{eq:usable} we use the scalar equation
+in \lem{lem:amp} up to $\tau_b$ and \eqref{eq:uniformode} for
+$0\le\tau-\tau_b\le C_5L$. These comparisons give the profile
+\eqref{eq:logistic} for the squared modulus. We use its maximum
+for the supremum hit and the corrected average
+\eqref{eq:mass} for the root mean square.
+
+\subsection{The exit formulas at the scale of the sweep rate}
+We start with the solution on the complex section of
+\prop{prop:entrance}. At the vertex we subtract the leading
+forced response to obtain $Q_\eta$ in \eqref{eq:q}. To obtain
+$d_\eta$ we subtract the zero harmonic $S_0(0)$ of
+Definition~\ref{def:mismatch}. For real $X$ with $g(X)\le g_0$,
+\lem{lem:mismatch}, \eqref{eq:dmoving} and \eqref{eq:qmax} give
+\[
+ d_\eta=Q_\eta+O(\eta^{1/3}),\qquad
+ q_\eta=\ee^{K_*}|d_\eta|,\qquad
+ q_*=\max_{g(X)\le g_0}\ee^{-pg(X)/\eta}q_\eta(X).
+\]
+The bound on $d_\eta-Q_\eta$ is absolute. We replace $d_\eta$
+by $Q_\eta$ in $q_\eta$ only for $p\notin\mathcal P$, where
+$|Q_\eta|\ge c_1$ by \eqref{eq:nonzeroq}. Set
+\begin{equation}\label{eq:tableq}
+ m_\eta=-\frac{\log q_*}p .
+\end{equation}
+By \lem{lem:twoscales}, $-C\le m_\eta\le C L$.
+For $p\notin\mathcal P$ we have $m_\eta=O(1)$ by
+\prop{prop:radiation} and \lem{lem:mismatch}. For real $h$ put
+\begin{equation}\label{eq:logistic}
+ \begin{aligned}
+ W_\eta(h,X)&=
+ \left(P_\eta^{-1}+
+        q_\eta(X)^{-2}\ee^{-2p(h-g(X))/\eta}\right)^{-1}
+                      &&(g(X)\le g_0),\\
+ W_\eta(h,X)&=0 &&(g(X)>g_0).
+ \end{aligned}
+\end{equation}
+Use the continuous value zero when $q_\eta(X)=0$.
+For $s=s_c+\eta^3 h$ put $t=(s-s_0)/\eta^3$ and set
+\begin{equation}\label{eq:mass}
+ I_\eta(h)=
+ \left\langle W_\eta(h,\cdot)+
+     \eta(1-W_\eta(h,\cdot)/P_\eta)
+                 (|a_+(t,\cdot)|^2+|a_-(t,\cdot)|^2)\right\rangle .
+\end{equation}
+The second term accounts for the energy of the waves where the
+transition is still incomplete. This $O(\eta)$ correction to the
+mean square can affect the first hit at order $\eps$ in slow time.
+
+\begin{theorem}\label{thm:resolved}
+Under the hypotheses of \thm{thm:switch}, take
+$\chi_0,h_1,\rho_0$ sufficiently small as in \eqref{eq:stabchi}
+and the estimates below. The first hits satisfy
+\begin{align}
+ \smax&=s_c+\eps\left[m_\eta-
+       \frac{\log(\rho^{-2}-P_\eta^{-1})}{2p}\right]
+                        +o_\rho(\eps),\qquad 0<\rho\le\sqrt p,
+                    \label{eq:supanswer}\\
+ \srms&=s_c+\eta^3 H_\eta+O_\rho(\eps),
+       \qquad I_\eta(H_\eta)=\rho^2,\qquad 0<\rho\le\rho_0 .
+                    \label{eq:massanswer}
+\end{align}
+The root $H_\eta$ is unique on $[0,h_1]$ for all sufficiently
+small $\eta$ at fixed $\rho$. For $p\notin\mathcal P$ the error
+in \eqref{eq:massanswer} is $o_\rho(\eps)$ and one can use
+$\ee^{K_*}|Q_\eta|$ in place of $q_\eta$ in both formulas.
+Equation \eqref{eq:ordinary} then holds as well.
+The parameters $C_*,R_*,K_*$ can be chosen independently of
+the level for every fixed $p$.
+
+For each fixed $\rho>\sqrt p$ and $C>0$ no supremum hit
+occurs up to $s_c+\eps(L/(2p)+C)$. If $p\notin\mathcal P$
+this exclusion extends to $s_c+h_1\eta^3$.
+\end{theorem}
+
+
+\subsection{Comparison with the scalar growth law}
+For the remainder of the section fix $v_b$ as in
+\eqref{eq:amplification}, with $v_b<\sqrt p/10$, and
+$h_1<\min(g_0/4,h_2/2)$ sufficiently small. Write
+\[
+ h=(s-s_c)/\eta^3,\qquad W=W_\eta(h,X),\qquad
+                        D_W=W(1-W/P_\eta).
+\]
+We compare $|u|^2$ with $W$ for $t\ge t_*-h_0$ and $h\le h_1$.
+Prior to $t_*-h_0$ the uniform smallness follows from
+\prop{prop:entrance}.
+
+\begin{lemma}\label{lem:compare}
+\begin{enumerate}
+\item[(a)] Up to the vertex, and on the regular triangles,
+\eqref{eq:realodd} holds. In this range $W=O(\eta^{16/3})$
+when it is nonzero.
+\item[(b)] At points with \eqref{eq:usable}, for
+$0\le\tau\le\tau_b$ we have for every fixed $\delta_1>0$,
+\begin{equation}\label{eq:banderror}
+ \big||u|^2-W\big|\le\delta_1 D_W+C_{\delta_1}\eta .
+\end{equation}
+\item[(c)] At the same points for $0\le l=\tau-\tau_b\le C_5 L$,
+\begin{equation}\label{eq:hiterror}
+           \big||u|^2-W\big|=o(D_W+\eta)
+\end{equation}
+for any fixed $C_5$. This bound continues up to $h=h_1$
+outside $\mathcal B_\eta$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+\textbf{(a)} This follows from \eqref{eq:relation} and
+the upper bound on $q_\eta$. In the regular case $g>g_0$
+the chosen time range precedes the vertex for all small
+$\eta$.
+
+\textbf{(b)} By \eqref{eq:relation},
+\[
+ r=\eta^{8/3}|d_\eta(X)|\ee^{p\tau}
+     =q_\eta(X)\ee^{p(h-g(X))/\eta},\qquad
+ W^{-1}=P_\eta^{-1}+r^{-2}.
+\]
+Here $D_W\asymp W\asymp r^2$. For $z$ in \lem{lem:amp},
+the formula for $|z(\tau)|^{-2}$ following \eqref{eq:amplification}
+gives $|z|^2=W(1+O(\eta))$. By \eqref{eq:ampdiff} and
+\eqref{eq:stablesizes}, the first zero component differs from $z$ by
+$o(r)+O(\eta^2)$. The other components have total modulus
+$O(\sqrt\eta)$. For their cross product with the low
+amplitude use $C\sqrt\eta\,r\le c\delta_1r^2+C_{\delta_1}\eta$
+with $c>0$ sufficiently small. This gives \eqref{eq:banderror}.
+
+\textbf{(c)} We now use the scalar solution of
+\eqref{eq:uniformode}. By \eqref{eq:bstart} and
+\eqref{eq:invlogistic},
+\[
+ |z(l)|^{-2}=P_\eta^{-1}+
+             (W^{-1}-P_\eta^{-1})(1+o(1))+O(\eta^2).
+\]
+Indeed $W^{-1}-P_\eta^{-1}=v_b^{-2}\ee^{-2pl}$ and
+$\ee^{-2(P_\eta-p)l}=1+O(\eta L)$. A small relative
+error in $W^{-1}-P_\eta^{-1}$ gives at most twice that
+error times $D_W$ after inversion. Also
+$D_W\asymp\ee^{-2pl}$. The right hand side of
+\eqref{eq:localdecay} is $o(\eta+\ee^{-2pl})$ uniformly.
+For the first term this uses $d_1>p$, by splitting at
+$l=L/(2p)$. This proves \eqref{eq:hiterror} on the
+logarithmic interval. For longer times $g(X)\le g_0/2$
+by \eqref{eq:relation} and $h\le h_1$. Outside
+$\mathcal B_\eta$, \lem{lem:persist} gives the result since
+$W=P_\eta+o(\eta)$ if $C_5$ is chosen sufficiently large.
+\end{proof}
+
+\subsection{Taking the spatial maximum}
+For $|d_\eta(X)|\le\eta^{5/8}A_X$, we use \eqref{eq:nearm}
+and \lem{lem:amp} to show that $|u(s,X)|$ stays small
+for $\tau\ge0$ in the window \eqref{eq:supwindow}.
+
+\begin{proof}[Proof of \eqref{eq:supanswer}]
+The maximum of $W$ is
+\[
+      (P_\eta^{-1}+\ee^{-2p(h/\eta-m_\eta)})^{-1}.
+\]
+It is strictly increasing and equals $\rho^2$ at
+$h_\rho=\eta[m_\eta-\log(\rho^{-2}-P_\eta^{-1})/(2p)]$.
+For $g(X)\le g_0$ we have $s=s_c+\eta^3h=s_f(X)+\eps\tau$,
+where \eqref{eq:relation} gives
+$\tau=8L/(3p)+K_*/p+(h-g(X))/\eta$.
+Consider all times through
+\begin{equation}\label{eq:supwindow}
+          h\le\eta(m_\eta+L/(2p)+C_1)
+\end{equation}
+for an arbitrary fixed $C_1$. Since $-C\le m_\eta\le CL$
+by \lem{lem:twoscales}, all points after their vertex
+have $g(X)\le C_0\eta L$ and $\tau\le C_0 L$ for a fixed
+large $C_0$.
+At such a point,
+\[
+     \eta^{8/3}\ee^{p\tau} A_X=q_* \ee^{ph/\eta}
+                      \le \ee^{pC_1}\eta^{-1/2}.
+\]
+
+If $|d_\eta(X)|\le\eta^{5/8}A_X$, we may use
+\lem{lem:amp} with $A=2\eta^{5/8}A_X$ by
+\eqref{eq:nearm}. Then $v=O(\eta^{1/8})$ up to the end
+of \eqref{eq:supwindow}. Thus both $W$ and the true
+modulus tend uniformly to zero on this set.
+If $|d_\eta(X)|>\eta^{5/8}A_X$, \eqref{eq:usable} holds
+since $\eta^{1/8}L=o(\eta^{1/10})$ and
+$A_X\ge c\eta^{d/2}$. Hence \lem{lem:compare}(b),(c) cover all such
+points after the vertex by taking $C_5$ large enough.
+In particular the supremum is at most $\sqrt p+o(1)$
+through \eqref{eq:supwindow}.
+
+For fixed $0<r<1$ a change of $h$ by $\pm r\eta$ changes
+$W$ in the indicated direction by at least $c r D_W$ since
+$\eta\partial_h W=2pD_W$ and $D_W$ stays comparable during
+such a change. At a maximizer at $h_\rho$,
+$D_W=\rho^2(1-\rho^2/P_\eta)\ge c_\rho\eta$.
+For $0<\rho<\sqrt p$, the uniform $o(1)$ errors on (b)
+and (c) suffice to exclude a hit up to $h_\rho-r\eta$
+and give a value above the level at $h_\rho+r\eta$.
+In fact the change of the maximum is then bounded away
+from zero, and any maximizer there has $|d_\eta(X)|=A_X$.
+
+For $\rho=\sqrt p$, take $C_1$ large enough that
+$h_\rho+2r\eta$ satisfies \eqref{eq:supwindow}.
+Points in (b) have $W\le v_b^2$ and hence remain below the
+level. On (c) the true squared modulus is between
+$W(h-r\eta,X)-o(\eta)$ and $W(h+r\eta,X)+o(\eta)$.
+Consequently a hit is excluded up to $h_\rho-2r\eta$,
+and at $h_\rho+2r\eta$ the supremum exceeds $\rho$
+using a maximizer of $W$. Such a point is in (c) by
+the bound on $W$ in (a) and (b).
+Continuity and then $r\downarrow0$ prove \eqref{eq:supanswer}.
+\end{proof}
+
+\subsection{The spatial integral and the first time}
+For the $L^2$ observation we apply \lem{lem:compare} outside
+$\mathcal B_\eta$. The omitted intervals contribute at most
+$C|\mathcal B_\eta|=O(\eta)$ to the error in \eqref{eq:intcmp}.
+Near $H_\eta$ we have $I_\eta'(h)\ge c>0$ by
+\eqref{eq:massprime}--\eqref{eq:dwb}, so a shift of $O(\eta)$
+in $h$ suffices to absorb this contribution. For $p\notin\mathcal P$
+we may take $\mathcal B_\eta=\varnothing$ as explained after
+\eqref{eq:qmax}. Even then, a slow-time step $\eps$ near the
+root increases $h$ by $\eta$ and $I_\eta$ by at least $c\eta$.
+
+\begin{proof}[Proof of \eqref{eq:massanswer}]
+We compare the integrals, then bound the derivative needed
+to invert the comparison.
+
+\textbf{Step 1. Integration in space.}
+For $0\le h\le h_1$ and fixed $\delta_1>0$ we claim
+\begin{equation}\label{eq:intcmp}
+ \left|\|u\|_2^2-I_\eta(h)\right|
+       \le \delta_1\langle D_W\rangle+o_{\delta_1}(\eta)
+                                   +C|\mathcal B_\eta| .
+\end{equation}
+Use (a)--(c) for the regions in \lem{lem:compare} at time $h$.
+Outside $\mathcal B_\eta$, (b) has length $o(1)$ uniformly
+by \eqref{eq:relation}, \eqref{eq:awaym} and
+\eqref{eq:sublevel}, since $|g-h|\le C\eta L$ there.
+The last error in \eqref{eq:banderror} integrates to
+$o_{\delta_1}(\eta)$. On (c) the main error is already as
+required by \eqref{eq:hiterror}. The integral of the second
+term of \eqref{eq:mass} over (b) and (c) outside
+$\mathcal B_\eta$ is $o(\eta)$. Indeed outside
+$|g-h|\le C\eta L$ in these regions $1-W/P_\eta=o(1)$,
+taking $C$ large. For the part after the vertex in
+$\mathcal B_\eta$ we use \lem{lem:real}.
+
+On (a), \eqref{eq:realodd} gives the two individual energies
+in \eqref{eq:mass} up to $o(\eta)$, together with the cross
+term
+$2\eta\re(\ee^{2\ii NX}a_+\overline{a_-})$.
+The set (a) is, up to endpoints,
+$\{g>h+\eta(8L/(3p)+K_*/p)\}$ by \eqref{eq:relation}.
+It has a bounded number of components. Indeed on each
+of the finite intervals in the proof of \lem{lem:lattice}
+a derivative of order $\le d_0$ has a fixed nonzero sign,
+so a level there has at most $d_0$ preimages.
+The spatial first derivatives of the pair are uniformly
+bounded at the bounded real times in question.
+Integration by parts on these intervals gives a total
+cross term $O(\eta/N)$. This proves \eqref{eq:intcmp}.
+
+Uniformly for $0\le h\le h_1$,
+\begin{equation}\label{eq:cdf}
+ I_\eta(h)=p\,|\{g\le h\}|/(2\pi)+o(1).
+\end{equation}
+Use \eqref{eq:sublevel} with $|g-h|\le C\eta L$ and
+\eqref{eq:logistic} off that set, omitting
+$\mathcal B_\eta$. More quantitatively, for $C_2$ large
+we have
+\begin{equation}\label{eq:distcmp}
+ p F_\eta(h-C_2\eta L)-C\eta
+       \le I_\eta(h)\le p F_\eta(h+C_2\eta L)+C\eta .
+\end{equation}
+In fact \eqref{eq:awaym} gives $W=P_\eta+O(\eta)$ below
+the lower cutoff in $g$ and $W=O(\eta)$ above the upper
+one, off $\mathcal B_\eta$.
+
+\textbf{Step 2. A lower bound on the slope.}
+Uniformly on $[0,h_1]$ we have
+\begin{equation}\label{eq:massprime}
+ I_\eta'(h)=\frac{2p}{\eta}
+ \left\langle(1-\eta|a|^2/P_\eta)D_W\right\rangle+O(\eta)
+\end{equation}
+by differentiation under the integral, with
+$|a|^2=|a_+|^2+|a_-|^2$. On every $[h',h_1]$ with
+$0<h'<h_1$ we have
+\begin{equation}\label{eq:dwb}
+                    \langle D_W\rangle\ge c\eta
+\end{equation}
+for small enough $\eta$. To see this, take an arc along
+the real circle from a minimum up to first contact with
+$2h_1$. Such a contact exists for $h_1$ small by
+\eqref{eq:sublevel}. Consider
+$R(X)=q_\eta(X)\exp(p(h-g(X))/\eta)$ on this arc off
+$\mathcal B_\eta$. The value at the first available point
+tends to infinity and that at the last tends to zero, by
+\eqref{eq:awaym} and the bounded derivative of $g$.
+We may use the endpoints of the omitted intervals as
+available points.
+
+Across any connected omitted interval of length $O(\eta)$
+with both endpoints on the arc, the endpoint values of
+$R$ are comparable. The exponential factor changes by a
+bounded factor. Both endpoints are covered by a common
+factorization \eqref{eq:factord} and have distances at
+least $2\eta$ to the zeros in it. The ratio of distances
+to each such zero is therefore bounded above and away from
+zero. Thus there is an available point where $R$ lies
+between two fixed positive constants. On a neighborhood
+of length $\eta/2$ the same remains true with larger
+constants by \lem{lem:twoscales}. There $D_W$ is bounded
+below, proving \eqref{eq:dwb}.
+
+\textbf{Step 3. First contact.}
+By \eqref{eq:sublevel}, $I_\eta(0)\to0$. The bound on
+the spatial derivative near a minimum gives a uniform
+positive lower bound for $I_\eta(h_1/2)$. For fixed
+$0<\rho\le\rho_0$, with $\rho_0$ sufficiently small,
+we may choose $h'>0$ such that both $I_\eta$ and the
+squared norm stay below $\rho^2$ on $[0,2h']$ by
+\eqref{eq:cdf}, \eqref{eq:intcmp} and \eqref{eq:sublevel}.
+Equations \eqref{eq:massprime} and \eqref{eq:dwb} now give
+a unique root $H_\eta\in(2h',h_1/2)$. For $h\le0$ the
+supremum of the $L^2$ norm tends to zero. Indeed prior
+to $t_*-h_0$ use \prop{prop:entrance}. Later, outside
+$\{g\le C\eta L\}$ all points are in (a) for $C$ large,
+and inside use \lem{lem:real} and \eqref{eq:sublevel}.
+
+For a change of $h$ by at most $\eta$, $D_W$ changes by
+at most a fixed factor wherever nonzero. Thus on
+$[2h',h_1/2]$ the first two errors of \eqref{eq:intcmp}
+are dominated by the respective increases and decreases
+of $I_\eta$ under shifts $\pm r\eta$ for any fixed
+$0<r<1$, taking $\delta_1$ sufficiently small compared
+with $r$ and then $\eta$ small. The remaining error
+$C|\mathcal B_\eta|$ is dominated by an additional shift
+of $C_3\eta$ in either direction by \eqref{eq:dwb} and
+\eqref{eq:massprime}, with $C_3$ fixed and $C_3=0$ if
+$\mathcal B_\eta$ is empty. These comparisons also hold
+on a fixed enlargement of $[2h',h_1/2]$ within $(h',h_1)$.
+They exclude a hit before $H_\eta-(C_3+2r)\eta$ and
+give a value above the level at $H_\eta+(C_3+2r)\eta$.
+Continuity proves \eqref{eq:massanswer}. We may let $r$
+decrease to zero when $\mathcal B_\eta$ is empty.
+
+For $p\notin\mathcal P$, \prop{prop:radiation} gives this
+last case. Also $|Q_\eta|/|d_\eta|=1+O(\eta^{1/3})$
+uniformly. Replacing $q_\eta$ by $\ee^{K_*}|Q_\eta|$
+changes $m_\eta$ by $o(1)$ and $W$ by $o(D_W)$ uniformly.
+The derivative in \eqref{eq:massprime} changes by
+$o(\langle D_W\rangle/\eta)$, so the same comparisons apply.
+\end{proof}
+
+\begin{proof}[Completion of the proof of \thm{thm:resolved}]
+We fix the constants in \prop{prop:jets} as in the derivation
+of \eqref{eq:realodd}, independently of $\rho$.
+Off $\mathcal P$ we have $m_\eta=O(1)$ in \eqref{eq:tableq}, so
+\eqref{eq:supanswer} gives \eqref{eq:ordinary}, using
+$p^{-1}-P_\eta^{-1}\sim B\eta/p^2$ at the endpoint.
+For all $p$ we have $m_\eta\ge-C$. Hence \eqref{eq:supwindow}
+includes the times up to $s_c+\eps(L/(2p)+C)$ on increasing
+$C_1$. The supremum bound there excludes every fixed
+$\rho>\sqrt p$ for small $\eta$. Off $\mathcal P$,
+\lem{lem:compare} covers every point up to $h=h_1$ and gives
+the upper bound $\sqrt p+o(1)$ there.
+\end{proof}
+
+\begin{proof}[Proof of \thm{thm:switch}]
+The boundedness of $t_*$ follows from \lem{lem:lattice}.
+We take $h_1$ strictly inside the range just proved for
+\thm{thm:resolved}, reducing $\rho_0$ so that
+$pF_\eta(h_1/2)>\rho_0^2$ by a fixed margin. This is possible
+by the uniform derivative bound near a minimum of $g$.
+
+\textbf{(1)} By \lem{lem:twoscales}, $-C\le m_\eta\le CL$.
+Thus \eqref{eq:supanswer}, with \eqref{eq:sa} and
+\eqref{eq:switchpars}, gives the first estimate in
+\eqref{eq:firstmax}, also at $\rho=\sqrt p$. Through
+$h=O(\eta L)$ the region after its vertex is contained in
+$\{g\le C\eta L\}$ by \eqref{eq:relation}. Its measure tends
+to zero by \lem{lem:lattice}. On this region use the uniform
+bound of \lem{lem:real}, elsewhere \eqref{eq:realodd}, and
+on the preceding interval \prop{prop:entrance}. This gives
+the second estimate in \eqref{eq:firstmax}.
+
+\textbf{(2)} By \eqref{eq:intcmp} and \eqref{eq:cdf},
+$\|u(s_c+\eta^3h)\|_2^2=pF_\eta(h)+o(1)$ uniformly on
+$[0,h_1]$, on letting $\delta_1\downarrow0$. Since
+$|s_c-s_a|/\eta^3=O(\eta L)$, \eqref{eq:sublevel}
+allows the change of origin from $s_c$ to $s_a$. At negative shifted arguments use
+the estimate through $h=O(\eta L)$ just proved. This proves
+\eqref{eq:distribution}.
+The distribution of $g$ has no atoms at these levels by
+\eqref{eq:sublevel}, and the normalized length gained
+between two levels is bounded below by a positive constant
+times their difference. For the latter assertion take
+a path from a minimum to a point above the upper level
+and use the spatial Lipschitz bound between the last
+lower and first upper contacts. Thus by \eqref{eq:distcmp}
+we have $H_\eta=h_\eta(\rho^2/p)+O_\rho(\eta L)$.
+The bounds on the quantile follow from \eqref{eq:sublevel}
+and the length lower bound at $h_1/2$. Substitution into
+\eqref{eq:massanswer}, using \eqref{eq:switchpars}, proves
+\eqref{eq:qexit}.
+\end{proof}
+
+The precision in \thm{thm:resolved} refers to exact solutions
+of the comparison problems. At a cancellation
+\eqref{eq:stableaux} avoids an absolute error in the initial
+amplitude of size $O(\eta^3)$, possibly large relative to
+the growing component. For $p\notin\mathcal P$, numerical
+use of \eqref{eq:q} still requires absolute accuracy
+$o(\eta^{2/3})$ in $E_0$ after the constant term is known.
+The quantile in \thm{thm:switch} requires no such subtraction.

@@ -1,0 +1,232 @@
+\section{The entrance estimate on the circle}\label{sec:cut}
+
+We prove \lem{lem:cut} in the notation of
+\sref{sec:entrance}. The contour and moving-frequency bounds
+are from \cite[Section~3]{modes}. The paths chosen for
+different Fourier coefficients have to give estimates in
+a common domain because the cubic is local in space.
+
+\subsection{A family of contours}
+We construct paths for the two fields separately.
+In this appendix $z=x+\ii y$ is complex slow time. Put
+$b_0=s_0+\eta^3 B_0$, $x_c=s_0-\eta^3 L_0$ and take the domain
+\[
+ -T\le x\le x_c,\qquad
+ |y|\le\min\{\ell_0(x+T),q(b_0-x)\},
+ \qquad \ell_0=q(b_0+1)/(T-1).
+\]
+The two lines meet at $x=-1$. By \eqref{eq:entryT}, $\ell_0<p/2$ and
+$\ell_0(1+q(b_0+1))<1/2$ for small $\eta$.
+We use the weights
+\begin{align*}
+ r&=x-p+p|y|,\qquad \nu=(p(x-p)+|y|)/c,\qquad
+ J_\nu=(1-\nu/2)/(\sqrt D\,\delta),\\
+ F&=\eta^8\exp\left(\frac{r_+^2}{2c\eps}-\sigma J_\nu\right),\quad
+ P_j=\delta\ee^{-\sigma |j|}(1+|j|)^{-3},\qquad
+ D_j=\ee^{-a_0||j|-J_\nu|},
+\end{align*}
+with $0<a_0<\sigma/2$. Here $\nu\le1$ since its upper
+bound for $x\ge-1$ is $[p(b_0-p)+(q-p)(b_0+1)]/c$, and
+the upper bound decreases further left. We have
+$r\le b_0-p-(1-pq)(b_0-x)$. Since $F(b_0)\asymp\sqrt\eta$
+by \eqref{eq:clock}, for $d=b_0-x$ and fixed small $d_0>0$
+\begin{equation}\label{eq:costcut}
+ F/\sqrt\eta\le C
+ \begin{cases}
+ \exp(-c_1 d/\eta^3)&d\le d_0\eta,\\
+ \exp(-c_1/\delta)&d>d_0\eta .
+ \end{cases}
+\end{equation}
+For $r\ge0$, $d=O(\eta)$ and the loss in $r_+^2/(2c)$
+is at least $c_2\eta d$, whereas the change in $\eps J_\nu$
+is $O(\delta d)$. For $r<0$ use $\nu\le1$.
+
+With $U=x-\re \zeta_j$, $V=\omega_j-y$ take $\alpha$ equal
+to $V/U$ clipped to $[-q,q]$ if $U>0$ and to
+$q\,\sgn V$ otherwise (either endpoint at $V=0$ in the
+latter case). Starting at $z$ go back on
+$w=z-l(1-\ii\alpha)$ to the first intersection with the
+left boundary $|\im w|=\ell_0(\re w+T)$, then to $-T$ along
+the boundary. Reflect the construction for the second field.
+For $K_j(z,w)=\exp(((z-\zeta_j)^2-(w-\zeta_j)^2)/(2\eps))$ we need
+\begin{align}
+ P_j\int |K_j(z,w)|\,|\dd w|
+       &\le C\delta(P_j+F(z)D_j(z)),\label{eq:kplain}\\
+ \int |K_j(z,w)|\frac{F(w)}{F(z)}
+       \exp\left(\frac{a_0|\nu(w)-\nu(z)|}{2\sqrt D\,\delta}\right)
+                       |\dd w|&\le C\eta.\label{eq:kweight}
+\end{align}
+When $\delta |j|$ is small enough, the integral alone
+in \eqref{eq:kplain} is $O(\eps)$.
+
+\begin{proof}[Proof of \eqref{eq:kplain} and \eqref{eq:kweight}]
+We first estimate the Gaussian gain for a single mode and
+then compare the gain with the variation of the common weight.
+
+\textbf{Step 1. The single mode.}
+Use $U,V$ also at the running point. On a straight portion
+$V=\alpha U+\gamma$, with $\gamma=0$ or
+$|\alpha|=q$ and $\alpha\gamma\ge0$. The real forward
+rate times $\eps$ is
+$R_j=U-\alpha V=(1-\alpha^2)U-\alpha\gamma$.
+On the left boundary the forward rate times $\eps$ is
+at most $-1/2$ by the choice of $\ell_0$ since
+$|V|\le 1+|y|+\re \zeta_j/p$.
+Gaussian integration on the straight part thus costs
+$C\delta\exp(G/\eps)$ including the boundary tail, where
+$G=(R_j(z)_+)^2/(2(1-\alpha^2))$.
+At $\delta |j|=0$ the rate at the endpoint is uniformly
+negative. For $x\ge0$, $1-y>qx$ and
+$x-q(1-y)\le b_0-q<0$. For $x\le0$ use $x-q|1-y|$
+and the strict bound near zero. The same margins hold for
+small $\delta |j|$, giving the improved length.
+
+If $G>0$ we have $U>0$, $|V|<U/q$ and
+$0<U-pV\le r$, so $U,|V|,|y|,|\omega_j|=O(\eta)$.
+With no clipping,
+$2cG=(U-pV)^2-(V-pU)^2$.
+With clipping,
+$2G\le(1-q^2)(U-pV)^2/(1-pq)^2$ and
+$c(1-q^2)<(1-pq)^2$. In either case,
+\[
+ G\le r^2/(2c)-c_3(\omega_j-\nu)^2 .
+\]
+Indeed $r=U-pV+p(|y|-y)$ and
+$V-pU=c(\omega_j-\nu)+|y|-y$. The difference of the
+squares of $r$ and $U-pV$ controls $(|y|-y)^2$,
+and $|V-pU|\le C(U-pV)$ in the clipped case.
+Since
+$|j|=J_\nu-(\omega_j-\nu)/(2\sqrt D\,\delta)+O(1)$
+and $\delta/(1+|j|)^3\asymp\eta^8$, the Gaussian loss
+absorbs the two linear exponent costs. This proves
+\eqref{eq:kplain}.
+
+\textbf{Step 2. The common weight.}
+Along a straight portion in the forward direction,
+\begin{equation}\label{eq:dphi}
+ (r_+^2/(2c))'-R_j\ge
+ c_4\left((\nu')^2+\mathbf1_{\{r<0\}}\right)|U|,
+ \qquad \nu'=(p-\alpha\sgn y)/c .
+\end{equation}
+Use the upper sign on a horizontal segment at zero.
+For $U\le0$ use $R_j\le-(1-q^2)|U|$ and $r'>0$.
+For $U>0$, $U-pV<0$ gives $\alpha=q$,
+$R_j\le-(q/p-1)U$. These cases cover $r<0$.
+Otherwise $U>0$ and $U-pV\ge0$. When $y\ge0$ the left
+side times $c$ equals
+$(p-\alpha)^2U+(\alpha-p)\gamma\ge(p-\alpha)^2U$.
+When $y<0$ the lower bound from $r\ge U-pV$ after the
+same multiplication is
+\[
+ (p^2+\alpha^2-2p^2\alpha^2)U+
+                  (c\alpha-p(1+p\alpha))\gamma .
+\]
+The first coefficient has positive lower bound. If
+$\gamma<0$ the other term is positive. If $\gamma>0$,
+$\alpha=q$ and $\gamma\le(1-pq)U/p$. At the upper
+endpoint the expression equals $c(q/p-1)U$.
+This proves \eqref{eq:dphi}.
+
+On an interval of length $l$ we have $\int|U|\dd x\ge l^2/4$.
+Split at the changes of signs of $y,r$, so $\nu'$ is constant
+on each of a bounded number of pieces. By \eqref{eq:dphi}
+the kernel times $F(w)/F(z)$ is bounded by
+\[
+ C\exp\left(-\frac{c_5}{\eps}
+       (|\nu(w)-\nu(z)|^2+l_-^2)\right)
+\]
+where $l_-$ is the real length with $r<0$ between $w$ and $z$.
+Here the linear variation of $\eps\sigma J_\nu$ is absorbed
+by completing the square since $\delta^2=\eps$. The boundary
+portion also satisfies the estimate by its strictly negative
+rate and bounded length. The same square absorbs the extra
+exponential in \eqref{eq:kweight}. The part with $r\ge0$
+has length $O(\eta)$, and the rest costs $O(\delta)$.
+\end{proof}
+
+\subsection{A common bound for the nonlinear integral}
+We finish the proof of \lem{lem:cut} by estimating the integral
+of a triple product. We use weights
+$w_j=(1+\delta|j|)\exp(a_1\dist(j,N\Z))$ with
+$0<a_1<a_0$ small. These are submultiplicative. For the
+unscaled physical Fourier coefficients use the infimum
+of $A+\sum_j w_j R_j$ over nonnegative bounds
+\begin{equation}\label{eq:maj}
+ |\widehat u_j(z)|,\ |\widehat v_j(z)|
+       \le A(P_j+F(z)D_j(z))+F(z)R_j.
+\end{equation}
+For fixed $\eta$ this is equivalent to the weighted sum of
+the individual supremum norms, since $F$ has positive minimum
+and $\sum_j w_j\sup_z D_j(z)$ is finite. Use continuous
+coefficients holomorphic in the interior, so each component
+of the integral from $-T$ is path independent. For integrals
+in slow time the factor outside is $1/\eps$.
+By \eqref{eq:kplain} the linear solution has bounded norm.
+Indeed the source is $\delta\widehat f_j$ and
+$|\widehat f_j|\le CP_j$ for $\delta|j|$ bounded below.
+For small $\delta|j|$ use the improved $O(\eps)$ length.
+
+For three inputs of unit norm, the product of three $P$
+parts is bounded coefficientwise by $C\delta^2P$ by summing
+first over the two smaller indices. Its integral therefore
+costs $O(\delta)$ by \eqref{eq:kplain}. With two $P$ parts
+and one $F$ part the convolution with $D$ costs at most
+$C\delta^2D$ since $a_0<\sigma$, and the convolution with
+$R$ costs $C\delta^2$ in the weighted sum. By
+\eqref{eq:kweight} the integrated norm is $O(\delta^2\eta/\eps)$,
+since $D_j(w)/D_j(z)$ is bounded by the extra exponential
+in that estimate.
+
+For two or three $F$ parts use
+\begin{equation}\label{eq:cutsum}
+ \sum_j w_j\sup_z (F(z)/\sqrt\eta)^{1/4}D_j(z)
+          \le C\exp(-c_6 L_0).
+\end{equation}
+Indeed $|J_\nu-N|\le C(1+d/\delta)$ by \eqref{eq:clock}.
+For $d\le d_0\eta$ the first bound in \eqref{eq:costcut}
+absorbs $\exp(Cd/\delta)$, leaving a summable exponential
+about $|j|=N$ and decay since $d\ge\eta^3(B_0+L_0)$.
+Further left all centers are in $[0,C/\delta]$ and
+$\dist(j,N\Z)\le N/2$, giving the bound
+$C\delta^{-1}\exp((C'a_1-c_7)/\delta)$. Choose $a_1$ small.
+The same estimate as \eqref{eq:cutsum} holds with $R$ of
+weighted norm at most one. Reserve one $F$ for
+\eqref{eq:kweight}. In a product of $j'=2,3$ such factors
+there remain $j'-1\ge j'/4$ powers, enough for
+\eqref{eq:cutsum} on each $D$ and $R$. Thus the integrated
+norm is bounded by
+\[
+ C\frac\eta\eps(\delta\sqrt\eta+\eta)\exp(-c_6 L_0)=O(\eta)
+\]
+for $A_0$ large. Contraction on a fixed ball about the
+linear solution gives existence, reflection by uniqueness,
+and a nonlinear correction of norm $O(\eta)$.
+The preceding real bound follows from \eqref{eq:maj},
+$\sum_j D_j\le C$ and \eqref{eq:costcut}.
+
+At $z=s_0+\eta^3t$, $\re t=-L_0$ we have
+$J_\nu=N+O(1)$ and $F/\sqrt\eta\asymp W(t)$ by Taylor
+expansion of its exponent. The linear change from $s_0$
+is $M(\re t+p|\im t|)+O(\eta L_0)$ and the quadratic error
+is $O(\eta^2L_0^2)$. Also
+$w_{nN+m}\asymp(1+|n|)\exp(a_1|m|)$, so the bounds for
+the nonlinear correction suffice on a narrower strip.
+For $||j|-N|\le C_8 L_0$ the linear solution equals
+\[
+ \frac{\widehat f_j}{\delta}\ee^{(z-\zeta_j)^2/(2\eps)}
+          \int_{-T}^{z}\ee^{-(w-\zeta_j)^2/(2\eps)}\dd w .
+\]
+The two rays from $\zeta_j$ to the endpoints make angles with the
+negative and positive real directions of size $O(\eta)$ and
+$\arctan(p+O(\eta L_0))$, respectively. Extending them and
+rotating the Gaussian integral gives
+$\sqrt{2\pi}\delta(1+O(\ee^{-c_9/\delta}))$ for the integral.
+This is the contribution $\sqrt\eta\,\mathcal D_\pm$
+in \lem{lem:cut}. By \eqref{eq:lattice} and \eqref{eq:firstL},
+the coefficients of $\mathcal D_\pm$ are bounded by
+$C W(t)\exp(-c_{10}m^2)$. Beyond $C_8 L_0$ the $D$ terms
+and this Gaussian tail cost at most $C\eta^{3/2}W(t)$
+on a smaller strip for sufficiently large $C_8$. The $P$
+terms there are exponentially small in $N$ except on the
+zero band, where they give the separate bound in
+\lem{lem:cut}. This proves the lemma.

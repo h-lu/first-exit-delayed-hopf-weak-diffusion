@@ -1,0 +1,607 @@
+\section{The oscillation transmitted to low frequencies}\label{sec:radiation}
+
+At the real vertex of \eqref{eq:triangle}, \prop{prop:jets}
+bounds the difference between $E_0$ and the forced term by
+$O(\eta^{2/3})$. To prove exit we must find how small this
+difference can be. Throughout this section $g(X)\le g_0$,
+and we evaluate the local equations at $Z=0$.
+Define
+\begin{equation}\label{eq:q}
+ Q_\eta(X)=\eta^{-2/3}\left(E_0(x_f,0,0)+\frac{f(X)}{\Lambda}\right).
+\end{equation}
+The degree, radii and margin $K_*$ are those of
+\prop{prop:jets}. In the joint limit $\eta,\chi\to0$,
+vanishing of $Q_\eta$ along a convergent subsequence of the
+rescaled fields will be equivalent to cancellation of two
+complex amplitudes. Unequal moduli give a uniform estimate.
+
+\begin{proposition}\label{prop:radiation}
+There is a finite set $\mathcal P\subset(0,1)$, given by
+\eqref{eq:exception}, such that for every fixed
+$p\in(0,1)\setminus\mathcal P$ there are positive constants
+$\chi_0,c_1,C_1$ with the following property. For all sufficiently
+small $\eta$, $|\chi|\le\chi_0$ and $g(X)\le g_0$,
+\begin{equation}\label{eq:nonzeroq}
+ c_1\le |Q_\eta(X)|\le C_1 .
+\end{equation}
+\end{proposition}
+
+The upper bound follows from \prop{prop:jets}. We prove the
+lower bound by taking any sequence with $\eta\to0$,
+$\chi\to0$ and $g(X)\le g_0$, allowing $X$ to vary.
+If the quantity in \eqref{eq:q} tends to zero, we shall
+obtain a limiting solution whose outgoing coefficient
+vanishes. We shall test this possibility by an inverse Laplace transform.
+The criterion will also be useful at $p\in\mathcal P$.
+
+\subsection{A limiting equation on a half-plane}
+Take any sequence with $\eta\to0$, $\chi\to0$ and $g(X)\le g_0$.
+Near the upper center we rescale time by writing
+\begin{equation}\label{eq:half}
+ z=\Lambda(T_X+\ii Y-t)/\eta .
+\end{equation}
+On compact subsets of $\re z\ge K_*$ the lower edge
+and left edge of \eqref{eq:triangle} disappear in the limit.
+No other restriction remains. The upper edge is the vertical
+line $\re z=K_*$. The motion towards real $t$ along this
+line is in the direction of increasing $\im z$.
+
+Choose real angles $\phi,\theta$ modulo $2\pi$ so that
+\[
+ \ee^{\ii(\phi\pm\theta)}
+    =\Phi_\pm\,\eta^{-\ii\chi/2}.
+\]
+The phases $\Phi_\pm$ are from \eqref{eq:polar}. We take
+principal square roots and put
+\begin{equation}\label{eq:innerconstants}
+ d_+=\ii\ee^{p\pi/2+\ii\phi},\qquad
+ d_-=\ii\ee^{-p\pi/2-\ii\phi},\qquad d_+d_-=-1.
+\end{equation}
+Divide $u_n,v_n$ for odd $n$ by
+$d_+\ee^{\ii n\theta}\sqrt\Lambda$ and
+$d_-\ee^{\ii n\theta}\sqrt\Lambda$, respectively.
+For even $n$ divide $E_n,E_n^*$ by
+$d_+\ee^{\ii n\theta}$ and $d_-\ee^{\ii n\theta}$.
+We denote subsequential limits by $A,C,H,K$, respectively,
+using new local notation. We can suppose that $X$ and the two
+angles converge.
+
+Put $w=\Lambda/\bar\Lambda$ and let $\mathsf L$ act diagonally
+on sequences with entries $\mathsf L_n=1-n^2$. The sequence $e$ has ones at $\pm1$ only.
+Write $\mathbf1$ for the unit at frequency zero. Products of sequences
+are convolutions in $n$. Let
+\[
+ h=\lim\frac{-f(X)}{\Lambda d_+},\qquad
+ k=\lim\frac{-f(X)}{\bar\Lambda d_-}.
+\]
+The source is strictly positive on the real circle since
+$2\sum_{j\ge1}(1+j)^{-4}<1$. Thus $h\ne0$ and
+$|k/h|=\exp(\pi p)$. The limiting system for the odd sequences
+$A,C$ and even sequences $H,K$ is
+\begin{equation}\label{eq:transsys}
+\begin{aligned}
+ -A'&=\mathsf L A+A^2C,\qquad -w C'=\mathsf L C+w C^2 A,\\
+ -H'&=\mathsf L H+2AC H+A^2 K-h\mathbf1,\\
+ -w K'&=\mathsf L K+w(2AC K+C^2H)-k\mathbf1 .
+\end{aligned}
+\end{equation}
+Here primes denote $z$ derivatives.
+
+We need estimates on the full vertical line, including the end
+approached before the solution passes near the singularity.
+\begin{lemma}\label{lem:limit}
+Along a subsequence the four sequences converge locally
+uniformly on the closed half-plane $\re z\ge K_*$ in $\ell^1$.
+Their limits are holomorphic in the interior and satisfy
+\eqref{eq:transsys}.
+In the sum norm with weight $1+|n|$ they satisfy, uniformly in
+the closed half-plane,
+\begin{equation}\label{eq:oddinner}
+ A,C=\frac{e}{\sqrt{6z}}+
+ O\left(\frac{1+\log |z|}{|z|^{3/2}}\right),
+\end{equation}
+\begin{equation}\label{eq:eveninner}
+ \begin{aligned}
+ H_{\ne0},\ K_{\ne0},\ K_0-k&=O(1/|z|),\qquad
+ H_0-h=O(|z|^{-2/3}),\\
+ H_0-h&=O((1+\log |z|)/|z|)\qquad(\im z\le0).
+ \end{aligned}
+\end{equation}
+\end{lemma}
+\begin{proof}
+The bounds of \prop{prop:jets} in the variables of \eqref{eq:half}
+are locally uniform, including the first moment in $n$. For a fixed
+component the scaled first derivatives in both real coordinates
+of $z$ are bounded on compact sets. Indeed \eqref{eq:jets}
+and the Cauchy--Riemann defect give these derivatives. At
+$Z=0$ the spatial derivatives of orders one and two cost
+$C/a$ and $C/a^2$ by the polynomial norm. Their contributions
+on the new time scale are $O_n(\eta^2/a+\eta^4/a^2)=o(1)$.
+Compactness for individual components and the uniform tail
+bound therefore give the stated convergence.
+
+The defect tends to zero, so the limiting functions are
+holomorphic. Passing in each equation uses ordinary convolution
+in the fast index. The limiting linear coefficients before the
+time change are $\Lambda(1-n^2),\bar\Lambda(1-n^2)$ after
+multiplication by $\eta$. In the odd cubic the even factors
+disappear. In the even equations the terms with one even
+factor and the constant source remain. The sign of the
+cubic changes by $d_+d_-=-1$, and the two odd factors
+supply $\Lambda$. This gives exactly \eqref{eq:transsys},
+including its factors $w=\Lambda/\bar\Lambda$.
+
+For each fixed $z$, $z_0=\eta z/\Lambda$. The term
+$r^{1/3}$ in \eqref{eq:rescomp} tends to zero, while the
+relative error $\eta m(r)/r$ is at most
+$C(1+\log |z|)/|z|$. After division by the phases in
+\eqref{eq:innerconstants} the leading fundamental terms
+converge to $1/\sqrt{6z}$. In particular the possibly
+nonconvergent factor $\eta^{-\ii\chi/2}$ was removed
+\emph{before} the limit $\chi\to0$. Estimate
+\eqref{eq:localbounds} for the other odd harmonics gives
+$O(|z|^{-3/2})$ in the physical scaling. The even estimates
+are \eqref{eq:localbounds} and \eqref{eq:incoming}.
+All constants here are independent of the fixed $z$ in the
+limit, and the moment bounds pass by lower semicontinuity.
+\end{proof}
+
+\subsection{The outgoing coefficient}
+The scalar zero equation in \eqref{eq:transsys} and
+\eqref{eq:oddinner}--\eqref{eq:eveninner} give, with
+$\alpha=2/3$ in this limiting problem and $Y_0=H_0-h$,
+\begin{equation}\label{eq:outcoef}
+ Y_0'+(1+\alpha/z)Y_0
+   =-\frac{\alpha h+k/3}{z}
+            +O((1+\log|z|)/|z|^2).
+\end{equation}
+Indeed $(e^2)_0=2$. Thus on a fixed vertical line
+$\re z=\gamma\ge K_*$ the limit
+\begin{equation}\label{eq:outgoing}
+ S=\lim_{v\to+\infty}\ee^{\gamma+\ii v}(\gamma+\ii v)^\alpha
+                                   Y_0(\gamma+\ii v)
+\end{equation}
+exists. The remainder after multiplication by $\ee^z z^\alpha$
+is absolutely integrable at infinity and the leading term has
+a convergent integral by integration by parts. The limit is
+independent of $\gamma$ by integrating the same derivative on a
+horizontal segment of fixed length. These assertions extend to
+$\gamma=K_*$ by continuity and the equation on the boundary.
+In particular, by integration from $+\ii\infty$,
+\begin{equation}\label{eq:missing}
+ H_0(z)-h=S\ee^{-z}z^{-2/3}
+ +O_{\gamma}((1+\log v)/v),\qquad z=\gamma+\ii v,\quad v\to+\infty .
+\end{equation}
+Indeed after multiplication by $\ee^zz^{2/3}$ the leading
+integral in \eqref{eq:outcoef} has tail $O_{\gamma}(v^{-1/3})$ and the
+remainder has absolute tail $O_{\gamma}((1+\log v)v^{-1/3})$.
+On the incoming end $v\to-\infty$, \eqref{eq:eveninner} gives
+just the error term.
+
+\subsection{Transport between the two scales}
+The second zero component also has an oscillation near the
+vertex. The next estimate separates the two, using the difference
+$\bar\Lambda-\Lambda=2\ii$ on a regular part of the upper edge.
+
+\begin{lemma}\label{lem:reverse}
+Along the convergent subsequence of \lem{lem:limit},
+$Q_\eta(X)\to0$ if and only if the coefficient $S$ in
+\eqref{eq:outgoing} vanishes.
+\end{lemma}
+\begin{proof}
+Use $\partial_t$ on the upper edge for differentiation with
+respect to $x$ divided by $1-\ii p$. We first compare the two
+ends of the regular part and then pass between the regular
+and inner scales.
+Fix $t_b$ on the edge at $y=Y-\delta_0$, with $\delta_0$
+as in the proof of \prop{prop:jets}.
+
+\textbf{Step 1. From $x_f$ to $t_b$.}
+Here $r$ has a fixed lower bound. At the central spatial point
+the spatial terms on $E_0,E_0^*$ are $O(\eta^3/a^2)=O(\eta)$.
+Set $Z_0$ as in \eqref{eq:alg}, and let $Z_0^*$ denote
+the second subtraction with the reflected data. From
+\eqref{eq:zero} and the exponentially small defect, on this
+part of the edge we obtain
+\[
+ \begin{aligned}
+ \partial_t Z_0&=(\Lambda/\eta+D_3+D_1)Z_0+D_2 Z_0^*+O(\eta),\\
+ \partial_t Z_0^*&=(\bar\Lambda/\eta)Z_0^*+O(1).
+ \end{aligned}
+\]
+The coefficients $D_j$ and their derivatives are bounded.
+After multiplication of the first equation by
+$I(t)=\exp(-\Lambda(t-x_f)/\eta-\int_{x_f}^t(D_3+D_1)\dd t)$,
+the off-diagonal integral is $O(\eta)$. In fact $|I|\le C$
+and
+\[
+ \partial_t(ID_2 Z_0^*)=
+ (\bar\Lambda-\Lambda) ID_2 Z_0^*/\eta+O(1).
+\]
+This includes the possible incoming oscillation in $Z_0^*$.
+Since $P_0(x_f)=O(\eta)$ and $|I|$ is also bounded below,
+$Q_\eta(X)\to0$ is equivalent to $Z_0(t_b)=o(\eta^{2/3})$.
+
+\textbf{Step 2. Towards the inner scale.}
+For $J_1$ large and fixed let $t_j$ be the point on the edge
+where $z=K_*+\ii J_1$. The edge comes closest to the shifted
+center $T_X+\ii Y$ at $\im z=0$. For all small $\eta$, $t_j$
+follows this point and precedes $t_b$.
+The diagonal estimate \eqref{eq:diagalpha}
+is valid for backward as well as forward propagation at
+the center. In detail, the modulus of the scalar multiplier
+from $t$ to $t_j$ is at most
+$C(r(t)/r(t_j))^{2/3}$. The integrated error is bounded
+in absolute value and $\re(2\beta/3)=2/3$.
+
+By \eqref{eq:opposite} and \eqref{eq:zero} the nondiagonal
+terms in the scalar equation after subtraction are bounded
+by $C\eta/r^2$, including the spatial terms.
+Changes of comparison cost at most $C\eta$ at fixed distances.
+Suppose first that $Z_0(t_b)=o(\eta^{2/3})$. With $r_j=r(t_j)\asymp\eta J_1$ for $J_1\ge2K_*$,
+\[
+ |Z_0(t_j)|\le
+ C r_j^{-2/3}\left[o(\eta^{2/3})+
+       C\eta+C\eta\int_{t_j}^{t_b}r(t)^{-4/3}|\dd t|\right]
+ \le o(1)J_1^{-2/3}+C/J_1 .
+\]
+The constants multiplying $1/J_1$ are independent of $J_1$.
+Restoring $P_0(t_j)$ costs $O(1/J_1)$. Passing to the limit
+first at fixed $J_1$ gives
+$|Y_0(K_*+\ii J_1)|\le C/J_1$. Letting $J_1\to\infty$
+proves $S=0$.
+
+Conversely, if $S=0$, \eqref{eq:missing} gives
+$Y_0(K_*+\ii J_1)=O((1+\log J_1)/J_1)$ by integration
+from infinity. Propagate the same equation for $Z_0$
+forward with the bound $C(r(t)/r(t_b))^{2/3}$ from
+$t$ to $t_b$. Thus
+\[
+ \limsup_{\eta\to0}\eta^{-2/3}|Z_0(t_b)|
+ \le C J_1^{2/3}\left(|Y_0(K_*+\ii J_1)|+1/J_1\right)
+                     +C J_1^{-1/3}.
+\]
+Here the term $1/J_1$ accounts for $P_0(t_j)$, and the
+last bound follows by integrating $\eta r^{-4/3}$ from
+$t_j$ to $t_b$. Sending $J_1\to\infty$ proves the converse.
+\end{proof}
+
+\subsection{The inverse equations on the unit interval}\label{sec:volterra}
+The exponential $\ee^{-z}$ in \eqref{eq:missing} singles out
+the point $\xi=1$ in the inverse Laplace variable. We will
+recover $S$ from the solution to the left of that point.
+Fix $\gamma_0>K_*$.
+For a transform $F(z)=\int_0^\infty \ee^{-z\xi}f(\xi)\dd\xi$ we
+use the inverse convention
+\[
+ f(\xi)=\frac{\ee^{\gamma\xi}}{2\pi}
+ \int_\R \ee^{\ii v\xi} F(\gamma+\ii v)\dd v ,\qquad \gamma\ge \gamma_0.
+\]
+The integral is interpreted in $L^2$ when necessary. In \eqref{eq:oddinner} the leading
+odd term has inverse $e/\sqrt{6\pi\xi}$ for $\xi>0$. The remainder
+is absolutely integrable on vertical lines. Its inverse vanishes
+for $\xi<0$ by shifting the line to the right. For $0<\xi<1/\gamma_0$,
+the choice $\gamma=1/\xi$ gives a bound
+$C\sqrt{\xi}(1+|\log\xi|)$ in the same sequence norm.
+For the two even remainders the inverse exists after weighting
+by $\ee^{-\gamma\xi}$ in
+$L^2(\R_\xi,\ell^2((1+|n|)^2))$ by Plancherel.
+Shifting the line against a smooth compactly supported test function
+shows independence of $\gamma$ and support in $\xi\ge0$. Indeed, on
+a compact subset of $\xi<0$ the test integral on a vertical line
+decays exponentially as $\gamma\to\infty$, with integrable decay in
+$\im z$ by two integrations by parts. These inverses belong to
+$L^1(\ee^{-\gamma'\xi}\dd\xi,\ell^1)$ for $\gamma'>\gamma$ by Cauchy--Schwarz
+in $n$ and $\xi$. Thus the product rule for Laplace transforms
+applies by absolute integration, and $-F'$ has inverse $\xi f$.
+Constants have inverse a mass at zero.
+
+Write the odd inverses as $a(\xi)/\sqrt{6\pi\xi}$,
+$c(\xi)/\sqrt{6\pi\xi}$, and the even ones as
+$h\mathbf1\delta_0+U$, $k\mathbf1\delta_0+V$.
+Let $(t_1,t_2,t_3)$ have the Dirichlet distribution with parameters
+$(1/2,1/2,1/2)$. Its density on $t_1,t_2>0$, $t_1+t_2<1$ is
+$(2\pi\sqrt{t_1t_2t_3})^{-1}$, with $t_3=1-t_1-t_2$.
+Using subscripts in parentheses for evaluation at $t_j\xi$, we
+obtain
+\begin{equation}\label{eq:oddvol}
+\begin{aligned}
+ a_n(\xi)&=\frac{\xi}{3(\xi-\mathsf L_n)}
+              \E(a_{(1)} a_{(2)} c_{(3)})_n,\\
+ c_n(\xi)&=\frac{w\xi}{3(w\xi-\mathsf L_n)}
+              \E(c_{(1)} c_{(2)} a_{(3)})_n .
+\end{aligned}
+\end{equation}
+At $n=\pm1$ both multipliers are $1/3$, also in the continuation
+to $w=0$. For example, in the first numerator the triple
+convolution has the factor $2\pi\sqrt{\xi}/(6\pi)^{3/2}$.
+
+For two arguments use the probability measure
+$\dd t/(\pi\sqrt{t(1-t)})$ on $(0,1)$, and denote expectation
+by $\E_2$. Define
+\begin{equation}\label{eq:kervol}
+ \begin{split}
+ D(\xi)&=\tfrac13\E_2[a(t\xi)c((1-t)\xi)],\\
+ B(\xi)&=\tfrac16\E_2[a(t\xi)a((1-t)\xi)],\qquad
+ F(\xi)=\tfrac16\E_2[c(t\xi)c((1-t)\xi)] .
+ \end{split}
+\end{equation}
+With $*$ denoting convolution over $0\le u\le\xi$ as well as
+multiplication of sequences, the even equations are
+\begin{equation}\label{eq:evenvol}
+\begin{aligned}
+ (\xi-\mathsf L)U&=hD+kB+D*U+B*V,\\
+ (w\xi-\mathsf L)V&=w(kD+hF+D*V+F*U).
+\end{aligned}
+\end{equation}
+We use the equations only for $0<\xi<1$. Apart from the
+zeroth component of the first equation, all divisors in
+\eqref{eq:evenvol} are bounded away from zero on $[0,1]$ for
+$w$ in a connected open neighborhood $\mathcal W$ of
+$\{|w|\le1,\ \re w\le0\}$. We take $\mathcal W$ invariant under
+conjugation and small enough that the same holds for the odd
+divisors with $|n|\ge3$.
+
+\subsection{The free translation}
+The large-$z$ bounds do not prescribe a time origin in the
+inner equation. Translations multiply the inverses by an
+exponential. We show that the corresponding coefficient at
+order $\xi$ is the only freedom in the odd equations.
+Put $l=(1+w)/96$ and $b_1=(1-w)/288$.
+
+\begin{lemma}\label{lem:oddvol}
+A continuous solution of \eqref{eq:oddvol} in $\ell^1$ with
+$a,c=e+O(\xi(1+|\log\xi|))$ has expansions
+\begin{equation}\label{eq:volasym}
+\begin{aligned}
+ a_{\pm1}&=1+l\xi\log\xi+(\kappa+b_1)\xi+O(\xi^2(1+|\log\xi|^2)),\\
+ c_{\pm1}&=1+l\xi\log\xi+(\kappa-b_1)\xi+O(\xi^2(1+|\log\xi|^2)),\\
+ a_{\rm h}&=\xi e_3/24+O(\xi^2(1+|\log\xi|)),\\
+ c_{\rm h}&=w\xi e_3/24+O(\xi^2(1+|\log\xi|)).
+\end{aligned}
+\end{equation}
+Here $\kappa\in\C$, the subscript $\rm h$ restricts to $|n|\ge3$,
+and $e_3$ has ones at $\pm3$ only. For $\kappa=0$ there is a unique
+such solution on $[0,1]$. It is even in $n$, analytic in $w\in\mathcal W$
+and continuously differentiable for $\xi>0$. The remainders in
+\eqref{eq:volasym} obey the same bounds after $\xi\partial_\xi$,
+locally uniformly in $w$.
+\end{lemma}
+
+\begin{proof}
+We determine the coefficient of $\xi$ and then solve for the
+remainders.
+
+\textbf{Step 1. The fundamental components.}
+The last two expansions follow directly by substitution.
+For a scalar function put
+\[
+ Tf(\xi)=\tfrac12\int_0^1 f(t\xi)t^{-1/2}\dd t .
+\]
+On $(a_1-1,a_{-1}-1,c_1-1,c_{-1}-1)$ the linear part of the
+fundamental equations is
+\[
+ \tfrac13
+ \begin{pmatrix}2&1\\1&2\end{pmatrix}
+ \otimes
+ \begin{pmatrix}2&1\\1&2\end{pmatrix}T .
+\]
+The first factor corresponds to the two fields, the second to the
+two frequencies. The inhomogeneous terms at order $\xi$ are
+$(2+w)\xi/216$ in the first field and $(1+2w)\xi/216$ in
+the second. For example, in the first equation there are two
+positions for $a_3$ and one for $c_3$, each with the other indices
+$-1,-1$ at frequency $1$. The error is $O(\xi^2(1+|\log\xi|^2))$.
+
+The four scalar operators after diagonalization are $\nu T$
+with $\nu=3,1,1,1/3$. For $f=\nu Tf+g$, the identity
+$2\xi(Tf)'=f-Tf$ gives
+\[
+ 2\xi(Tf)'=(\nu-1)Tf+g.
+\]
+In the common direction $g=(1+w)\xi/144+
+O(\xi^2(1+|\log\xi|^2))$ and $\nu=3$. Integration gives $l$ and
+one free multiple of $\xi$. In the difference between the fields,
+using half the difference, $\nu=1$ and $g=(1-w)\xi/432+
+O(\xi^2(1+|\log\xi|^2))$. The coefficient is $b_1$ there.
+The other two leading terms vanish. All homogeneous solutions
+for $\nu\le1$ are excluded by the assumed bound.
+
+\textbf{Step 2. Construction and continuation.}
+Subtract the displayed terms of \eqref{eq:volasym} with $\kappa=0$.
+On $0<\xi\le a_0$ use the sup norm of the remainder divided by
+$\xi^{3/2}$, with the maximum of the four fundamental components
+and a large fixed multiple of the $\ell^1$ norm of the other
+components. In a fixed ball the norm of the linear fundamental
+part is at most $3\E t_1^{3/2}=3/4$. The estimate from high to
+fundamental components is bounded before weighting. The entire
+high part has Lipschitz bound $O(a_0)$ before weighting because
+of its divisors. The other changes in the Lipschitz bound are
+$O(a_0(1+|\log a_0|))$. Choosing the weight, then $a_0$, gives a
+strict contraction. The residual at zero in this ball is
+$O(a_0^{1/2}(1+|\log a_0|^2))$. This proves existence and local
+uniqueness, uniformly on compact parameter sets. The iterates
+are analytic in $w$. For derivatives, the operator
+$\xi\partial_\xi$ commutes with evaluation at $t_j\xi$. In the
+differentiated iteration the coefficient on the derivative has
+the same contraction bound, with an additional bounded operator
+on the undifferentiated difference. Equivalently, we can add a
+small multiple of the norm of the Euler derivative to the
+contraction norm. This gives differentiability and the preliminary
+$O(\xi^{3/2})$ derivative bound on the remainders. Substitution
+first in the high equations, then in the four scalar equations
+of Step 1 after differentiation, gives the stated logarithmic
+bounds. In the latter equations the coefficient of a free
+$\xi$ in the differentiated remainder is zero by the preliminary
+bound.
+
+For continuation from $u\ge a_0$ to $u+\delta$, take
+$0<\delta<a_0/2$. If one argument is above $u$ the other two
+are at most $\delta$, and the probability of this event for
+each position is at most $C\delta/a_0$ by the marginal density.
+Thus the new part of the equation is affine in the unknown
+continuation with arbitrarily small operator norm, using only the
+bounds on $[0,a_0]$ for the coefficient. The derivative equation
+has the same property. One may iterate with matching values and
+derivatives at $u$. The differentiated integral has the prescribed
+value there since the new set has measure zero. Finitely many
+steps give the assertions up to $\xi=1$. Symmetry follows from
+uniqueness.
+\end{proof}
+
+Multiplication of all four inverses by $\ee^{-\kappa\xi}$
+preserves \eqref{eq:oddvol} and \eqref{eq:evenvol}, including
+the two masses at zero. We henceforth use the solution with
+$\kappa=0$. To recover the original inverse at a positive $\xi$
+we multiply by $\ee^{\kappa\xi}$.
+
+\subsection{The singularity at one}
+The only small divisor in \eqref{eq:evenvol} is $\xi-1$ on the
+component $y=U_0$. We shall use the two values of a linear
+functional on $(h,k)$ determined by this component.
+
+\begin{lemma}\label{lem:evenvol}
+For $w\in\mathcal W$ there is a unique locally integrable solution
+of \eqref{eq:evenvol} on $[0,1)$ in $\ell^1$. The limit
+\begin{equation}\label{eq:Lj}
+ \mathcal L(w;h,k)=\lim_{\xi\uparrow1}(1-\xi)^{1/3}y(\xi)
+                 =h\mathcal L_1(w)+k\mathcal L_2(w)
+\end{equation}
+exists for the continuous representative. Both functions are
+analytic on $\mathcal W$ and satisfy
+$\mathcal L_j(\bar w)=\overline{\mathcal L_j(w)}$.
+\end{lemma}
+\begin{proof}
+On compact intervals short of one, division in \eqref{eq:evenvol}
+gives a Volterra equation with bounded continuous kernel.
+Iteration converges by the exponential series, and the integral
+gives a continuous representative for every locally integrable
+solution. The kernels in \eqref{eq:kervol} have first derivatives
+bounded by $C(1+|\log\xi|)$ by \lem{lem:oddvol}. Since
+$D_0(0)=2/3=:\alpha$, we can write
+\begin{equation}\label{eq:volpsi}
+ \begin{aligned}
+ (\xi-1)y&=\alpha\int_0^\xi y(u)\dd u+\psi(\xi),\\
+ (1-\xi)^{1/3}y(\xi)&=-\psi(0)-
+     \int_0^\xi (1-v)^{-2/3}\psi'(v)\dd v .
+ \end{aligned}
+\end{equation}
+The second identity follows by differentiation and integration.
+In $\psi'$ the coefficient multiplying $y(\xi)$ directly is zero.
+Indeed, the kernel on $y$ in $\psi$ is $D_0-\alpha$.
+
+On $[1-\delta,1)$ use the sup norms of $(1-\xi)^{1/3}y$
+and of the other components in $\ell^1$. The equations for
+the other components have Lipschitz bound $C\delta^{2/3}$ on
+this interval, keeping the earlier history fixed. The bound
+for $\psi'$ on differences is $C$ since
+\[
+ \int_0^v(v-u)^{-1/4}(1-u)^{-1/3}\dd u
+ \le \int_0^v(v-u)^{-7/12}\dd u\le12/5.
+\]
+The bound in the second equation of \eqref{eq:volpsi} is therefore
+$C\delta^{1/3}$. This gives a contraction for $\delta$ sufficiently
+small. Its last integral converges at $1$, locally uniformly in
+$w$. The linearity and both analytic assertions now follow from
+the iterations and real coefficients at real $w$.
+\end{proof}
+
+We can now express the outgoing coefficient $S$ in terms of
+the two limits at one. The translation in \eqref{eq:volasym}
+must be restored in this comparison.
+
+\begin{proposition}\label{prop:LS}
+For the limiting solution in \lem{lem:limit} let $\kappa$
+denote its coefficient in \eqref{eq:volasym}, before the
+exponential normalization. Then
+\begin{equation}\label{eq:LS}
+        \ee^\kappa\mathcal L(w;h,k)
+         =-\frac{\ii\,\Gamma_{\rm E}(1/3)}{2\pi} S ,
+\end{equation}
+where $\Gamma_{\rm E}$ denotes Euler's gamma function.
+\end{proposition}
+\begin{proof}
+On the line $z=\gamma+\ii v$ take the inverse of $H_0-h$ and
+average it over $1-r<\xi<1$, $0<r<1/2$. By
+\lem{lem:evenvol} and the exponential normalization, the average is
+\[
+       \tfrac32\ee^\kappa\mathcal L(w;h,k) r^{-1/3}
+                       +o(r^{-1/3}).
+\]
+Use \eqref{eq:missing} on $v>0$ and the incoming estimate in
+\eqref{eq:eveninner} on $v<0$, with bounded errors near $v=0$.
+The contribution of both errors to
+the average is at most
+\[
+ C_{\gamma}\int_\R \frac{1+\log(2+|v|)}{1+|v|}
+              \min\left(1,\frac{1}{r|v|}\right)\dd v
+      \le C_{\gamma}'(1+|\log r|^2).
+\]
+Here we used Plancherel with the interval indicator
+multiplied by $\ee^{\gamma\xi}$. Replacing $z^{-2/3}$ on $v>0$
+by $\ee^{-\ii\pi/3}v^{-2/3}$ costs $O_{\gamma}(1)$ since the
+difference is integrable.
+
+For the remaining integral insert $\ee^{-\theta v}$,
+$\theta>0$, and use $a=1-\xi$. Its value is
+\[
+ \frac{S\ee^{-\ii\pi/3}\Gamma_{\rm E}(1/3)}{2\pi r}
+       \int_0^r\ee^{-\gamma a}(\theta+\ii a)^{-1/3}\dd a.
+\]
+We can let $\theta\downarrow0$ on both sides, using
+$v^{-2/3}\min(1,(rv)^{-1})$ after averaging on the
+transform side and $a^{-1/3}$ on the other.
+The phase in the integral contributes $\ee^{-\ii\pi/6}$,
+so comparison of the coefficients of $\tfrac32 r^{-1/3}$
+gives \eqref{eq:LS}.
+\end{proof}
+
+\subsection{Exceptional values of the diffusion ratio}
+The proof of nonvanishing uses a single real inequality on
+the diffusion arc. We give the rational enclosure, including
+the infinite Fourier tails and the subdivision of the
+parameter interval, in Appendix~\ref{sec:arc}.
+\begin{lemma}\label{lem:arc}
+For $0\le p\le1$,
+\begin{equation}\label{eq:arcbound}
+ \re\mathcal L_1((p-\ii)/(p+\ii))<-0.08.
+\end{equation}
+\end{lemma}
+
+For $w(p)=(p-\ii)/(p+\ii)$ put
+\begin{equation}\label{eq:exception}
+ \mathcal P=\left\{p\in(0,1):
+ |\mathcal L_1(w(p))|^2-\ee^{2\pi p}|\mathcal L_2(w(p))|^2=0\right\}.
+\end{equation}
+This definition only involves integrals on the unit interval.
+The next proposition justifies the uniformity in the phases in
+the passage from complex to real time.
+\begin{proposition}\label{prop:nonvanish}
+The set $\mathcal P$ is finite. For $p\in(0,1)\setminus\mathcal P$
+every limiting solution in \lem{lem:limit} has a nonzero outgoing
+coefficient.
+\end{proposition}
+\begin{proof}
+The two squared moduli without the exponential in
+\eqref{eq:exception} are real analytic on a neighborhood of
+$[-1,1]$. Both are even since $w(-p)=\overline{w(p)}$.
+If the difference in \eqref{eq:exception} vanished identically,
+then $(\ee^{2\pi p}-\ee^{-2\pi p})|\mathcal L_2(w(p))|^2=0$
+throughout the interval. Both functions would therefore be
+zero, contrary to \lem{lem:arc}. The zeros of this difference
+on $[0,1]$ are isolated and hence finite in number. Off this finite set,
+$h\mathcal L_1+k\mathcal L_2\ne0$ by the reverse triangle
+inequality. Equation \eqref{eq:LS} gives the conclusion.
+\end{proof}
+
+Equality of moduli in \eqref{eq:exception} is necessary for
+cancellation. The phase relation is given in
+\cor{cor:phase}. The set $\mathcal P$ may be empty.
+
+\begin{proof}[Proof of \prop{prop:radiation}]
+If the uniform lower bound failed for every small interval of
+$\chi$, there would exist $\eta\to0$, $\chi\to0$ and $X$ with
+$g(X)\le g_0$ and $Q_\eta(X)\to0$. Lemmas~\ref{lem:limit}
+and \ref{lem:reverse} would give a limiting solution with
+$S=0$. This contradicts \prop{prop:nonvanish}.
+\end{proof}

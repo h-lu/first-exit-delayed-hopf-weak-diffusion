@@ -1,0 +1,537 @@
+\section{Growth and saturation on the real axis}\label{sec:growth}
+
+The free part of the zero harmonic at the vertex has physical
+amplitude $\eta^{8/3}d_\eta(X)$. Its growth to a small fixed
+value takes a time of order $L$ in physical units at points
+where $|d_\eta|$ has a polynomial lower bound. To determine
+the spatial average, we also need control over a much longer
+interval, of order $1/\eta$. We first relate the local
+polynomials to the solution of \eqref{eq:local}.
+
+Take $\chi_0$ small enough for \prop{prop:order}, for
+\prop{prop:radiation} if $p\notin\mathcal P$, and for
+\begin{equation}\label{eq:stabchi}
+ p-|\chi|>0,\qquad p^2+2p\chi<1\qquad(|\chi|\le\chi_0).
+\end{equation}
+The first inequality will be used for stability at long
+wavelengths and the second for decay of the fast harmonics.
+On bounded intervals of $t$ we have
+\begin{equation}\label{eq:plateau}
+ s=P_\eta+O(\eta^2),\qquad P_\eta=p+B\eta .
+\end{equation}
+
+\subsection{Real comparison on a spatial interval}
+Fix $X$ and use the fast variables
+$y=(X'-X)/(\sqrt D\,\eta^2)$, $\tau=(s-s')/\eps$, with a
+chosen starting time $s'$. The solution, extended periodically
+to the line, satisfies
+\begin{equation}\label{eq:fast}
+ u_\tau=(s-\ii)u+\Lambda u_{yy}-\beta|u|^2u
+                       +\eta^2 f(X+\sqrt D\,\eta^2 y).
+\end{equation}
+We need two elementary bounds on this equation.
+
+\begin{lemma}\label{lem:real}
+The solution starting at $-T$ exists and is uniformly bounded
+in the supremum norm up to $s=p+1$. A uniform bound also
+holds for solutions on the line with
+bounded uniformly continuous initial data, starting at any
+$s'\in[-T,p+1]$ and continued up to $p+1$. The bound may
+depend on the initial supremum norm.
+Suppose $u,\widetilde u$ are bounded on $0\le\tau\le T_1$
+and the equation for $\widetilde u$ has residual $R_1$.
+Then with $\|v\|_*=\sup_{y\in\R}\ee^{-|y|}|v(y)|$,
+\begin{equation}\label{eq:realweight}
+ \|(u-\widetilde u)(\tau)\|_*
+ \le C\ee^{C\tau}\left(\|(u-\widetilde u)(0)\|_*+
+             \sup_{0\le v\le \tau}\|R_1(v)\|_*\right)
+\end{equation}
+for $0\le\tau\le T_1$. The constants depend only on the
+uniform bounds and fixed equation parameters.
+\end{lemma}
+\begin{proof}
+Take a translate $\zeta$ of $\exp(-\sqrt{1+y^2})$.
+Integration by parts, using $|\zeta'|\le\zeta$ and
+$\re\Lambda=p>0$, gives
+\[
+ \frac{\dd}{\dd\tau}\int\zeta|u|^2\dd y
+ \le C-\int\zeta |u|^2\dd y-c_1\int\zeta(|u_y|^2+|u|^4)\dd y .
+\]
+The terms of order at most two are absorbed by the quartic.
+One can apply the inequality after a positive time of local
+existence and pass to the initial time by continuity. Thus
+the $L^2$ norm on every unit interval is uniformly bounded.
+The heat kernel of $\Lambda\partial_y^2$ has modulus bounded
+by $Ct^{-1/2}\exp(-c_2 y^2/t)$. For $0<t\le1$ it maps this
+uniformly local $L^2$ bound to a supremum bound $Ct^{-1/4}$,
+by summing the kernel estimates on unit intervals.
+
+Starting at any time, the integral formula and the $L^1$
+kernel bound give for $M_l=\sup_{0<t\le l}t^{1/4}\|u(t)\|_\infty$
+with time measured from that start,
+$M_l\le C+C l^{1/2}(1+M_l^3)$.
+By continuity this bounds $M_l$ on a uniform short interval.
+Restarting and using the initial supremum bound for the first
+short interval gives the assertion and continuation.
+For \eqref{eq:realweight} the same Gaussian has
+$\int|G_t(y)|\ee^{|y|}\dd y\le C\ee^{Ct}$.
+The difference equation has bounded Lipschitz coefficient,
+so Gronwall with this exponential weight gives the result.
+\end{proof}
+
+For the reconstruction in \eqref{eq:reconstruct} the available
+half-length in $y$ is $R_*/(2\sqrt D\,\eta)$. Multiplication
+by a smooth cutoff equal to one on half of this interval and
+zero outside it costs $C\eta^{-C}\exp(-cR_*/\eta)$ in the
+weighted residual, including the forcing outside the interval.
+Indeed the derivative in $y$ has the factor
+$\sqrt D\,\eta^2 N=O(1)$ for the fast angle derivative and
+$\sqrt D\,\eta^2$ for the slow derivative. The first moment
+bound and the Taylor norms on a spare radius therefore suffice.
+The same comparison works at points a fixed fraction of the
+half-length from the center, after translating the weight.
+The duration from $x_i$ to $x_f$ in \eqref{eq:fast} is at most
+$C_0/\eta$ with $C_0$ fixed independently of $C_*,R_*,K_*$.
+Take $B_*$ and $R_*$ so large that \eqref{eq:realweight}
+gives an exponentially small error, including a reserve for
+$O(L)$ further fast time with bounded amplitudes. This is
+possible without a circular choice of bounds. Before the
+vertex the reconstruction tends uniformly to zero. In the
+next comparison we stop at a fixed small amplitude with a
+uniform upper bound of one. We need only the uniform bound of
+\lem{lem:real} for the true solution.
+In particular, for real $x_i\le t\le x_f$ at the center,
+\begin{equation}\label{eq:realodd}
+ u(s,X)=\sqrt\eta\left(\ee^{\ii NX}a_+(t,X)
+                      +\ee^{-\ii NX}a_-(t,X)\right)+O(\eta^{3/2}).
+\end{equation}
+This holds also in the regular triangle.
+
+\subsection{Amplification of the small free component}
+For $g(X)\le g_0$ let $\tau=(t-x_f)/\eta$ be physical
+time measured from the vertex. At the slow time $s_c+\eta^3h$ we have
+\begin{equation}\label{eq:relation}
+ \tau=\frac{8}{3p}L+\frac{K_*}p+\frac{h-g(X)}\eta .
+\end{equation}
+We now solve \eqref{eq:fastpoly} with the data $P$ of
+\lem{lem:translate} and degree $m=\lceil L^2\rceil$.
+We denote the solution by $u_n$ and its reflection, using
+the same letters as for the earlier polynomials. The radius
+is $a=\eta^{5/4}$.
+
+\begin{lemma}\label{lem:amp}
+Suppose $A>0$ is an upper bound for $|d_\eta(X)|+B_X$, with
+$B_X$ from \lem{lem:twoscales}. Put
+\[
+       v(\tau)=A\eta^{8/3}\ee^{p\tau}.
+\]
+Fix $C_0>0$ and a sufficiently small $v_0>0$. The following
+estimates hold for $0\le\tau\le C_0L$ with $v(\tau)\le v_0$.
+The polynomials satisfy
+\begin{equation}\label{eq:amp}
+ \|u_{\ne0}\|_a\le C\sqrt\eta,\qquad
+                       \|u-S\|_a\le C v(\tau).
+\end{equation}
+For $z$ solving $z'=\Lambda z-\beta |z|^2 z$ from
+$z(0)=\eta^{8/3}d_\eta(X)$ we have in the first field
+\begin{equation}\label{eq:ampdiff}
+ |u_0-S_0-z|_a\le C(\eta L+B_X/A)v(\tau) .
+\end{equation}
+On a fixed smaller fraction of the spatial interval
+of radius $a$, the reconstructed solution differs
+from the true one by $O(\eta^\infty)$.
+\end{lemma}
+
+\begin{proof}
+In the polynomial norm, the upper linear rates on the
+nonzero frequencies are at most $C\eta^{3/4}L^2$ by
+Step~1 of \lem{lem:mismatch}. At zero they are bounded
+by $p+C\eta$. The difference $W_0=u_0-S_0$ is initially
+$\eta^{8/3}\mathcal D_\eta$ and the other differences
+vanish. For the full norm $R=\|u-S\|_a$ and
+$H=\|u_{\ne0}\|_a$ the upper derivatives satisfy
+\[
+ R'\le (p+C\eta+C R^2)R,\qquad
+ H'\le (C\eta^{3/4}L^2+C\eta+C R^2)H .
+\]
+The first bound follows from \eqref{eq:stablesizes} and
+the cubic difference formula. The second uses that each
+nonzero output has a nonzero input. Since
+$\int_0^\tau v(l)^2\dd l\le v(\tau)^2/(2p)$,
+assuming $R\le 8v$ gives $R\le4v$ by integration for
+$v_0$ sufficiently small. The other inequality then gives
+the bound for $H$.
+
+The equation for the first zero difference is
+\[
+ W_0'=\Lambda W_0-\beta[W_0^2 W_0^*]+O_a(\eta v).
+\]
+Here $O_a$ denotes the polynomial norm bound, and $W_0^*$
+is the second zero difference. In fact the linear perturbation
+is $O(\eta)$ on this component. The terms with $S_0$
+in the zero cubic have at least one factor $O(\eta^2)$.
+Every other product at zero has at least two nonzero inputs.
+If a difference is on just one such input and another factor
+is at zero, the bound includes $C\sqrt\eta\,v^2$ unless a
+better estimate is used on the nonzero difference. To see
+the needed estimate, subtract the nonzero equations. The
+terms containing a zero difference have at least one nonzero
+factor of size $C\sqrt\eta$, so
+\[
+ \begin{split}
+ \frac{\dd^+}{\dd\tau}\|(u-S)_{\ne0}\|_a
+ &\le C(\eta^{3/4}L^2+\eta+v^2)\|(u-S)_{\ne0}\|_a\\
+ &\quad+C\sqrt\eta(\sqrt\eta+v)v .
+ \end{split}
+\]
+The exponent has bounded integral, and $\int_0^\tau v\le v(\tau)/p$.
+Thus $\|(u-S)_{\ne0}\|_a\le C\sqrt\eta\,v$, proving the
+stated error in the zero equation. The reflected equation is
+the conjugate on coefficients. Since $|z|\le v$, the upper
+rate for the difference from $z$ is at most $p+C v^2$.
+Its initial norm is at most $\eta^{8/3} B_X$. Integration
+now proves \eqref{eq:ampdiff}.
+
+The old polynomials at the vertex are bounded on a radius
+of order $\eta$. The projection to degree $m$ therefore costs
+$O(\eta^\infty)$ on the new radius. On half of that radius
+the omitted powers in the nonlinear terms cost $O(2^{-m})$
+by the same argument as in \prop{prop:jets}. The cutoff
+in the proof of \eqref{eq:realodd} now has half-length
+of order $\eta^{-3/4}$ in $y$. Its weighted residual is
+$O(\exp(-c\eta^{-3/4}))$, still smaller than every power
+after propagation over $C_0L$ by \eqref{eq:realweight}.
+This gives the claimed comparison.
+\end{proof}
+
+We will apply this lemma at points with
+\begin{equation}\label{eq:usable}
+ |d_\eta(X)|\ge c\eta^{D_0},\qquad
+                       B_X\le C\eta^{1/10}|d_\eta(X)|
+\end{equation}
+for fixed $c,C,D_0>0$. Take a fixed small $v_b>0$ with
+$2v_b\le v_0$. At such points let $\tau_b$ be defined by
+\begin{equation}\label{eq:amplification}
+      \eta^{8/3}|d_\eta(X)|\ee^{p\tau_b}=v_b .
+\end{equation}
+Then $0<\tau_b\le C_0L$ for $C_0$ sufficiently large.
+We use \lem{lem:amp} with $A=2|d_\eta(X)|$. For
+$0\le\tau\le\tau_b$ the scalar solution satisfies
+\[
+ |z(\tau)|^{-2}=p^{-1}+
+   (\eta^{-16/3}|d_\eta(X)|^{-2}-p^{-1})\ee^{-2p\tau}.
+\]
+In particular $z_b=u_0(\tau_b,0)$ satisfies
+\begin{equation}\label{eq:bstart}
+ |z_b|^{-2}=p^{-1}+v_b^{-2}+O(\eta^{1/10}),\qquad
+                   |u_0(\tau_b)-z_b|_a\le C\eta^{1/10}
+\end{equation}
+by \eqref{eq:ampdiff} and \eqref{eq:stablesizes}.
+Here and below constants can depend on the fixed $v_b$.
+
+\subsection{Decay of the nonzero harmonics}
+The low component now has order one. At the saturation threshold
+we need an estimate sharper than an $o(1)$ error in its modulus.
+The estimate also provides small spatial derivatives on a
+whole interval for the stability argument that follows.
+
+Measure time $l$ from $\tau_b$. At the center write $z(l)$
+for the solution of
+\begin{equation}\label{eq:uniformode}
+ z'=(s-\ii)z-\beta |z|^2 z,\qquad z(0)=z_b,\qquad
+ \frac{\dd s}{\dd l}=\eps .
+\end{equation}
+Here $s$ starts at the actual value at $\tau_b$.
+By \eqref{eq:plateau} and the linear equation for $|z|^{-2}$
+we obtain, uniformly
+for $0\le l\le C_5 L$ with fixed $C_5$, that
+\begin{equation}\label{eq:invlogistic}
+ |z(l)|^{-2}=P_\eta^{-1}+
+         (|z_b|^{-2}-P_\eta^{-1})\ee^{-2P_\eta l}
+                 +O_{v_b}(\eta^2).
+\end{equation}
+The lower bound on $|z_b|$ allows constants depending on
+$v_b$. Also $||z(l)|^2-p|\le C_{v_b}(\ee^{-2pl}+\eta)$.
+
+We give the detailed control of the other harmonics on this
+logarithmic interval. The parameter $C_5$ can be arbitrarily
+large but fixed.
+
+\begin{lemma}\label{lem:highdecay}
+At centers satisfying \eqref{eq:usable} there is $d_1>p$
+such that for $0\le l\le C_5L$,
+\begin{equation}\label{eq:localdecay}
+ \big||u(s,X)|^2-|z(l)|^2\big|
+ \le C_{v_b,C_5}\left(\sqrt\eta\,\ee^{-d_1 l}+
+                    \eta^{3/2}+\eta\ee^{-2pl}\right).
+\end{equation}
+If also $g(X)\le g_0/2$ and $X\notin\mathcal B_\eta$,
+then for $C_5$ sufficiently large and $l=C_5 L$ there is
+a uniform $c_4>0$ such that on $|y|\le c_4/\eta$ in the
+fast spatial coordinate,
+\begin{equation}\label{eq:post}
+ \big||u|^2-s\big|\le C\eta^{3/2},\qquad
+                 |u_y|\le C\eta^{3/4},\qquad |u_{yy}|\le C\eta^{3/2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+We estimate the evolution linearized at the spatially constant
+oscillation, continue the local polynomials and finally compare
+them at all centers of a smaller interval.
+
+\textbf{Step 1. The linearization.}
+Rotate by the phase of $z(l)$ and take real and imaginary
+components in the fast spatial variable. On Fourier indices
+$n$ of this real two-component field the constant limiting
+matrix at $|z|^2=s=p$, $D\eta^4N^2=1$, is
+\begin{equation}\label{eq:stabilitymatrix}
+ M_n=
+ \begin{pmatrix}
+ -pn^2-2p&-n^2\\
+ n^2-2p\chi&-pn^2
+ \end{pmatrix}.
+\end{equation}
+The actual linearization without spatial derivatives of
+the slow coefficients differs by
+$O_{v_b}(\ee^{-2pl}+\eta(1+n^2))$.
+The eigenvalues in \eqref{eq:stabilitymatrix} are
+\[
+ -p(1+n^2)\pm\sqrt{p^2+2p\chi n^2-n^4}.
+\]
+By \eqref{eq:stabchi} for $|n|\ge1$ the real parts are
+$-p(1+n^2)$, and for $n=0$ the eigenvalues are $-2p,0$.
+Choose $p<d_1<d_2<2p$. On each nonzero component use an
+equivalent norm with upper rate at most $-d_2-c_5 n^2$
+for $M_n$, for some small $c_5>0$. For large $|n|$ the
+Euclidean norm works by the symmetric part. For the remaining
+finite set we can diagonalize over $\C$.
+At zero use the diagonalizing norm with upper rate zero.
+These estimates apply to Taylor coefficients of the real and
+imaginary parts, defined by conjugating coefficients and
+reversing the Fourier index. The coordinate changes have
+uniformly bounded condition numbers.
+
+\textbf{Step 2. Evolution of the Taylor coefficients.}
+Continue the equations \eqref{eq:fastpoly} from $\tau_b$
+on the same radius $a=\eta^{5/4}$. The bound in Step~1 of
+\lem{lem:mismatch} on the spatial terms is $o(1)n^2$ on
+the nonzero modes and $o(\eta)$ on the zero mode.
+In the norms of Step~1 put
+$D_0=|u_0-z(l)|_a$ and $D_+=\|u_{n\ne0}\|_a$.
+At $l=0$ these are $O_{v_b}(\eta^{1/10})$ and $O(\sqrt\eta)$
+by \eqref{eq:bstart} and \eqref{eq:amp}. For small $D_0+D_+$,
+the upper derivative bounds are
+\begin{align*}
+ D_0'&\le C_{v_b}(\ee^{-2pl}+\eta)D_0+
+                  C(D_0^2+D_+^2+\eta^2),\\
+ D_+'&\le(-d_2+C_{v_b}\ee^{-2pl}+C\eta+C(D_0+D_+))D_+ .
+\end{align*}
+Every nonzero output contains a nonzero input and any
+contribution of nonzero inputs to frequency zero contains
+at least two. Since $L\eta^{1/10}\to0$, integration gives
+$D_0\le C_{v_b,C_5}\eta^{1/10}$,
+$D_+\le C_{v_b,C_5}\sqrt\eta\,\ee^{-d_1l}$.
+For instance, provisionally bounding $D_0$ by a large multiple
+of its initial upper bound, the integrated quadratic coefficient
+on $D_0$ tends to zero. The exponential loss in both inequalities
+from $\ee^{-2pl}$ is bounded, which gives strict improvement
+for that multiple sufficiently large.
+
+At the center $u_0(l,0)$ has the scalar equation
+\eqref{eq:uniformode} up to
+$O_{v_b,C_5}(\eta^{3/2}+\eta\ee^{-2d_1l})$,
+because $\eta^4/a^2=O(\eta^{3/2})$ and the high inputs
+occur in pairs. Its modulus is bounded away from zero.
+The same error bound applies to the linear equation on the
+inverse squared modulus. Integration against the rate $-2s$
+therefore gives
+\[
+ \big||u_0(l,0)|^2-|z(l)|^2\big|
+       \le C_{v_b,C_5}(\eta^{3/2}+\eta\ee^{-2pl})
+\]
+since $s\ge p$ and $d_1>p$. Adding $D_+$ gives the bound
+in \eqref{eq:localdecay} for the reconstructed solution.
+
+\textbf{Step 3. Spatial uniformity and comparison.}
+The comparison of \lem{lem:amp} on a smaller interval
+continues with error $O(\eta^\infty)$ through $C_5 L$.
+The two extra moments needed for the residual are propagated
+as in \sref{sec:jets}. The polynomial tails are $O(2^{-m})$ and the
+weighted cutoff error is $O(\exp(-c\eta^{-3/4}))$.
+For $l\ge1$ the first $y$ derivative of the difference
+at the center is also $O(\eta^\infty)$. Use the difference
+formula over the last unit interval with the weighted
+derivative kernel bound $C t^{-1/2}$ for $0<t\le1$.
+For $l<1$ the comparison of values suffices.
+
+Suppose now that $g(X)\le g_0/2$ and $X\notin\mathcal B_\eta$.
+At every real $X'$ with $|X'-X|\le\eta/2$, the hypotheses
+\eqref{eq:usable} hold by \lem{lem:twoscales}. Use the
+polynomials at each such center. At a common slow time,
+the local values of $l$ differ by a bounded amount, by
+\eqref{eq:relation}, \eqref{eq:amplification}, bounded
+$\gamma$ and comparability in \eqref{eq:awaym}. Thus when
+$l=C_5L$ at $X$, Steps 1 and 2 apply at every $X'$ with
+$l$ between $C_5L/2$ and $2C_5L$, using $2C_5$ in those
+steps. The contribution of a first derivative in $y$ is at
+most $C\eta^2/a$ on the slow factors, plus $C D_+$ from
+differentiation of the fast angle. The first moment was
+included in $D_+$. Taking $C_5$ large in \eqref{eq:invlogistic}
+and \eqref{eq:localdecay} proves the first two bounds
+of \eqref{eq:post}.
+
+For the second derivative take $C_5$ large enough that
+$D_+\le C\eta^6$. On a fast interval of unit radius
+around each center the true field then differs from the
+slow polynomial $u_0$ by at most $C\eta^6$. The polynomial
+has second $y$ derivative bounded by
+$C(\eta^2/a)^2=O(\eta^{3/2})$. The true solution has
+uniformly bounded third derivative, by applying the
+$L^1$ derivative kernel bound on three successive unit
+intervals, differentiating the smooth nonlinearity and the
+source for the last two steps. These estimates start with
+the uniform bound in \lem{lem:real}. A centered second
+difference with step $\eta^2$ therefore bounds the true
+second derivative by $C(\eta^{3/2}+\eta^6/\eta^4+\eta^2)$.
+All estimates are uniform on a smaller interval, as required.
+\end{proof}
+
+\subsection{Persistence of saturation}
+We now have an interval of width comparable to $\eta^{-1}$
+in fast space on which the solution has almost constant
+modulus. To compute a fixed $L^2$ exit we need this estimate
+for times of order $\eta^{-1}$, long compared with
+\eqref{eq:amplification}. The phase can vary along the interval.
+
+\begin{lemma}\label{lem:persist}
+Suppose $g(X)\le g_0/2$ and $X\notin\mathcal B_\eta$.
+Fix $v_b$ and $C_5$ as in \lem{lem:highdecay} so that
+\eqref{eq:post} holds. There exists $h_2>0$ such that at $X$,
+for
+$C_5 L\le l\le h_2/\eta$,
+\begin{equation}\label{eq:persist}
+ \big||u|^2-P_\eta\big|=O(\eta^{3/2}(1+L))=o(\eta).
+\end{equation}
+\end{lemma}
+\begin{proof}
+We use the linear decay estimates in amplitude and phase
+variables, first on the whole line and then at the center
+of the original interval.
+
+\textbf{Step 1. Variables near a nonzero oscillation.}
+At the start of \eqref{eq:post} extend $u$ from half the
+indicated interval to the line, preserving the bounds there
+up to a constant. For instance compose with a smooth map of
+the line into the interval equal to the identity on its middle
+half and constant near both infinities, with bounded first derivative and
+second derivative of order $\eta$. Start \eqref{eq:fast} with this
+extension and reset the fast time $v$ to zero.
+
+As long as the modulus is bounded away from zero choose a
+continuous phase on the line and write
+\[
+ u=\sqrt{s}\exp\big(r+\ii(\theta(v)+\psi+\chi r)\big),
+ \qquad \theta'=-1-\chi s,\qquad W=(r,\psi)^{\mathsf T}.
+\]
+Initially $\|r\|_\infty\le C\eta^{3/2}$,
+$\|W_y\|_\infty\le C\eta^{3/4}$ and
+$\|W_{yy}\|_\infty\le C\eta^{3/2}$. The equation is
+\begin{equation}\label{eq:logvars}
+ \begin{split}
+ W_v&=\mathcal B W_{yy}-\diag(2p,0)W+F,\\
+ \mathcal B&=\begin{pmatrix}p+\chi&1\\-(1+\chi^2)&p-\chi\end{pmatrix},
+ \qquad |F|\le C(\eta|r|+r^2+|W_y|^2+\eta^2)
+ \end{split}
+\end{equation}
+for $|r|\le1/2$, $0\le v\le1/\eta$.
+Indeed the complex logarithm gives a diffusion term
+$\Lambda(\partial_y^2\log u+(\partial_y\log u)^2)$ and the
+reaction after rotation is $\beta s(1-\ee^{2r})$.
+Taking the imaginary part minus $\chi$ times the real part
+removes this reaction. The source divided by $u$ is $O(\eta^2)$
+and $(\log\sqrt{s})'=O(\eta^4)$.
+
+\textbf{Step 2. Kernel bounds.}
+For the matrix convolution kernel $G_v$ of the linear part of
+\eqref{eq:logvars} let $(G_v)_{1\cdot}$ denote its first row.
+We claim
+\begin{equation}\label{eq:kernel}
+ \|G_v\|_1\le C,\qquad
+ \|\partial_y G_v\|_1\le C v^{-1/2},\qquad
+ \|(G_v)_{1\cdot}\|_1\le C/(1+v).
+\end{equation}
+In addition the multiplier of $(G_v)_{12}$ divided by
+$-\xi^2$ has inverse Fourier transform of norm at most $C$
+in $L^1$, uniformly for $v>0$.
+For $v\le1$, $\mathcal B$ is similar to the real matrix for
+multiplication by $p-\ii$. Its heat kernel and derivative
+therefore have the first two bounds. The bounded zero-order
+perturbation preserves them by Duhamel's formula.
+For these times the bound on the first row follows from the
+bound on the full kernel.
+
+For $v\ge1$ the symbol of the generator has trace
+$-2p(1+\xi^2)$ and determinant
+$2p(p-\chi)\xi^2+(1+p^2)\xi^4$. Near zero its two eigenvalues
+are $-(p-\chi)\xi^2+O(\xi^4)$ and $-2p+O(\xi^2)$, with
+projectors analytic in $\xi^2$. The first row of the slow
+projector is $O(\xi^2)$ since the slow eigenspace at zero
+is the second axis. With a smooth cutoff near zero, rescale
+$\xi=\zeta/\sqrt v$. The slow exponential and its first two
+$\zeta$ derivatives are bounded by a polynomial in $|\zeta|$
+times $\exp(-c_1\zeta^2)$. In the first row these bounds
+have an extra factor $v^{-1}$, and the spatial derivative
+has an extra factor $v^{-1/2}$. For a scalar multiplier $m$
+the inverse transform has $L^1$ norm at most
+$C(\|m\|_1+\|m''\|_1)$ by integrating twice by parts for
+$|y|\ge1$. This proves the estimates for the slow part.
+The other part near zero decays exponentially in $v$.
+On compact frequency annuli the spectral bound is strictly
+negative by the trace and determinant. The exponential and
+its first two frequency derivatives decay uniformly there,
+for example by a common resolvent contour enclosing the
+spectrum strictly in the left half-plane. For large
+frequencies the matrix divided by $\xi^2$ has distinct limiting
+eigenvalues $-p\pm\ii$ and bounded smooth projectors analytic
+in $\xi^{-2}$. Direct differentiation gives bounds by
+polynomials in $v,|\xi|$ times $\exp(-c_2v\xi^2)$. This proves
+\eqref{eq:kernel}.
+
+For the assertion about $(G_v)_{12}$, start with just the
+second component. The first satisfies a heat equation with
+diffusivity $p+\chi>0$, absorption $2p$ and source the second
+derivative of the second component. Thus after division by
+$-\xi^2$ the kernel has norm bounded by
+$\int_0^v\ee^{-2p(v-t)}\|(G_t)_{22}\|_1\dd t\le C$.
+
+\textbf{Step 3. Continuation.}
+Assume provisionally $\|W_y\|_\infty\le A\eta^{3/4}$ and
+$\|r\|_\infty\le B\eta^{3/2}(1+L)$. Then for fixed $A,B$
+and small $\eta$, $\|F\|_\infty\le C(1+A^2)\eta^{3/2}$.
+
+By \eqref{eq:kernel} and the bound on $W_y(0)$,
+$\|\partial_y(G_v*W(0))\|_\infty\le C\eta^{3/4}$.
+For the first component we have
+$\|(G_v*W(0))_1\|_\infty\le C\eta^{3/2}$ by the bound on
+$r(0)$ and the last assertion of Step 2 applied to
+$\psi_{yy}(0)$. Hence for $v\le1/\eta$,
+\begin{align*}
+ \|W_y\|_\infty&\le C\eta^{3/4}
+         +C(1+A^2)\eta^{3/2}\sqrt v,\\
+ \|r\|_\infty&\le C\eta^{3/2}
+         +C(1+A^2)\eta^{3/2}\log(1+v).
+\end{align*}
+Taking $A$, then $B$, large improves the bounds for all small
+$\eta$. There is no dependence on the initial phase range.
+The initial phase can be taken bounded for each $\eta$ since
+the extension is constant near both ends. The phase continues
+by \eqref{eq:logvars} while the modulus has the uniform
+positive lower bound just proved.
+
+The difference from the true data is supported outside
+$|y|\le c_4/(2\eta)$. Applying \eqref{eq:realweight} to the
+two bounded solutions, the error at the center remains
+exponentially small for $v\le h_2/\eta$ with $h_2>0$
+sufficiently small. Since $s=P_\eta+O(\eta^2)$ this proves
+\eqref{eq:persist}.
+\end{proof}
