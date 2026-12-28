@@ -32,10 +32,10 @@ $$
 s_0=p+(1-p^2)M\eta-\tfrac14pH^2\eta^2+\tfrac{15}{2M}\eta^3 L.
 $$
 
-The phase-sensitive incident waves define a local singularity time $t_X$ (equations 1.7–1.8); $t_*=\min_X t_X=O(1)$, $g(X)=t_X-t_*$, and
+The phase-sensitive incident waves define a local singularity time $t_X$ (equations 1.7–1.8); $t_{\ast}=\min_X t_X=O(1)$, $g(X)=t_X-t_{\ast}$, and
 
 $$
-s_a=s_0+\eta^3(t_*+Y/p),\qquad
+s_a=s_0+\eta^3(t_{\ast}+Y/p),\qquad
 F_\eta(h)=\frac{1}{2\pi}|\{X:g(X)\le h\}|.
 $$
 
