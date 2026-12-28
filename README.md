@@ -2,7 +2,7 @@
 
 **Haibo Lu** · Shanghai Institute of Technology
 
-[Read the paper (45 pages)](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [Reproduction materials](reproduction/)
+[Read the paper (45 pages)](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [Reproduction materials](reproduction/) · [Zenodo preprint · DOI 10.5281/zenodo.25708979](https://doi.org/10.5281/zenodo.25708979)
 
 ## The question
 
