@@ -17,34 +17,34 @@ jobs:
         include:
           - config: formalization/comparators/Arc.json
             metadata: formalization/metadata/Arc/formalization.yaml
-            request: hopf0020261230
+            request: hp0020261230
           - config: formalization/comparators/Entrance.json
             metadata: formalization/metadata/Entrance/formalization.yaml
-            request: hopf0120261230
+            request: hp0120261230
           - config: formalization/comparators/Leading.json
             metadata: formalization/metadata/Leading/formalization.yaml
-            request: hopf0220261230
+            request: hp0220261230
           - config: formalization/comparators/Linear.json
             metadata: formalization/metadata/Linear/formalization.yaml
-            request: hopf0320261230
+            request: hp0320261230
           - config: formalization/comparators/Passage.json
             metadata: formalization/metadata/Passage/formalization.yaml
-            request: hopf0420261230
+            request: hp0420261230
           - config: formalization/comparators/Radiation.json
             metadata: formalization/metadata/Radiation/formalization.yaml
-            request: hopf0520261230
+            request: hp0520261230
           - config: formalization/comparators/Resolved.json
             metadata: formalization/metadata/Resolved/formalization.yaml
-            request: hopf0620261230
+            request: hp0620261230
           - config: formalization/comparators/Saturation.json
             metadata: formalization/metadata/Saturation/formalization.yaml
-            request: hopf0720261230
+            request: hp0720261230
           - config: formalization/comparators/Singularity.json
             metadata: formalization/metadata/Singularity/formalization.yaml
-            request: hopf0820261230
+            request: hp0820261230
           - config: formalization/comparators/Transfer.json
             metadata: formalization/metadata/Transfer/formalization.yaml
-            request: hopf0920261230
+            request: hp0920261230
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: ${{ github.repository }}
