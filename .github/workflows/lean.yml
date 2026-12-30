@@ -1,0 +1,56 @@
+name: Lean official mechanical verification
+on:
+  push:
+    branches: [main]
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'README.md', 'LICENSE', 'PAPER-LICENSE.md', 'LICENSE-SCOPE.md']
+  pull_request:
+    paths: ['formalization/**', '.github/workflows/lean.yml', 'README.md', 'LICENSE', 'PAPER-LICENSE.md', 'LICENSE-SCOPE.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comparator:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - config: formalization/comparators/Arc.json
+            metadata: formalization/metadata/Arc/formalization.yaml
+            request: hopf0020261230
+          - config: formalization/comparators/Entrance.json
+            metadata: formalization/metadata/Entrance/formalization.yaml
+            request: hopf0120261230
+          - config: formalization/comparators/Leading.json
+            metadata: formalization/metadata/Leading/formalization.yaml
+            request: hopf0220261230
+          - config: formalization/comparators/Linear.json
+            metadata: formalization/metadata/Linear/formalization.yaml
+            request: hopf0320261230
+          - config: formalization/comparators/Passage.json
+            metadata: formalization/metadata/Passage/formalization.yaml
+            request: hopf0420261230
+          - config: formalization/comparators/Radiation.json
+            metadata: formalization/metadata/Radiation/formalization.yaml
+            request: hopf0520261230
+          - config: formalization/comparators/Resolved.json
+            metadata: formalization/metadata/Resolved/formalization.yaml
+            request: hopf0620261230
+          - config: formalization/comparators/Saturation.json
+            metadata: formalization/metadata/Saturation/formalization.yaml
+            request: hopf0720261230
+          - config: formalization/comparators/Singularity.json
+            metadata: formalization/metadata/Singularity/formalization.yaml
+            request: hopf0820261230
+          - config: formalization/comparators/Transfer.json
+            metadata: formalization/metadata/Transfer/formalization.yaml
+            request: hopf0920261230
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: ${{ matrix.request }}
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: ${{ format('{{"project_path":"formalization","comparator_config_path":"{0}","formalization_metadata_path":"{1}","authorization_relationship":"I am a responsible author or maintainer"}}', matrix.config, matrix.metadata) }}

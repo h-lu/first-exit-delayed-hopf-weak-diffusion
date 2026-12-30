@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Linear",
+  "solution_module": "HopfSolutions.Linear",
+  "theorem_names": [
+    "DelayedHopf.linearExits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,68 @@
+version: v0.4
+project:
+  name: First exit in delayed Hopf bifurcation with weak complex diffusion
+  description: Lean formalization of the leading and refined first-exit laws and associated
+    analytical estimates for delayed Hopf bifurcation with weak complex diffusion.
+  authors:
+  - Haibo Lu
+  responsible_maintainers:
+  - Haibo Lu
+  license: Apache-2.0
+sources:
+- title: First exit in delayed Hopf bifurcation with weak complex diffusion
+  authors:
+  - Haibo Lu
+  type: paper
+  id: https://doi.org/10.5281/zenodo.25708979
+  location: Theorems 1.1 and 8.1, Propositions 2.2, 2.4, 4.1, 5.1, 5.6, 5.8 and 6.6,
+    Corollary 6.5, related estimates and Appendices A and B
+  relationship: formalizes
+  license: CC-BY-4.0
+  note: The source of record is the unchanged 45-page PDF and matching TeX at https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/tree/56d3d5a317e4ee9f1cdbcab34b7c8579e749e010.
+    The accompanying rational calculation has a separate Apache-2.0 software notice.
+classification:
+  arxiv:
+  - math.DS
+  - math.AP
+  msc2020:
+  - 35B32
+  - 35B40
+  - 35K57
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Lean 4.36.0, the pinned Mathlib revision in lake-manifest.json, local
+      Lean tactics, exact integer witnesses for the diffusion arc checked by Lean,
+      and read-only source and dependency audits.
+    prompting_notes: Frozen mathematical statements, hypotheses and quantifiers; independent
+      semantic alignment and local Lean proof development.
+  notes: Local compilation, interface matching and axiom inspection cover all ten
+    selected results. Official mechanical verification is tracked by GitHub Actions.
+status:
+  scope: The proof-side target DelayedHopf.outgoingSignal in the ten-result formalization;
+    the separate Challenge intentionally retains its theorem placeholder.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: DelayedHopf.outgoingSignal
+    file: HopfSolutions/Radiation.lean
+    comparator_config: comparators/Radiation.json
+    sorry_count: 0
+    axioms:
+    - propext
+    - Quot.sound
+    - Classical.choice
+    literature_dependencies: []
+fidelity:
+  divergences: The sweep rate is eta to the fourth power. Physical PDE and Fourier
+    integral formulations and normalized spatial norms are included. Lemma 7.4 uses
+    a local analytic reference profile and a moving weighted energy estimate.
+review:
+  status: unchecked
+  notes: Local exact type and axiom inspection completed. No official Palomar acceptance
+    is claimed; see the public CI reports.

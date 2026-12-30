@@ -2,6 +2,8 @@
 
 **Haibo Lu** · Shanghai Institute of Technology
 
+[![Lean official mechanical verification](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml)
+
 [Read the paper (45 pages)](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [Reproduction materials](reproduction/) · [Zenodo preprint · DOI 10.5281/zenodo.25708979](https://doi.org/10.5281/zenodo.25708979) · [Hexagon preprint](https://hexagonmath.org/2612.10110v1)
 
 ## The question
@@ -72,6 +74,14 @@ Theorem 8.1 further resolves the supremum hit to $o_\rho(\varepsilon)$, includin
 
 The paper contains two vector schematics and the analytic proof, including the rational enclosure in Appendix B.
 
+## Lean 4 formalization
+
+The selected main statements and supporting propositions are implemented in the [Lean project](formalization/README.md). Ten exact statement–solution pairs cover the leading and refined first exits, the linear comparison, incident waves, the carrier singularity, complex passage, the diffusion arc, the outgoing signal, transmission, and saturation. All ten proof-side declarations completed local Lean compilation and type/axiom inspection. Their dependencies use only `propext`, `Classical.choice`, and `Quot.sound`. The workflow above independently checks the frozen Challenge statements and matching Solutions; its reports are the source of record for official mechanical verification.
+
+- [Theorem-to-source map](formalization/README.md#theorem-map) · [Lean source](formalization/HopfSolutions/) · [official CI reports](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml).
+- Challenge files intentionally contain target placeholders; these files are separate from the proof-side import graph.
+- The formalization is of the fixed published 45-page manuscript and is not a registration or peer-review claim.
+
 ## Reproduction
 
 The exact released PDF is under CC BY 4.0. Its source consists of `paper/paper.tex`, `paper/sections/` and `paper/figures/`; it builds using pdfLaTeX/latexmk, standard AMS/Latin Modern packages, TikZ, and no shell escape.
@@ -101,4 +111,4 @@ The stored CSV is the exact output used in the paper; the certificate establishe
 
 OpenAI Codex (GPT-6.3 Astra) was used extensively to assist in developing and checking mathematical arguments, searching the literature, preparing and revising the manuscript, and preparing and running reproducible computational materials. The mathematical conclusions are based on the arguments presented in the paper. The author takes responsibility for the manuscript.
 
-See [license](LICENSE.md). Original reproduction code: Apache-2.0; manuscript, source, figures and data: CC BY 4.0.
+See [license scope](LICENSE-SCOPE.md). The original reproduction code and Lean formalization are Apache-2.0; the manuscript, author-created LaTeX source, figures and data retain [CC BY 4.0](PAPER-LICENSE.md).

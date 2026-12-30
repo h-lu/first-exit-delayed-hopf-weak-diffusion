@@ -1,0 +1,27 @@
+name = "DelayedHopf"
+version = "0.1.0"
+defaultTargets = ["HopfStatements", "HopfChallenges", "HopfSolutions", "HopfChecks"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "HopfStatements"
+
+[[lean_lib]]
+name = "HopfChallenges"
+globs = ["HopfChallenges.+"]
+
+[[lean_lib]]
+name = "HopfSolutions"
+globs = ["HopfSolutions.+"]
+
+[[lean_lib]]
+name = "HopfChecks"
+globs = ["HopfChecks.+"]
+
+[[lean_lib]]
+name = "HopfProbe"
+globs = ["HopfProbe.+"]

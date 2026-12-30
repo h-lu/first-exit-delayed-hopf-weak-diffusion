@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Transfer",
+  "solution_module": "HopfSolutions.Transfer",
+  "theorem_names": [
+    "DelayedHopf.transfer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

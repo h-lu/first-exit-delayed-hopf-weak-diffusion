@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Arc",
+  "solution_module": "HopfSolutions.Arc",
+  "theorem_names": [
+    "DelayedHopf.diffusionArc"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

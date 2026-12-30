@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Entrance",
+  "solution_module": "HopfSolutions.Entrance",
+  "theorem_names": [
+    "DelayedHopf.incidentBands"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

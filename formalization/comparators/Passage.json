@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Passage",
+  "solution_module": "HopfSolutions.Passage",
+  "theorem_names": [
+    "DelayedHopf.complexPassage"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

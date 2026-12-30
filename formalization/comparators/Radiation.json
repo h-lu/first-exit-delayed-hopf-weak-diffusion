@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Radiation",
+  "solution_module": "HopfSolutions.Radiation",
+  "theorem_names": [
+    "DelayedHopf.outgoingSignal"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

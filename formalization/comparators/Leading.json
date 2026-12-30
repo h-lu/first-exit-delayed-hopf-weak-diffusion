@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Leading",
+  "solution_module": "HopfSolutions.Leading",
+  "theorem_names": [
+    "DelayedHopf.nonlinearExits"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

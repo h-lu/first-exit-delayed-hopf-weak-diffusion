@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Singularity",
+  "solution_module": "HopfSolutions.Singularity",
+  "theorem_names": [
+    "DelayedHopf.carrierSingularity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

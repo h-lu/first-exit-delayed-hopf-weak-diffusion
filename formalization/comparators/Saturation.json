@@ -1,0 +1,12 @@
+{
+  "challenge_module": "HopfChallenges.Saturation",
+  "solution_module": "HopfSolutions.Saturation",
+  "theorem_names": [
+    "DelayedHopf.saturation"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
