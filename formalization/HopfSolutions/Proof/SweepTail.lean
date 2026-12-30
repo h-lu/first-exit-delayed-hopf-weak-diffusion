@@ -58,7 +58,9 @@ lemma high_wall (q' : Section.Record a η χ x Y w R K u A₀ F P) (he : 0 < η)
       simp only [scale,ite_true,Complex.norm_real,Real.norm_of_nonneg (Real.sqrt_nonneg _),
         high_odd]
       exact h.2.1
-    exact Edge.tail_at he (half_pos hR) hr.1 hr.2 X m (twisted_tail hh he') T
+    -- The direct coefficients of the seed and the twisted entry are the same finite sum.
+    simpa only [pnorm,tail,seed,entry,truncate,raw,initialJet,bandTaylor,Spectral.lift] using
+      Edge.tail_at he (half_pos hR) hr.1 hr.2 X m (twisted_tail hh he') T
   rintro (_|_) T
   · exact hb _ hz _ ht T
   have hv := hb (conj z) (by simpa) _ (Section.strip_conj ht) (T.map (Equiv.neg ℤ).toEmbedding)

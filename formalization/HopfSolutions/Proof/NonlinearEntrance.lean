@@ -16,7 +16,7 @@ namespace DelayedHopf
 
 namespace Late
 
-
+open Initial (EntranceAt EntranceLaw)
 open Contour Cells
 variable {a : Data} {B Y h₀ : ℝ}
 

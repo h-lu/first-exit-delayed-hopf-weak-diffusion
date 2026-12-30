@@ -13,6 +13,8 @@ open scoped Real Topology ComplexConjugate Classical
 
 namespace DelayedHopf
 
+open Initial (EntranceAt)
+
 namespace Late.Wide
 
 open Contour Cells DiskFlow

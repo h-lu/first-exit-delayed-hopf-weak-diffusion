@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Incident
 public import HopfSolutions.Proof.SendSetup
 public import HopfSolutions.Proof.ArcBound
 

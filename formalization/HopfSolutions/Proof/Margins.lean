@@ -17,6 +17,8 @@ open scoped Real Topology ComplexConjugate Classical
 
 namespace DelayedHopf
 
+open Initial (NonlinearFlow EntranceLaw)
+
 namespace Passage
 
 

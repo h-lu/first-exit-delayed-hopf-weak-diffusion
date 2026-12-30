@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Incident
 public import HopfSolutions.Proof.BandIndices
 public import HopfSolutions.Proof.Lattice
 public import HopfSolutions.Proof.PDEBarrier

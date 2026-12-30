@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Incident
 public import HopfSolutions.Proof.TransferBasis
 
 /-! Proof of the frozen Transfer target. -/

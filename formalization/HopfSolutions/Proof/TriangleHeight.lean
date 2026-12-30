@@ -13,6 +13,8 @@ open scoped Real Topology ComplexConjugate Classical
 
 namespace DelayedHopf
 
+open Initial (EntranceAt)
+
 namespace Passage
 
 variable {a : Data} {b : Setup} {B η χ χ₀ x y s r : ℝ} {F : Frame} {X : Space} {z v : ℂ}

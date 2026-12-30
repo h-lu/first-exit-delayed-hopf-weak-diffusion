@@ -50,7 +50,8 @@ lemma domain : ∃ c K, DataOn a (F₀).left (F₀).right c K (bigDegree b η) (
   obtain ⟨c,K,hk⟩ := uniform_size hr.valid hr.ep hr.pos χ X (bigDegree b η) (F₀).left (F₀).right
   have hn (z : ℂ) (hz : z ∈ ball (0:ℂ) d₀.s) := mem_ball_zero_iff.mp hz
   refine ⟨c,K,isOpen_ball,fun z hz => hk z ((hn z hz).le.trans d₀.small)
-    (le_min_iff.mp (d₀.displaced f₀.board (hn z hz))).1,fun _ => rfl,fun _ => rfl,?_,?_,?_⟩
+    (le_min_iff.mp (d₀.displaced f₀.board (hn z hz))).1,fun _ => rfl,
+    fun _ => Eq.refl (params a η χ X (bigDegree b η)).heat,?_,?_,?_⟩
   · intro z hz i n d t ht
     exact (start_an f₀.board.sectionData (f₀.board.small (hn z hz)) (bigDegree b η) i n d t
       (Section.wall_strip (half_pos f₀.board.sectionData.extension.1)

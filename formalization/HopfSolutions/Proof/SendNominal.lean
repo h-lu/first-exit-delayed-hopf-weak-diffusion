@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Signal
 public import HopfSolutions.Proof.SendRoot
 
 /-! The phase matching removes the possibly unbounded product of phase and logarithm before taking limits. -/

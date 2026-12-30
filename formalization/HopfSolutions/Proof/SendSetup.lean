@@ -13,6 +13,8 @@ open scoped Real Topology ComplexConjugate Classical
 
 namespace DelayedHopf
 
+open Initial (NonlinearFlow)
+
 namespace Emission
 
 open Passage Tracks Spectral Carrier Scaled

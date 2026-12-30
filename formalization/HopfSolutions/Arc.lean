@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Arc
 public import HopfSolutions.Proof.ArcBound
 
 /-! Proof of the frozen Arc target. -/

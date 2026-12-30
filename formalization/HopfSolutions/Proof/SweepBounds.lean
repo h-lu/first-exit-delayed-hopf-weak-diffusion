@@ -76,8 +76,8 @@ lemma zero (hz : ‖ξ‖ < d₀.s) (ht : t ∈ triangle a (F₀).left (F₀).ri
   have hx := f₀.extended hz
   have hy := f₀.extended (mirror hz)
   have hp : Paired (e.scene hx) :=
-    paired (h := e.scene hx) (k := e'.scene hy) (e'.ready hy) rfl rfl rfl
-      ((e.slice hx).symmetry (e'.slice hy))
+    paired (h := e.scene hx) (k := e'.scene hy) (e'.ready hy)
+      (Eq.refl X) rfl (Eq.refl (F₀).right) ((e.slice hx).symmetry (e'.slice hy))
   exact Prepared.global (h := e.scene hx) (z := t) (e.ready hx) hp ⟨ht,ht.2.1⟩ i
 
 end Family

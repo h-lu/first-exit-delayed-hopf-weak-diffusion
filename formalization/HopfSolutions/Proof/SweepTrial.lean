@@ -104,7 +104,8 @@ lemma improves (e' : Trial a b η χ χ₀ B ρ κ C K L H X (conj ξ) F G U' V'
     (hy : ∀ z ∈ slab a F.left F.right x, gauge a b η K F U' z ≤ 0)
     (ht : t ∈ slab a F.left F.right x) : gauge a b η K F U t < 0 := by
   have hp : Paired (e.scene hx) :=
-    paired (h := e.scene hx) (k := e'.scene hy) (e'.ready hy) rfl rfl rfl ((e.slice hx).symmetry (e'.slice hy))
+    paired (h := e.scene hx) (k := e'.scene hy) (e'.ready hy)
+      (Eq.refl X) rfl (Eq.refl x) ((e.slice hx).symmetry (e'.slice hy))
   change gauge a b η K F (e.scene hx).U t < 0
   exact Slab.improve (h := e.scene hx) (t := t) (e.ready hx) hp e.reserve e.gap ht
 

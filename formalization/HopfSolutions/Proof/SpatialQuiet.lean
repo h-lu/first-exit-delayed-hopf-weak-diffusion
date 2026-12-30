@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Exits
 public import HopfSolutions.Proof.SpatialIndicator
 
 /-! Uniformly small energy over the full earlier slow-time interval. -/

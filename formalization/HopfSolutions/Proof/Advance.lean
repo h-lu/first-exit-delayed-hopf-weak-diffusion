@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Exits
 public import HopfSolutions.Proof.LinearLaw
 public import HopfSolutions.Proof.Rescale
 

@@ -16,7 +16,7 @@ namespace DelayedHopf
 namespace DampingEnergy
 
 open Heat
-
+open Initial (NonlinearFlow)
 
 variable {a : Data} {η χ₀ χ K M γ C : ℝ} {u w : Trajectory}
 

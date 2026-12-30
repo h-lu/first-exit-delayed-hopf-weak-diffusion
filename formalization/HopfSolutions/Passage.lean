@@ -1,5 +1,5 @@
 module
-
+public import HopfStatements.Incident
 public import HopfSolutions.Proof.FinishUniform
 
 /-! Proof of the frozen Passage target. -/

@@ -13,8 +13,10 @@ open scoped Real Topology ComplexConjugate Classical
 
 namespace DelayedHopf
 
+open Initial (EntranceAt)
 
-lemma EntranceAt.mono {a : Data} {η x Y r r' K K' : ℝ} {u : Trajectory} {A : Waves}
+
+lemma Initial.EntranceAt.mono {a : Data} {η x Y r r' K K' : ℝ} {u : Trajectory} {A : Waves}
     (h : EntranceAt a η u A x Y r K) (he : 0 < η) (hr : r' ≤ r) (hk : K ≤ K') :
     EntranceAt a η u A x Y r' K' := by
   obtain ⟨hs,F,U,w,hf,hu,h⟩ := h

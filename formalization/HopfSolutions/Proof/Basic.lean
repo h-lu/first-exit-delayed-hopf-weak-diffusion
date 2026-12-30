@@ -1,6 +1,6 @@
 module
 
-public import HopfStatements
+public import HopfStatements.Core
 public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
