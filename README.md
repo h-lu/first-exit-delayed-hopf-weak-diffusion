@@ -1,8 +1,12 @@
 # First exit in delayed Hopf bifurcation with weak complex diffusion
 
+[![Lean official mechanical verification](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/runs/52755542396)
+
+**Formalization scope:** Ten exact selected statement–solution pairs covering the leading/refined exits, comparison, incident waves, carrier singularity, complex passage, diffusion arc, outgoing signal, transmission and saturation: all ten groups passed official verification. [official run](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/runs/52755542396).
+
 **Haibo Lu** · Shanghai Institute of Technology
 
-[![Lean official mechanical verification](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml)
+
 
 [Read the paper (45 pages)](paper/paper.pdf) · [LaTeX source](paper/paper.tex) · [Reproduction materials](reproduction/) · [Zenodo preprint · DOI 10.5281/zenodo.25708979](https://doi.org/10.5281/zenodo.25708979) · [Hexagon preprint](https://hexagonmath.org/2612.10110v1)
 
@@ -78,7 +82,7 @@ The paper contains two vector schematics and the analytic proof, including the r
 
 The selected main statements and supporting propositions are implemented in the [Lean project](formalization/README.md). Ten exact statement–solution pairs cover the leading and refined first exits, the linear comparison, incident waves, the carrier singularity, complex passage, the diffusion arc, the outgoing signal, transmission, and saturation. All ten proof-side declarations completed local Lean compilation and type/axiom inspection. Their dependencies use only `propext`, `Classical.choice`, and `Quot.sound`. The workflow above independently checks the frozen Challenge statements and matching Solutions; its reports are the source of record for official mechanical verification.
 
-On 30 December 2026 the official run at the original formalization commit reported eight auxiliary-proof-name comparison errors and a memory failure in Leading; Linear passed at that commit. The repaired source retains all ten frozen Challenge files, exact theorem statements and complete target proof texts. The shared definitions now use separately elaborated modules and four internal proof steps have more explicit conversions, without changing their types. All ten groups require fresh official verification on this repaired commit; no earlier verdict is carried forward. See the [repair and verification note](CI-REPAIR.md) for the scope of local checks and the historical report.
+On 30 December 2026 the official run at the original formalization commit reported eight auxiliary-proof-name comparison errors and a memory failure in Leading; Linear passed at that commit. The repaired source retains all ten frozen Challenge files, exact theorem statements and complete target proof texts. The shared definitions now use separately elaborated modules and four internal proof steps have more explicit conversions, without changing their types. All ten groups subsequently passed official verification on the repaired commit (run 52755542396); no earlier failed verdict is carried forward. See the [repair and verification note](CI-REPAIR.md) for the scope of local checks and the historical report.
 
 - [Theorem-to-source map](formalization/README.md#theorem-map) · [Lean source](formalization/HopfSolutions/) · [official CI reports](https://github.com/h-lu/first-exit-delayed-hopf-weak-diffusion/actions/workflows/lean.yml).
 - Challenge files intentionally contain target placeholders; these files are separate from the proof-side import graph.
